@@ -1,8 +1,16 @@
 {
-  "rewrites": [
-    {
-      "source": "/api/:path*",
-      "destination": "https://radiance-rahil-school.onrender.com/api/:path*"
-    }
-  ]
+    "rewrites":  [
+                     {
+                         "source":  "/api/:path*",
+                         "destination":  "https://radiance-rahil-school.onrender.com/api/:path*"
+                     },
+                     {
+                         "source":  "/admin/:path*",
+                         "destination":  "/index.html"
+                     },
+                     {
+                         "source":  "/:page(about|admission|admissions|contact|co-curricular|curriculum|contect|notices\u0026Event)",
+                         "destination":  "/index.html"
+                     }
+                 ]
 }
