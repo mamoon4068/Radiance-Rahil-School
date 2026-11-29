@@ -97,6 +97,10 @@ const AdminLogin = () => {
         formData
       );
 
+      if (typeof data?.token !== "string" || !data.token) {
+        throw new Error("Invalid login response");
+      }
+
       // Store JWT token in session storage
 
       sessionStorage.setItem(

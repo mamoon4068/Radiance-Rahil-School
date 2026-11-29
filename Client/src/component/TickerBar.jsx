@@ -6,12 +6,14 @@ import {
 } from "react";
 
 import gsap from "gsap";
-import axios from "axios";
+import schoolApi from "../services/schoolApi";
 import { Megaphone } from "lucide-react";
 
-const API_URL =
-  import.meta.env.VITE_API_URL ||
-  "http://localhost:5000/api";
+const DEFAULT_NOTICES = [{
+  _id: "welcome",
+  text: "Welcome to Radiance Rahil International School",
+  icon: "\u{1F4E2}",
+}];
 
 // Normal speed (pixels per second)
 const TICKER_SPEED = 65;
@@ -43,10 +45,8 @@ export default function TickerBar() {
   const groupRef = useRef(null);
   const unitRef = useRef(null);
 
-  const [notices, setNotices] = useState([]);
+  const [notices, setNotices] = useState(DEFAULT_NOTICES);
   const [copies, setCopies] = useState(1);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState(false);
 
   // ====================================
   // FETCH FROM MONGODB BACKEND
@@ -57,28 +57,21 @@ export default function TickerBar() {
 
     const fetchNotices = async () => {
       try {
-        const { data } = await axios.get(
-          `${API_URL}/ticker`
-        );
+        const { data } = await schoolApi.get("/ticker");
 
         if (!mounted) return;
 
-        const newNotices = Array.isArray(data.notices)
-          ? data.notices
-          : [];
+        if (!Array.isArray(data?.notices)) return;
+
+        const newNotices = data.notices.length ? data.notices : DEFAULT_NOTICES;
 
         setNotices((old) =>
           JSON.stringify(old) === JSON.stringify(newNotices)
             ? old
             : newNotices
         );
-
-        setError(false);
       } catch (err) {
-        if (mounted) setError(true);
-        console.error("Ticker API error:", err.message);
-      } finally {
-        if (mounted) setLoading(false);
+        if (mounted) console.error("Ticker API error:", err.message);
       }
     };
 
@@ -280,41 +273,31 @@ export default function TickerBar() {
         className="relative h-full min-w-0 flex-1 overflow-hidden"
         aria-live="off"
       >
-        {notices.length ? (
+        <div
+          ref={trackRef}
+          className="flex h-full w-max items-center"
+        >
           <div
-            ref={trackRef}
-            className="flex h-full w-max items-center"
+            ref={groupRef}
+            className="flex h-full shrink-0 items-center"
           >
-            <div
-              ref={groupRef}
-              className="flex h-full shrink-0 items-center"
-            >
-              {Array.from(
-                { length: copies },
-                (_, index) => renderUnit(index)
-              )}
-            </div>
+            {Array.from(
+              { length: copies },
+              (_, index) => renderUnit(index)
+            )}
+          </div>
 
-            {/* Identical group creates seamless loop */}
-            <div
-              aria-hidden="true"
-              className="flex h-full shrink-0 items-center"
-            >
-              {Array.from(
-                { length: copies },
-                (_, index) => renderUnit(index, true)
-              )}
-            </div>
+          {/* Identical group creates seamless loop */}
+          <div
+            aria-hidden="true"
+            className="flex h-full shrink-0 items-center"
+          >
+            {Array.from(
+              { length: copies },
+              (_, index) => renderUnit(index, true)
+            )}
           </div>
-        ) : (
-          <div className="flex h-full items-center px-3 text-xs font-medium text-white sm:text-sm">
-            {loading
-              ? "Loading school notices..."
-              : error
-              ? "Notices are temporarily unavailable."
-              : "Welcome to Radiance Rahil International School"}
-          </div>
-        )}
+        </div>
       </div>
     </section>
   );
