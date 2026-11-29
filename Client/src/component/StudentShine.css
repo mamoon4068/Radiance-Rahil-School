@@ -1,0 +1,77 @@
+
+/* ======================================
+   STUDENT SHINE INFINITE SLIDER
+====================================== */
+
+.student-shine-slider {
+  width: 100%;
+  overflow: hidden;
+  padding: 15px 0 25px;
+
+  /* Soft Fade on Left and Right */
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 6%,
+    black 94%,
+    transparent
+  );
+
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 6%,
+    black 94%,
+    transparent
+  );
+}
+
+/* Moving Track */
+.student-shine-track {
+  display: flex;
+  width: max-content;
+  gap: 20px;
+
+  animation: shineScroll 45s linear infinite;
+  will-change: transform;
+}
+
+/* Each Set of Cards */
+.student-shine-group {
+  display: flex;
+  flex-shrink: 0;
+  gap: 20px;
+}
+
+/* Infinite Right to Left Animation */
+@keyframes shineScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(calc(-50% - 10px));
+  }
+}
+
+/* Pause Animation on Hover */
+.student-shine-slider:hover .student-shine-track {
+  animation-play-state: paused;
+}
+
+/* Smooth Card Styling */
+.student-shine-card {
+  min-height: 140px;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .student-shine-track {
+    animation: none;
+    will-change: auto;
+  }
+
+  .student-shine-slider {
+    overflow-x: auto;
+  }
+}
