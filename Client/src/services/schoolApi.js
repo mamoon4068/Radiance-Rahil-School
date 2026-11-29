@@ -1,9 +1,8 @@
 import axios from "axios";
 
-const configuredUrl = import.meta.env.VITE_API_URL?.trim().replace(/\/+$/, "");
-const baseURL = configuredUrl
-  ? configuredUrl.endsWith("/api") ? configuredUrl : configuredUrl + "/api"
-  : import.meta.env.DEV ? "http://localhost:5000/api" : "/api";
+const localApiUrl = import.meta.env.VITE_API_URL?.trim().replace(/\/+$/, "") ||
+  "http://localhost:5000/api";
+const baseURL = import.meta.env.DEV ? localApiUrl : "/api";
 
 const schoolApi = axios.create({
   baseURL,
