@@ -925,10 +925,10 @@ const Footer = () => {
           <div className="flex items-center gap-2 text-xs text-slate-400 sm:text-sm lg:max-xl:text-xs">
             <span>Designed & Developed by</span>
 
-            <span className="inline-flex items-center gap-1.5 font-bold tracking-wide text-[#F4BD50]">
+            <a href="https://earthix.in"  className="inline-flex items-center gap-1.5 font-bold tracking-wide text-[#F4BD50]">
               <Sparkles size={15} />
               Earthix
-            </span>
+            </a>
           </div>
 
           {/* BACK TO TOP */}
