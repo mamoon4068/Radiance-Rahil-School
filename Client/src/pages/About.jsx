@@ -104,7 +104,7 @@ export default function About() {
       className="w-full overflow-x-hidden bg-white text-[#102C50]"
     >
       {/* ================= HERO ================= */}
-      <section className="relative flex min-h-90 items-center overflow-hidden bg-[#102C50] py-20 sm:min-h-105">
+      <section className="relative flex min-h-60 items-center overflow-hidden bg-[#102C50] py-6 sm:min-h-72 sm:py-8 lg:min-h-105 lg:py-20">
         <video
           src={images.hero}
           autoPlay
@@ -119,7 +119,7 @@ export default function About() {
 
         <div className="relative z-10 mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12">
           <div className="max-w-3xl">
-            <div className="about-hero-item mb-6 flex flex-wrap items-center gap-2 text-sm text-white/80">
+            <div className="about-hero-item hidden flex-wrap items-center gap-2 text-sm text-white/80 lg:mb-6 lg:flex">
               {/* <Link to="/" className="hover:text-[#F2A900]">
                 Home
               </Link> */}
@@ -129,7 +129,7 @@ export default function About() {
               </span> */}
             </div>
 
-            <div className="about-hero-item mb-5 inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-xs font-semibold tracking-wider text-white uppercase backdrop-blur-sm">
+            <div className="about-hero-item mb-3 inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-xs font-semibold tracking-wider text-white uppercase backdrop-blur-sm lg:mb-5">
               <Sparkles size={15} className="text-[#F2A900]" />
               Get to Know Our School
             </div>
@@ -138,13 +138,13 @@ export default function About() {
               Life at <span className="text-[#F2A900]">Radiance Rahil</span>
             </h1>
 
-            <p className="about-hero-item mt-5 max-w-2xl text-sm leading-8 text-slate-200 sm:text-base">
+            <p className="about-hero-item mt-3 max-w-2xl text-sm leading-6 text-slate-200 sm:text-base lg:mt-5 lg:leading-8">
               School is where children make friends, ask questions
               and try things for the first time. Here's a little more
               about the place we want them to feel at home.
             </p>
 
-            <div className="about-hero-item mt-7 flex items-center gap-2 text-sm text-white/85">
+            <div className="about-hero-item mt-4 flex items-center gap-2 text-sm text-white/85 lg:mt-7">
               <MapPin size={17} className="text-[#F2A900]" />
               Simri Bakhtiyarpur, Saharsa, Bihar
             </div>
@@ -162,15 +162,15 @@ export default function About() {
                 src={images.about}
                 alt="Students taking part in a learning activity at school"
                 loading="lazy"
-                className="h-82.5 w-full object-cover sm:h-107.5 lg:h-122.5"
+                className="h-60 w-full object-cover object-[center_75%] sm:h-80 lg:h-96"
               />
 
               <div className="absolute inset-0 bg-linear-to-t from-[#102C50]/40 via-transparent to-transparent" />
             </div>
 
-            <div className="absolute -bottom-6 left-4 right-4 max-w-56 rounded-xl border border-slate-100 bg-white p-2 shadow-xl sm:left-auto sm:-right-4 lg:-bottom-5 lg:max-w-77.5 lg:rounded-2xl lg:p-5">
-              <div className="flex items-center gap-1.5 lg:gap-3">
-                <div className="flex size-8 shrink-0 items-center justify-center rounded-xl bg-[#FFF4D8] lg:size-12">
+            <div className="absolute -bottom-6 left-4 right-4 max-w-56 rounded-xl border border-slate-100 bg-white px-1.5 py-1 shadow-xl sm:left-auto sm:-right-4 lg:-bottom-5 lg:max-w-77.5 lg:rounded-2xl lg:px-3 lg:py-2">
+              <div className="flex items-center gap-1 lg:gap-2">
+                <div className="flex size-7 shrink-0 items-center justify-center rounded-xl bg-[#FFF4D8] lg:size-10">
                   <GraduationCap
                     size={25}
                     className="text-[#A87500] max-lg:size-5"
@@ -178,10 +178,10 @@ export default function About() {
                 </div>
 
                 <div>
-                  <p className="text-xs font-bold text-[#102C50] lg:text-base">
+                  <p className="text-xs font-bold leading-4 tracking-tight text-[#102C50] lg:text-base">
                     More Than Classroom Lessons
                   </p>
-                  <p className="mt-0.5 text-[11px] text-slate-500 lg:mt-1 lg:text-xs">
+                  <p className="text-[10px] leading-3.5 tracking-tight text-slate-500 lg:text-xs">
                     Learning • Friendship • Confidence
                   </p>
                 </div>
@@ -190,21 +190,21 @@ export default function About() {
           </div>
 
           {/* Right content */}
-          <div className="about-reveal pt-6 lg:pt-0">
+          <div className="about-reveal">
             {/* <span className="inline-flex items-center gap-2 text-sm font-bold tracking-widest text-[#B78100] uppercase">
               <span className="h-0.5 w-8 bg-[#F2A900]" />
               Who We Are
             </span> */}
 
-            <h2 className="mt-5 text-3xl leading-tight font-bold tracking-tight sm:text-4xl lg:text-[43px]">
+            <h2 className="text-3xl leading-[1.12] font-bold tracking-tight sm:text-4xl lg:text-[43px]">
               Welcome to
-              <span className="mt-2 block text-[#B78100]">
+              <span className="block text-[#B78100]">
                 Radiance Rahil
               </span>
               International School
             </h2>
 
-            <p className="mt-6 text-[15px] leading-8 text-slate-600">
+            <p className="mt-3 text-[15px] leading-6 text-slate-600">
               At Radiance Rahil International School, we want
               children to enjoy coming to school and feel
               comfortable asking questions. Along with their
@@ -212,7 +212,7 @@ export default function About() {
               work with others and grow in confidence.
             </p>
 
-            <p className="mt-4 text-[15px] leading-8 text-slate-600">
+            <p className="mt-2 text-[15px] leading-6 text-slate-600">
               Every child learns a little differently. Our aim
               is to offer patient guidance, encourage curiosity
               and give children chances to discover what they
@@ -220,7 +220,7 @@ export default function About() {
               habits matter just as much as marks.
             </p>
 
-            <div className="mt-7 grid gap-3 sm:grid-cols-2">
+            <div className="mt-3 grid gap-x-3 gap-y-1.5 sm:grid-cols-2">
               {commitments.map((item) => (
                 <div
                   key={item}
@@ -237,7 +237,7 @@ export default function About() {
 
             <Link
               to="/contact"
-              className="mt-9 inline-flex items-center gap-3 rounded-xl px-6 py-3.5 text-sm bg-[#F2A900] font-bold text-[#102C50] transition-all duration-300 hover:bg-[#FFD05B]  hover:shadow-lg"
+              className="mt-4 inline-flex items-center gap-3 rounded-xl px-6 py-3.5 text-sm bg-[#F2A900] font-bold text-[#102C50] transition-all duration-300 hover:bg-[#FFD05B]  hover:shadow-lg"
             >
               Talk to Us <ArrowRight size={18} />
             </Link>
@@ -246,18 +246,18 @@ export default function About() {
       </section>
 
       {/* ================= MISSION & VISION ================= */}
-      <section className="bg-[#F7F9FC] py-6 sm:py-8 lg:py-10">
+      <section className="bg-[#F7F9FC] py-4 sm:py-5 lg:py-6">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-          <div className="about-reveal mx-auto mb-12 max-w-2xl text-center">
+          <div className="about-reveal mx-auto mb-5 max-w-2xl text-center">
             <span className="text-sm font-bold tracking-widest text-[#B78100] uppercase">
               What Matters to Us
             </span>
 
-            <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">
+            <h2 className="mt-1 text-3xl font-bold tracking-tight sm:text-4xl">
               What We <span className="text-[#B78100]">Believe In</span>
             </h2>
 
-            <p className="mt-4 text-sm leading-7 text-slate-600 sm:text-base">
+            <p className="mt-2 text-sm leading-6 text-slate-600 sm:text-base">
               We want children to understand what they learn,
               feel confident speaking up and treat the people
               around them with care.
@@ -292,16 +292,17 @@ export default function About() {
                   key={item.title}
                   className="about-reveal group rounded-2xl border border-slate-100 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl sm:p-8"
                 >
-                  <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#FFF4D8] transition-colors duration-300 group-hover:bg-[#102C50]">
-                    <Icon
-                      size={26}
-                      className="text-[#B78100] transition-colors duration-300 group-hover:text-white"
-                    />
+                  <div className="flex items-center gap-3 md:gap-2 lg:gap-3">
+                    <div className="flex size-14 shrink-0 items-center justify-center rounded-2xl bg-[#FFF4D8] transition-colors duration-300 group-hover:bg-[#102C50] md:max-lg:size-10">
+                      <Icon
+                        size={26}
+                        className="text-[#B78100] transition-colors duration-300 group-hover:text-white"
+                      />
+                    </div>
+                    <h3 className="text-xl font-bold md:max-lg:text-base">
+                      {item.title}
+                    </h3>
                   </div>
-
-                  <h3 className="text-xl font-bold">
-                    {item.title}
-                  </h3>
 
                   {/* <div className="mt-4 h-1 w-10 rounded-full bg-[#F2A900]" /> */}
 
@@ -316,19 +317,19 @@ export default function About() {
       </section>
 
       {/* ================= LEARNING APPROACH ================= */}
-      <section className="py-6 sm:py-8 lg:py-10">
+      <section className="py-4 sm:py-5 lg:py-6">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-          <div className="about-reveal mx-auto mb-12 max-w-2xl text-center">
+          <div className="about-reveal mx-auto mb-5 max-w-2xl text-center">
             <span className="text-sm font-bold tracking-widest text-[#B78100] uppercase">
               How Children Learn Here
             </span>
 
-            <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">
+            <h2 className="mt-1 text-3xl font-bold tracking-tight sm:text-4xl">
               Learning That{" "}
               <span className="text-[#B78100]">Makes Sense</span>
             </h2>
 
-            <p className="mt-4 text-sm leading-7 text-slate-600 sm:text-base">
+            <p className="mt-2 text-sm leading-6 text-slate-600 sm:text-base">
               Children learn best when they understand the lesson
               and feel free to ask questions. We make space for
               practice, conversation and new ideas.
@@ -344,19 +345,18 @@ export default function About() {
                   key={item.title}
                   className="about-reveal group rounded-2xl border border-slate-200 bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#F2A900] hover:shadow-lg"
                 >
-                  <div className="flex items-start justify-between">
-                    <div className="flex h-13 w-13 items-center justify-center rounded-xl bg-[#EEF3FA] text-[#102C50] transition-colors group-hover:bg-[#FFF4D8]">
+                  <div className="flex items-center gap-2">
+                    <div className="flex size-13 shrink-0 items-center justify-center rounded-xl bg-[#EEF3FA] text-[#102C50] transition-colors group-hover:bg-[#FFF4D8]">
                       <Icon size={25} />
                     </div>
 
-                    <span className="text-lg font-bold text-slate-200">
+                    <h3 className="text-base font-bold xl:text-lg">
+                      {item.title}
+                    </h3>
+                    <span className="ml-auto text-lg font-bold text-slate-200">
                       0{index + 1}
                     </span>
                   </div>
-
-                  <h3 className="mt-6 text-lg font-bold">
-                    {item.title}
-                  </h3>
 
                   <p className="mt-3 text-sm leading-7 text-slate-600">
                     {item.description}
@@ -370,7 +370,7 @@ export default function About() {
 
       {/* ================= ADMISSIONS CTA ================= */}
       <section className="px-5 pb-6 sm:px-8 sm:pb-8 lg:px-12">
-        <div className="about-reveal relative mx-auto max-w-7xl overflow-hidden rounded-3xl bg-[#102C50] px-6 py-12 text-center sm:px-10 sm:py-16">
+        <div className="about-reveal relative mx-auto max-w-7xl overflow-hidden rounded-3xl bg-[#102C50] px-6 py-9 text-center sm:px-10 sm:py-12">
           <div
             aria-hidden="true"
             className="absolute -right-20 -top-24 h-64 w-64 rounded-full border-35 border-white/5"
@@ -389,21 +389,21 @@ export default function About() {
               />
             </div>
 
-            <h2 className="mt-6 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+            <h2 className="mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl">
               Thinking About Admission?
-              <span className="mt-2 block text-[#F2A900]">
+              <span className="mt-1 block text-[#F2A900]">
                 We'd Be Glad to Help
               </span>
             </h2>
 
-            <p className="mx-auto mt-5 max-w-xl text-sm leading-8 text-slate-200 sm:text-base">
+            <p className="mx-auto mt-3 max-w-xl text-sm leading-7 text-slate-200 sm:text-base">
               Choosing a school takes thought. If you'd like
               to know more about our classes, the admission
               process or visiting the campus, please get
               in touch with us.
             </p>
 
-            <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <div className="mt-5 flex flex-col items-center justify-center gap-2 sm:flex-row">
               <Link
                 to="/admissions"
                 className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#F2A900] px-7 py-3.5 text-sm font-bold text-[#102C50] transition-all duration-300 hover:bg-[#FFD05B] sm:w-auto"

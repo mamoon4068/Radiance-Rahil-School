@@ -9,12 +9,6 @@ import gsap from "gsap";
 import schoolApi from "../services/schoolApi";
 import { Megaphone } from "lucide-react";
 
-const DEFAULT_NOTICES = [{
-  _id: "welcome",
-  text: "Welcome to Radiance Rahil International School",
-  icon: "\u{1F4E2}",
-}];
-
 // Normal speed (pixels per second)
 const TICKER_SPEED = 65;
 
@@ -45,7 +39,7 @@ export default function TickerBar() {
   const groupRef = useRef(null);
   const unitRef = useRef(null);
 
-  const [notices, setNotices] = useState(DEFAULT_NOTICES);
+  const [notices, setNotices] = useState([]);
   const [copies, setCopies] = useState(1);
 
   // ====================================
@@ -63,7 +57,7 @@ export default function TickerBar() {
 
         if (!Array.isArray(data?.notices)) return;
 
-        const newNotices = data.notices.length ? data.notices : DEFAULT_NOTICES;
+        const newNotices = data.notices;
 
         setNotices((old) =>
           JSON.stringify(old) === JSON.stringify(newNotices)
@@ -194,6 +188,8 @@ export default function TickerBar() {
   // SINGLE HORIZONTAL NOTICE UNIT
   // ====================================
 
+  if (!notices.length) return null;
+
   const renderUnit = (index, duplicated = false) => {
     const hidden = duplicated || index > 0;
 
@@ -260,7 +256,7 @@ export default function TickerBar() {
     >
       {/* FIXED SCHOOL NOTICE - SAME X-AXIS */}
       <div className="relative z-10 flex h-full shrink-0 items-center gap-1 bg-[#F2A900] px-1 text-[#102C50] sm:px-1.5">
-        <Megaphone size={18} className="h-3 w-3 shrink-0 sm:h-3.5 sm:w-3.5 lg:h-[18px] lg:w-[18px]" />
+        <Megaphone size={18} className="h-3 w-3 shrink-0 sm:h-3.5 sm:w-3.5 lg:h-4.5 lg:w-4.5" />
 
         <span className="whitespace-nowrap text-[9px] font-extrabold uppercase tracking-normal sm:text-[11px] lg:text-sm lg:tracking-wide">
          Live Updates

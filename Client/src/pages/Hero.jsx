@@ -159,7 +159,7 @@ function HeroAdmissionSection() {
             {/* Overlay */}
             <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(16,20,40,0.72)_0%,rgba(16,20,40,0.55)_45%,rgba(16,20,40,0.3)_100%)]" />
             {/* Content */}
-            <div className="relative z-10 flex min-h-full flex-col justify-between px-4 py-2 sm:px-6 lg:px-8 lg:py-3">
+            <div className="relative z-10 flex min-h-full flex-col justify-between px-4 py-1 sm:px-6 lg:px-8 lg:py-3">
               <div className="max-w-190">
                 {/* Badge */}
                 <div className="hero-left-animate inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1 lg:py-2 text-sm font-semibold text-white backdrop-blur-md">
@@ -167,7 +167,7 @@ function HeroAdmissionSection() {
                   Admissions Open 2026–27
                 </div>
                 {/* Heading */}
-                <h1 className="hero-left-animate mt-2 max-w-180 text-[24px] font-bold leading-[1.05] tracking-tight text-white sm:text-[32px] lg:text-[clamp(32px,3.3vw,52px)]">
+                <h1 className="hero-left-animate mt-1 max-w-180 text-[24px] font-bold leading-[1.05] tracking-tight text-white sm:text-[32px] lg:mt-2 lg:text-[clamp(32px,3.3vw,52px)]">
                   Where Every Child
                   <br />
                   Becomes a Confident
@@ -175,7 +175,7 @@ function HeroAdmissionSection() {
                   Communicator
                 </h1>
                 {/* Inline text */}
-                <div className="hero-left-animate mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm font-semibold text-[#f1a93a] sm:text-base lg:text-xl">
+                <div className="hero-left-animate mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm font-semibold text-[#f1a93a] sm:text-base lg:mt-2 lg:text-xl">
                   <span>CBSE Curriculum</span>
                   <span>|</span>
                   <span>No Donation Policy</span>
@@ -188,7 +188,7 @@ function HeroAdmissionSection() {
                   speaking regardless of background.
                 </p> */}
                 {/* Feature points */}
-                <div className="hero-left-animate mt-2 text-white max-lg:[&>div]:text-sm lg:space-y-1">
+                <div className="hero-left-animate mt-1 text-white max-lg:[&>div]:text-sm lg:mt-2 lg:space-y-1">
                   <div className="flex items-center gap-3 text-base font-medium sm:text-lg">
                     <MapPin size={20} className="text-[#f1a93a]" />
                     <span>Simri Bakhtiyarpur, Saharsa, Bihar, India</span>
@@ -421,28 +421,28 @@ function RadianceAdvantage() {
             stage exposure, and personality-focused learning.
           </p>
         </div>
-        <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-3">
           {advantageData.map((item) => {
             const Icon = item.icon;
             return (
               <div
                 key={item.id}
-                className="group flex min-h-72.5 flex-col rounded-2xl border border-[#EAE7ED] bg-white p-8 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-[#BFA5C4] hover:shadow-[0_12px_30px_rgba(64,35,68,0.07)] sm:p-9"
+                className="group flex flex-col rounded-2xl border border-[#EAE7ED] bg-white p-4 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-[#BFA5C4] hover:shadow-[0_12px_30px_rgba(64,35,68,0.07)] sm:p-5"
               >
-                <div className="mb-12">
+                <div className="mb-2 flex items-center gap-3">
                   <Icon
                     size={30}
                     strokeWidth={1.9}
-                    className="text-[#402344] transition-colors duration-300 group-hover:text-[#D58A26]"
+                    className="shrink-0 text-[#402344] transition-colors duration-300 group-hover:text-[#D58A26]"
                   />
+                  <h3 className="font-serif text-lg font-bold leading-snug text-[#25202A] xl:text-xl">
+                    {item.title}
+                  </h3>
                 </div>
-                <h3 className="mb-4 font-serif text-xl font-bold leading-snug text-[#25202A] sm:text-2xl">
-                  {item.title}
-                </h3>
-                <p className="text-sm leading-7 text-[#777280] sm:text-base">
+                <p className="text-sm leading-6 text-[#777280] sm:text-base">
                   {item.description}
                 </p>
-                <div className="mt-auto flex justify-end pt-7">
+                <div className="mt-auto flex justify-end pt-2">
                   <CircleCheck
                     size={21}
                     strokeWidth={1.8}

@@ -100,7 +100,7 @@ const Contact = () => {
     );
 
   const cardStyle =
-    "contact-info-card flex min-h-[235px] items-start gap-4 rounded-2xl border border-[#E2E8F0] bg-white p-6 transition-shadow duration-300 hover:shadow-md";
+    "contact-info-card flex items-start gap-3 rounded-2xl border border-[#E2E8F0] bg-white p-4 transition-shadow duration-300 hover:shadow-md";
 
   return (
     <main className="w-full">
@@ -123,15 +123,15 @@ const Contact = () => {
         <div className="absolute inset-0 bg-linear-to-r from-[#FFE59D]/40 via-[#FFF3D1]/40 to-[#003D33]/56" />
 
         {/* Main Content */}
-        <div className="relative z-10 mx-auto flex min-h-65 max-w-7xl flex-col justify-center px-6 py-6 sm:px-10 md:min-h-75 md:py-8 lg:px-14">
+        <div className="relative z-10 mx-auto flex max-w-7xl flex-col justify-center px-5 py-2.5 sm:px-10 lg:px-14 lg:py-5">
 
           {/* Small Heading */}
-          <p className="mb-5 text-sm font-bold uppercase tracking-[5px] text-[#F2A900]">
+          <p className="mb-1 text-xs font-bold uppercase tracking-[5px] text-[#F2A900] lg:mb-2 lg:text-sm">
             Contact Us
           </p>
 
           {/* Main Heading */}
-          <h1 className="max-w-4xl font-serif text-4xl font-bold leading-[1.12] text-white sm:text-5xl md:text-6xl lg:text-[76px]">
+          <h1 className="max-w-4xl font-serif text-[26px] font-bold leading-[1.12] text-white sm:text-[32px] md:text-4xl lg:text-6xl">
             We Are Always
             <span className="block text-[#F2A900]">
               Here for You
@@ -139,7 +139,7 @@ const Contact = () => {
           </h1>
 
           {/* Paragraph */}
-          <p className="mt-7 max-w-3xl text-base leading-8 text-white/95 sm:text-lg md:text-xl">
+          <p className="mt-1.5 max-w-3xl text-sm leading-5 text-white/95 sm:text-base lg:mt-3 lg:text-lg lg:leading-6">
             Have a question? Need guidance? We are just a
             message away.
             <span className="block">
@@ -148,7 +148,7 @@ const Contact = () => {
           </p>
 
           {/* Hero Contact Items */}
-          <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-3 grid grid-cols-2 gap-x-2 gap-y-2 sm:gap-x-3 lg:mt-5 lg:grid-cols-4 lg:gap-y-3">
 
             {contactItems.map((item, index) => {
               const Icon = item.icon;
@@ -156,21 +156,21 @@ const Contact = () => {
               return (
                 <div
                   key={index}
-                  className="flex items-center gap-3 border-l border-white/25 pl-4"
+                  className="flex items-center gap-1.5 sm:gap-3 sm:border-l sm:border-white/25 sm:pl-4"
                 >
 
                   {/* Icon */}
-                  <div className="flex h-13 w-13 shrink-0 items-center justify-center rounded-full border-2 border-[#F2A900] text-white">
-                    <Icon size={21} strokeWidth={1.8} />
+                  <div className="flex size-8 shrink-0 items-center justify-center rounded-full border-2 border-[#F2A900] text-white sm:size-11">
+                    <Icon size={21} strokeWidth={1.8} className="max-sm:size-4" />
                   </div>
 
                   {/* Text */}
                   <div>
-                    <h3 className="text-sm font-bold text-white">
+                    <h3 className="text-xs font-bold text-white sm:text-sm">
                       {item.title}
                     </h3>
 
-                    <p className="mt-1 text-xs text-white/80">
+                    <p className="mt-0.5 text-[11px] leading-4 text-white/80 sm:mt-1 sm:text-xs">
                       {item.text}
                     </p>
                   </div>
@@ -191,17 +191,17 @@ const Contact = () => {
         ref={sectionRef}
         className="w-full bg-[#F7FAFB] px-5 py-5 sm:px-8 lg:px-10 lg:py-7"
       >
-        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-4">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-4">
 
           {/* Card 1 - Call Us */}
           <div className={cardStyle}>
 
-            <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-[#075B4B] text-white">
+            <div className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-[#075B4B] text-white">
               <Phone size={25} strokeWidth={1.8} />
             </div>
 
             <div className="min-w-0">
-              <h3 className="mb-3 text-xl font-semibold text-[#102C50]">
+              <h3 className="mb-1 text-xl font-semibold text-[#102C50]">
                 Call Us
               </h3>
 
@@ -209,7 +209,7 @@ const Contact = () => {
                 <>
                   <a
                     href={`tel:${school.phone1.replace(/\s/g, "")}`}
-                    className="block text-[15px] leading-7 text-[#27384C] hover:underline"
+                    className="block text-[15px] leading-6 text-[#27384C] hover:underline"
                   >
                     {school.phone1}
                   </a>
@@ -217,19 +217,19 @@ const Contact = () => {
                   {school.phone2 && (
                     <a
                       href={`tel:${school.phone2.replace(/\s/g, "")}`}
-                      className="block text-[15px] leading-7 text-[#27384C] hover:underline"
+                      className="block text-[15px] leading-6 text-[#27384C] hover:underline"
                     >
                       {school.phone2}
                     </a>
                   )}
                 </>
               ) : (
-                <p className="text-sm leading-7 text-[#64748B]">
+                <p className="text-sm leading-6 text-[#64748B]">
                   School phone number will be added here.
                 </p>
               )}
 
-              <p className="mt-5 text-sm leading-6 text-[#64748B]">
+              <p className="mt-2 text-sm leading-6 text-[#64748B]">
                 For admissions and school enquiries.
               </p>
             </div>
@@ -239,29 +239,29 @@ const Contact = () => {
           {/* Card 2 - Email Us */}
           <div className={cardStyle}>
 
-            <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-[#1675D1] text-white">
+            <div className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-[#1675D1] text-white">
               <Mail size={25} strokeWidth={1.8} />
             </div>
 
             <div className="min-w-0">
-              <h3 className="mb-3 text-xl font-semibold text-[#102C50]">
+              <h3 className="mb-1 text-xl font-semibold text-[#102C50]">
                 Email Us
               </h3>
 
               {school.email ? (
                 <a
                   href={`mailto:${school.email}`}
-                  className="block break-all text-[15px] leading-7 text-[#27384C] hover:underline"
+                  className="block break-all text-[15px] leading-6 text-[#27384C] hover:underline"
                 >
                   {school.email}
                 </a>
               ) : (
-                <p className="text-sm leading-7 text-[#64748B]">
+                <p className="text-sm leading-6 text-[#64748B]">
                   School email address will be added here.
                 </p>
               )}
 
-              <p className="mt-5 text-sm leading-6 text-[#64748B]">
+              <p className="mt-2 text-sm leading-6 text-[#64748B]">
                 We usually respond
                 within 24 hours.
               </p>
@@ -272,16 +272,16 @@ const Contact = () => {
           {/* Card 3 - Visit Us */}
           <div className={cardStyle}>
 
-            <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-[#E83E58] text-white">
+            <div className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-[#E83E58] text-white">
               <MapPin size={25} strokeWidth={1.8} />
             </div>
 
             <div className="min-w-0">
-              <h3 className="mb-3 text-xl font-semibold text-[#102C50]">
+              <h3 className="mb-1 text-xl font-semibold text-[#102C50]">
                 Visit Us
               </h3>
 
-              <p className="text-[15px] leading-7 text-[#27384C]">
+              <p className="text-[15px] leading-6 text-[#27384C]">
                 {school.address}
                 <br />
                 {school.city}
@@ -291,7 +291,7 @@ const Contact = () => {
                 href={mapLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#1261B3] hover:underline"
+                className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-[#1261B3] hover:underline"
               >
                 Get Directions
                 <ArrowRight size={17} />
@@ -303,12 +303,12 @@ const Contact = () => {
           {/* Card 4 - Our Timings */}
           <div className={cardStyle}>
 
-            <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-[#6D28D9] text-white">
+            <div className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-[#6D28D9] text-white">
               <Clock3 size={25} strokeWidth={1.8} />
             </div>
 
             <div className="min-w-0">
-              <h3 className="mb-3 text-xl font-semibold text-[#102C50]">
+              <h3 className="mb-1 text-xl font-semibold text-[#102C50]">
                 Our Timings
               </h3>
 
@@ -321,7 +321,7 @@ const Contact = () => {
                   "Hours to be confirmed"}
               </p>
 
-              <p className="mt-5 text-[15px] text-[#27384C]">
+              <p className="mt-2 text-[15px] text-[#27384C]">
                 Sunday
               </p>
 

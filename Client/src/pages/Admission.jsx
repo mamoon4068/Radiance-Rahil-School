@@ -217,35 +217,35 @@ export default function Admissions() {
     <main ref={pageRef} className="w-full overflow-x-clip bg-white font-sans text-[#102C50]">
       {/* HERO — clean layout, one real school photograph */}
       <section className="border-b border-[#E6ECEF] bg-[#FAFBFC]">
-        <div className="mx-auto grid max-w-7xl items-center gap-7 px-5 py-8 sm:px-8 md:py-10 lg:grid-cols-2 lg:gap-16 lg:px-10 lg:py-12">
+        <div className="mx-auto grid max-w-7xl items-center gap-5 px-5 py-3 sm:px-8 md:py-5 lg:grid-cols-2 lg:gap-16 lg:px-10 lg:py-7">
           <div>
             {/* <p className="ad-hero inline-flex items-center gap-2 text-sm font-semibold text-[#08768A]">
               <span className="h-0.5 w-7 " /> Admissions {SCHOOL.session}
             </p> */}
-            <h1 className="ad-hero mt-5 max-w-xl text-[40px] font-bold leading-[1.12] tracking-tight sm:text-[50px] lg:text-[56px]">
+            <h1 className="ad-hero max-w-xl text-[30px] font-bold leading-[1.12] tracking-tight sm:text-[38px] lg:mt-2 lg:text-[56px]">
               A welcoming start for <span className="text-[#08768A]">every child.</span>
             </h1>
-            <p className="ad-hero mt-5 max-w-lg text-base leading-8 text-slate-600">
+            <p className="ad-hero mt-2 max-w-lg text-sm leading-6 text-slate-600 lg:mt-5 lg:text-base lg:leading-8">
               Choosing a school is an important decision. At {SCHOOL.name}, families can enquire about Nursery to Class 8, our CBSE-oriented learning approach and school transport.
             </p>
-            <div className="ad-hero mt-7 flex flex-wrap items-center gap-4">
+            <div className="ad-hero mt-3 grid max-w-[360px] grid-cols-2 gap-2 text-center text-xs font-semibold sm:text-[13px] lg:mt-7">
               <button
                 type="button"
                 onClick={scrollToForm}
-                className="inline-flex items-center gap-2 rounded-md bg-[#E9AA53]  px-6 py-3.5 text-sm font-semibold text-black transition-colors hover:bg-[#e5f4f7] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d6e6e9]"
+                className="inline-flex min-h-11 items-center justify-center gap-1 rounded-md bg-[#E9AA53] px-2 py-1 text-black transition-colors hover:bg-[#e5f4f7] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d6e6e9]"
               >
-                Ask about admission <ArrowRight size={17} />
+                Ask about admission <ArrowRight size={14} className="hidden shrink-0 sm:block" />
               </button>
-              <a href="#admission-classes" className="border-b border-[#102C50] py-1 text-sm font-semibold transition-colors hover:border-[#08768A] hover:text-[#08768A]">
+              <a href="#admission-classes" className="inline-flex min-h-11 items-center justify-center rounded-md border border-[#102C50] px-2 py-1 transition-colors hover:border-[#08768A] hover:text-[#08768A]">
                 Explore classes
               </a>
             </div>
-            <div className="ad-hero mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-[#E3E9ED] pt-5 text-sm text-slate-600">
+            <div className="ad-hero mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-[#E3E9ED] pt-2 text-xs text-slate-600 lg:mt-8 lg:gap-x-5 lg:gap-y-2 lg:pt-5 lg:text-sm">
               <span className="inline-flex items-center gap-2"><School size={16} className="text-[#08768A]" /> Nursery – Class 8</span>
               <span className="inline-flex items-center gap-2"><BusFront size={16} className="text-[#08768A]" /> School transport</span>
             </div>
           </div>
-          <div className="ad-hero relative min-h-60 overflow-hidden rounded-md bg-[#DDE9EB] sm:min-h-72 lg:h-88">
+          <div className="ad-hero relative min-h-56 overflow-hidden rounded-md bg-[#DDE9EB] sm:min-h-68 lg:h-84">
             {SCHOOL.heroImage ? (
               <img
                 src={SCHOOL.heroImage}
@@ -322,12 +322,12 @@ export default function Admissions() {
             title="How to get started"
             description="Start by sharing a few details about your child. Our school office can then explain what to do next."
           />
-          <div className="mt-10 grid gap-7 md:grid-cols-3 md:gap-8">
+          <div className="mt-5 grid gap-y-4 md:grid-cols-3 md:gap-x-5">
             {steps.map((step) => (
-              <div key={step.no} className="ad-reveal  pt-5">
-                <div className="text-sm font-bold text-[#08768A]">{step.no}</div>
-                <h3 className="mt-3 text-xl font-bold">{step.title}</h3>
-                <p className="mt-2 max-w-xs text-sm leading-7 text-slate-600">{step.description}</p>
+              <div key={step.no} className="ad-reveal grid grid-cols-[auto_1fr] content-start items-baseline gap-x-2 gap-y-1">
+                <span className="text-sm font-bold tabular-nums text-[#08768A]">{step.no}</span>
+                <h3 className="text-lg font-bold md:text-base lg:text-xl">{step.title}</h3>
+                <p className="col-start-2 text-sm leading-6 text-slate-600">{step.description}</p>
               </div>
             ))}
           </div>

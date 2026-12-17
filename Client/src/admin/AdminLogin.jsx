@@ -110,7 +110,7 @@ const AdminLogin = () => {
 
       // Redirect to admin dashboard
 
-      const destination = state?.from === "/admin/admissionenquiries"
+      const destination = ["/admin/admissionenquiries", "/admin/ticker"].includes(state?.from)
         ? state.from
         : "/admin/notices-events";
 

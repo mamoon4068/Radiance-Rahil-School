@@ -227,7 +227,6 @@ export default function Curriculum() {
     <main
       ref={pageRef}
       className="overflow-hidden bg-[#F8FAF8] text-[#17354A]"
-      style={{ fontFamily: "'Nunito Sans', sans-serif" }}
     >
       {/* ==================================
           1. HERO SECTION
@@ -244,34 +243,31 @@ export default function Curriculum() {
   {/* Background overlay - keeps text readable */}
   <div className="pointer-events-none absolute inset-0 bg-[#EDF6F2]/85" />
 
-  <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-y-8 px-5 pt-8 pb-12 sm:px-8 lg:grid-cols-2 lg:gap-x-16 lg:px-10 lg:pt-12">
+  <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-y-3 px-4 pt-3 pb-6 sm:px-8 lg:grid-cols-[1.2fr_1fr] lg:gap-x-8 lg:px-10 lg:pb-4">
 
     {/* Left content */}
 
     <div>
-      <div className="curr-hero mb-6 inline-flex items-center gap-2 rounded-full border border-[#C9E7DB] bg-white px-4 py-2 text-xs font-bold text-[#F2A900] sm:text-sm">
+      <div className="curr-hero mb-1 inline-flex items-center gap-2 rounded-full border border-[#C9E7DB] bg-white px-4 py-2 text-xs font-bold text-[#F2A900] sm:text-sm">
         <BookOpen size={16} />
         Our Curriculum
       </div>
 
-      <h1 className="curr-hero max-w-xl text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl lg:text-[54px]">
+      <h1 className="curr-hero text-[26px] font-extrabold leading-[1.12] tracking-tight sm:text-3xl lg:text-[34px]">
         A better way
         <span className="block text-[#F2A900]">
           to learn and grow.
         </span>
       </h1>
 
-      <p className="curr-hero mt-6 max-w-lg text-base leading-8 text-[#617783] sm:text-lg">
-        At Radiance Rahil International School,
-        we want children to understand what they
-        learn, ask questions and feel confident
-        about trying something new.
+      <p className="curr-hero mt-2 text-sm leading-5 text-[#526975] lg:leading-6">
+        At Radiance Rahil International School, we encourage understanding, curiosity, confidence, and exploration.
       </p>
 
-      <div className="curr-hero mt-8 flex flex-wrap gap-4">
+      <div className="curr-hero mt-2 flex flex-wrap gap-2">
         <a
           href="#learning-stages"
-          className="inline-flex items-center gap-2 rounded-xl bg-[#F2A900] px-6 py-3.5 text-sm font-bold text-black transition-all duration-300 hover:-translate-y-1 hover:bg-[#e7f0ef] hover:shadow-lg"
+          className="inline-flex min-h-11 items-center gap-1 rounded-xl bg-[#F2A900] px-2 py-2 text-xs sm:px-4 sm:text-sm font-bold text-black transition-all duration-300 hover:-translate-y-1 hover:bg-[#e7f0ef] hover:shadow-lg"
         >
           Explore Curriculum
           <ArrowRight size={18} />
@@ -279,15 +275,15 @@ export default function Curriculum() {
 
         <Link
           to="/admissions"
-          className="inline-flex items-center gap-2 rounded-xl border border-[#C7DCD2] bg-white px-6 py-3.5 text-sm font-bold text-[#17354A] transition-colors hover:border-[#238F85]"
+          className="inline-flex min-h-11 items-center gap-1 rounded-xl border border-[#C7DCD2] bg-white px-2 py-2 text-xs sm:px-4 sm:text-sm font-bold text-[#17354A] transition-colors hover:border-[#238F85]"
         >
           Admissions
           <ArrowUpRight size={17} />
         </Link>
       </div>
 
-      <div className="curr-hero mt-9 flex flex-wrap gap-x-6 gap-y-3">
-        <span className="flex items-center gap-2 text-sm font-semibold text-[#617783]">
+      {/* <div className="curr-hero mt-2 flex flex-wrap gap-x-4 gap-y-1">
+        <span className="flex items-center gap-1 text-xs font-semibold text-[#617783]">
           <CheckCircle2
             size={18}
             className="text-[#F2A900]"
@@ -295,14 +291,14 @@ export default function Curriculum() {
           Strong Basics
         </span>
 
-        <span className="flex items-center gap-2 text-sm font-semibold text-[#617783]">
+        <span className="flex items-center gap-1 text-xs font-semibold text-[#617783]">
           <CheckCircle2
             size={18}
             className="text-[#F2A900]"
           />
           Curious Minds
         </span>
-      </div>
+      </div> */}
     </div>
 
     {/* Right image */}
@@ -310,11 +306,11 @@ export default function Curriculum() {
     <div className="curr-hero relative mx-auto w-full max-w-xl">
       <div className="absolute -right-5 -top-5 h-32 w-32 rounded-full bg-[#F4BC65]/40 blur-2xl" />
 
-      <div className="relative overflow-hidden rounded-[28px] border-[6px] border-white shadow-xl">
+      <div className="relative overflow-hidden rounded-2xl border-4 border-white shadow-xl">
         <img
           src={heroImage}
           alt="Classroom learning activity"
-          className="h-64 w-full object-cover sm:h-80 lg:h-96"
+          className="h-36 w-full object-cover sm:h-40 lg:h-60"
         />
 
         <div className="absolute inset-0 bg-linear-to-t from-[#17354A]/25 to-transparent" />
@@ -322,16 +318,16 @@ export default function Curriculum() {
 
       {/* Floating card */}
 
-      <div className="absolute -bottom-6 left-3 right-3 flex items-center gap-3 rounded-2xl border border-[#E6EFEA] bg-white p-4 shadow-lg sm:-left-5 sm:right-auto sm:max-w-xs">
-        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#E6F4EE] text-[#F2A900]">
-          <GraduationCap size={24} />
+      <div className="absolute -bottom-3 left-3 flex w-fit max-w-[calc(100%-1.5rem)] items-center gap-1.5 rounded-xl border border-[#E6EFEA] bg-white px-2 py-1 shadow-md sm:-left-5">
+        <div className="flex size-7 shrink-0 items-center justify-center rounded-lg bg-[#E6F4EE] text-[#F2A900]">
+          <GraduationCap size={16} />
         </div>
 
         <div>
-          <h3 className="text-sm font-extrabold">
+          <h3 className="text-xs font-extrabold">
             Small steps, big progress
           </h3>
-          <p className="mt-1 text-xs leading-5 text-[#73838B]">
+          <p className="text-[11px] leading-3.5 text-[#536977]">
             Learning something new every day.
           </p>
         </div>
@@ -401,13 +397,15 @@ export default function Curriculum() {
                   key={subject.title}
                   className="curr-reveal group rounded-2xl border border-[#E1EBE5] bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#B8DFD1] hover:shadow-lg"
                 >
-                  <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#E5F4EE] text-[#F2A900] transition-colors duration-300 group-hover:bg-[#238F85] group-hover:text-white">
-                    <Icon size={26} strokeWidth={1.8} />
+                  <div className="flex items-center gap-3">
+                    <div className="flex size-14 shrink-0 items-center justify-center rounded-2xl bg-[#E5F4EE] text-[#F2A900] transition-colors duration-300 group-hover:bg-[#238F85] group-hover:text-white">
+                      <Icon size={26} strokeWidth={1.8} />
+                    </div>
+                    <h3 className="text-lg font-extrabold lg:text-xl">
+                      {subject.title}
+                    </h3>
                   </div>
-
-                  <h3 className="text-xl font-extrabold">
-                    {subject.title}
-                  </h3>
+                
 
                   <p className="mt-3 text-sm leading-7 text-[#687B85]">
                     {subject.description}
@@ -563,19 +561,18 @@ export default function Curriculum() {
                   key={item.title}
                   className="curr-reveal rounded-2xl border border-[#E2ECE6] bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
                 >
-                  <div className="mb-6 flex items-center justify-between">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#E5F3ED] text-[#F2A900]">
+                  <div className="flex items-center gap-2">
+                    <div className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-[#E5F3ED] text-[#F2A900]">
                       <Icon size={23} strokeWidth={1.8} />
                     </div>
 
-                    <span className="text-2xl font-extrabold text-[#D5E8DE]">
+                    <h3 className="text-base font-extrabold xl:text-lg">
+                      {item.title}
+                    </h3>
+                    <span className="ml-auto text-2xl font-extrabold text-[#D5E8DE]">
                       {item.number}
                     </span>
                   </div>
-
-                  <h3 className="text-lg font-extrabold">
-                    {item.title}
-                  </h3>
 
                   <p className="mt-3 text-sm leading-7 text-[#687B85]">
                     {item.description}

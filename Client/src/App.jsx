@@ -13,6 +13,7 @@ import Curriculum from "./pages/Curriculum.jsx";
 import Contact from "./pages/Contact.jsx";
 import NoticesEvents from "./pages/Notice&Event.jsx";
 import AdminLogin from "./admin/AdminLogin.jsx";
+import AdminTicker from "./admin/AdminTicker.jsx";
 import AdminAdmissionEnquiries from "./admin/AdminAdmissionEnquiries.jsx";
 import ManageNoticesEvents from "./admin/ManageNoticesEvents.jsx";
 import WhatsAppButton from "./component/WhatsAppButton.jsx";
@@ -46,6 +47,11 @@ export default function App() {
     return (
       <Routes>
         <Route path="/admin/login" element={<AdminLogin />} />
+        <Route path="/admin/ticker" element={
+          sessionStorage.getItem("adminToken")
+            ? <AdminTicker />
+            : <Navigate to="/admin/login" state={{ from: "/admin/ticker" }} replace />
+        } />
         <Route
           path="/admin/notices-events"
           element={

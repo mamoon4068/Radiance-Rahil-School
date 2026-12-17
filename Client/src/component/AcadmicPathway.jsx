@@ -123,30 +123,29 @@ const AcademicPathway = () => {
             ACADEMIC PATHWAY CARDS
         ================================= */}
 
-        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {pathways.map((item) => {
             const Icon = item.icon;
 
             return (
               <div
                 key={item.id}
-                className="group rounded-2xl border border-[#ECE5EE] bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:border-[#C8B2CD] hover:shadow-lg hover:shadow-purple-950/5"
+                className="group rounded-2xl border border-[#ECE5EE] bg-white p-4 transition-all duration-300 hover:-translate-y-1 hover:border-[#C8B2CD] hover:shadow-lg hover:shadow-purple-950/5 sm:p-5"
               >
-                <div className="mb-8 flex items-center justify-between">
-                  <div className="flex h-13 w-13 items-center justify-center rounded-xl bg-[#FFF2E1] text-[#F2A900]">
+                <div className="mb-3 flex items-center gap-2">
+                  <div className="flex size-13 shrink-0 items-center justify-center rounded-xl bg-[#FFF2E1] text-[#F2A900] lg:max-xl:size-10">
                     <Icon size={25} strokeWidth={1.8} />
                   </div>
 
-                  <span className="text-sm font-semibold text-[#B7A6BA]">
+                  <h3 className="min-w-0 text-base font-bold text-[#29212E] xl:text-lg">
+                    {item.title}
+                  </h3>
+                  <span className="ml-auto shrink-0 text-sm font-semibold text-[#B7A6BA]">
                     {item.id}
                   </span>
                 </div>
 
-                <h3 className="mb-3 text-xl font-bold text-[#29212E]">
-                  {item.title}
-                </h3>
-
-                <p className="text-sm leading-7 text-[#777280]">
+                <p className="text-sm leading-6 text-[#777280]">
                   {item.description}
                 </p>
               </div>
@@ -192,9 +191,8 @@ const AcademicPathway = () => {
                   key={item.id}
                   className="group flex h-full flex-col rounded-2xl border border-[#EAE4ED] bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:border-[#D6B5DC] hover:shadow-lg hover:shadow-purple-950/5"
                 >
-                  <div className="mb-7 flex items-center justify-between">
-
-                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#FFF2E1]">
+                  <div className="flex items-center gap-2">
+                    <div className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-[#FFF2E1]">
                       <Icon
                         size={25}
                         strokeWidth={1.8}
@@ -202,15 +200,14 @@ const AcademicPathway = () => {
                       />
                     </div>
 
+                    <h3 className="font-serif text-3xl font-bold text-[#402344] lg:max-xl:text-xl">
+                      {item.title}
+                    </h3>
                     <CheckCircle2
                       size={19}
-                      className="text-[#A18BA7]"
+                      className="ml-auto shrink-0 text-[#A18BA7]"
                     />
                   </div>
-
-                  <h3 className="font-serif text-3xl font-bold text-[#402344]">
-                    {item.title}
-                  </h3>
 
                   <h4 className="mt-2 min-h-12 text-sm font-semibold text-[#29212E]">
                     {item.fullName}

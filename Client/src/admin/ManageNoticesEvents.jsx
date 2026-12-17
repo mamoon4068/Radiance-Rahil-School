@@ -22,6 +22,7 @@ import {
   LayoutDashboard,
   Globe,
   ClipboardList,
+  Megaphone,
 } from "lucide-react";
 
 import schoolApi, {
@@ -486,6 +487,14 @@ const ManageNoticesEvents = () => {
           >
             <ClipboardList size={18} />
             Admission Enquiries
+          </Link>
+
+          <Link
+            to="/admin/ticker"
+            className="flex items-center gap-2 rounded-lg px-4 py-3 text-sm hover:bg-white/10"
+          >
+            <Megaphone size={18} />
+            Ticker Bar
           </Link>
 
           {/* View Website */}

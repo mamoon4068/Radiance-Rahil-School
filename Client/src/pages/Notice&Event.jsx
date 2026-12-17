@@ -916,9 +916,9 @@ const NoticesEvents = () => {
       ======================================== */}
 
       <section
-        className="relative flex min-h-80
+        className="relative flex min-h-58
         items-center overflow-hidden bg-[#102C50]
-        bg-cover bg-right md:min-h-95 md:bg-center"
+        bg-cover bg-right md:min-h-68 md:bg-center lg:min-h-76"
         style={{
           backgroundImage: heroImage
             ? `url("${heroImage}")`
@@ -935,7 +935,7 @@ const NoticesEvents = () => {
 
         <div
           className="hero-content relative z-10
-          mx-auto w-full max-w-7xl px-6 py-10 md:py-12
+          mx-auto w-full max-w-7xl px-6 py-3 md:py-5 lg:py-7
           lg:px-10"
         >
           <span
@@ -948,7 +948,7 @@ const NoticesEvents = () => {
           </span>
 
           <h1
-            className="mt-6 text-4xl font-bold
+            className="mt-2 text-4xl font-bold lg:mt-3
             text-white sm:text-5xl lg:text-6xl"
           >
             Notices &{" "}
@@ -958,8 +958,8 @@ const NoticesEvents = () => {
           </h1>
 
           <p
-            className="mt-5 max-w-xl text-sm
-            leading-7 text-white/85 md:text-base"
+            className="mt-2 max-w-xl text-sm lg:mt-3
+            leading-6 text-white/85 md:text-base"
           >
             Stay informed about upcoming school activities,
             important announcements, academic updates and
