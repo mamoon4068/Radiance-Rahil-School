@@ -473,7 +473,6 @@ function ContactFormSection() {
   return (
     <section
       ref={formSectionRef}
-      id="contact-form"
       className="bg-white px-5 py-5 sm:px-8 lg:px-10 lg:py-7"
     >
       <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-2 lg:gap-16">
@@ -508,8 +507,8 @@ function ContactFormSection() {
         </div>
 
         {/* Enquiry form */}
-        <div className="new-contact-form-reveal rounded-2xl border border-[#E1E7EB] bg-[#FAFCFD] p-5 sm:p-8">
-          <h3 className="text-xl font-semibold text-[#102C50]">
+        <div id="contact-form" tabIndex={-1} aria-labelledby="contact-form-title" className="new-contact-form-reveal scroll-mt-28 rounded-2xl border border-[#E1E7EB] bg-[#FAFCFD] p-5 sm:p-8">
+          <h3 id="contact-form-title" className="text-xl font-semibold text-[#102C50]">
             Write to our school
           </h3>
           <p className="mb-7 mt-2 text-sm text-[#64748B]">

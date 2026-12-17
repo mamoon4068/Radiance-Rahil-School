@@ -16,7 +16,7 @@ const WhatsAppButton = () => {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with us on WhatsApp"
-      className="fixed bottom-25 right-10 sm:bottom-10 sm:right-10 z-9999 group flex items-center justify-center"
+      className="fixed bottom-[calc(4.5rem+env(safe-area-inset-bottom))] right-4 lg:bottom-10 lg:right-10 z-9999 group flex items-center justify-center"
     >
       {/* Tooltip */}
       <span className="absolute right-full mr-3 whitespace-nowrap rounded-lg bg-white px-4 py-2 text-sm font-medium text-gray-700 shadow-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300">

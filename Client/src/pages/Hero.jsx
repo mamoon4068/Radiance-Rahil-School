@@ -135,7 +135,7 @@ function HeroAdmissionSection() {
   return (
     <section
       ref={sectionRef}
-      className="w-full bg-[#f4f4f4] px-4 py-3 sm:px-6 lg:px-8"
+      className="w-full bg-[#f4f4f4] px-4 py-1.5 sm:px-6 lg:px-8 lg:py-3"
     >
       <div className="mx-auto  max-w-[1600px] overflow-hidden rounded-[30px] bg-white shadow-[0_10px_40px_rgba(0,0,0,0.08)]">
         <div className="grid grid-cols-1 lg:grid-cols-[1.8fr_0.8fr] lg:items-stretch">
@@ -159,15 +159,15 @@ function HeroAdmissionSection() {
             {/* Overlay */}
             <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(16,20,40,0.72)_0%,rgba(16,20,40,0.55)_45%,rgba(16,20,40,0.3)_100%)]" />
             {/* Content */}
-            <div className="relative z-10 flex min-h-full flex-col justify-between px-4 py-3 sm:px-6 lg:px-8">
+            <div className="relative z-10 flex min-h-full flex-col justify-between px-4 py-2 sm:px-6 lg:px-8 lg:py-3">
               <div className="max-w-190">
                 {/* Badge */}
-                <div className="hero-left-animate inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold text-white backdrop-blur-md">
+                <div className="hero-left-animate inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1 lg:py-2 text-sm font-semibold text-white backdrop-blur-md">
                   <Sparkles size={16} className="text-[#f1b347]" />
                   Admissions Open 2026–27
                 </div>
                 {/* Heading */}
-                <h1 className="hero-left-animate mt-3 max-w-180 text-[32px] font-bold leading-[1.05] tracking-tight text-white sm:text-[44px] lg:text-[clamp(36px,3.7vw,58px)]">
+                <h1 className="hero-left-animate mt-2 max-w-180 text-[24px] font-bold leading-[1.05] tracking-tight text-white sm:text-[32px] lg:text-[clamp(32px,3.3vw,52px)]">
                   Where Every Child
                   <br />
                   Becomes a Confident
@@ -175,7 +175,7 @@ function HeroAdmissionSection() {
                   Communicator
                 </h1>
                 {/* Inline text */}
-                <div className="hero-left-animate mt-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-base font-semibold text-[#f1a93a] sm:text-lg lg:text-xl">
+                <div className="hero-left-animate mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm font-semibold text-[#f1a93a] sm:text-base lg:text-xl">
                   <span>CBSE Curriculum</span>
                   <span>|</span>
                   <span>No Donation Policy</span>
@@ -183,12 +183,12 @@ function HeroAdmissionSection() {
                   <span>Affordable Fees</span>
                 </div>
                 {/* Paragraph */}
-                <p className="hero-left-animate mt-3 max-w-175 text-base leading-6 text-white/95 sm:text-lg">
+                {/* <p className="hero-left-animate mt-3 max-w-175 text-base leading-6 text-white/95 sm:text-lg">
                   ✨ Within 6–8 months, every child gains confidence in English
                   speaking regardless of background.
-                </p>
+                </p> */}
                 {/* Feature points */}
-                <div className="hero-left-animate mt-3 space-y-1 text-white">
+                <div className="hero-left-animate mt-2 text-white max-lg:[&>div]:text-sm lg:space-y-1">
                   <div className="flex items-center gap-3 text-base font-medium sm:text-lg">
                     <MapPin size={20} className="text-[#f1a93a]" />
                     <span>Simri Bakhtiyarpur, Saharsa, Bihar, India</span>
@@ -203,7 +203,7 @@ function HeroAdmissionSection() {
                   </div>
                 </div>
                 {/* Apply button */}
-                <div className="hero-left-animate mt-3">
+                <div className="hero-left-animate mt-1 lg:mt-2">
                   <button className="inline-flex items-center gap-3 rounded-xl  px-6 py-3 text-base lg:px-6 lg:py-2.5 font-bold bg-[#e9a74b] text-[#302038] transition-colors duration-300 hover:bg-white">
                     <Send size={20} />
                     APPLY NOW
@@ -211,7 +211,7 @@ function HeroAdmissionSection() {
                 </div>
               </div>
               {/* Bottom controls */}
-              <div className="hero-left-animate mt-3 flex items-center justify-between gap-4">
+              <div className="hero-left-animate mt-1 flex items-center justify-between gap-4 lg:mt-2">
                 <div className="flex items-center gap-3">
                   <button
                     onClick={prevSlide}
@@ -243,18 +243,18 @@ function HeroAdmissionSection() {
             </div>
           </div>
           {/* RIGHT SIDE */}
-          <div className="relative self-start bg-[#f7f7f7] px-5 pt-3 pb-2 sm:px-6 lg:px-7">
-            <div className="hero-right-animate rounded-3xl bg-white px-6 pt-3 pb-3 shadow-[0_8px_30px_rgba(0,0,0,0.08)] sm:px-7">
-              <h2 className="text-center font-serif text-[38px] font-bold leading-tight text-[#2f2b33]">
+          <div className="relative self-start bg-[#f7f7f7] px-5 py-1 sm:px-6 lg:px-7 lg:pt-3 lg:pb-2">
+            <div className="hero-right-animate rounded-3xl bg-white px-6 py-2 shadow-[0_8px_30px_rgba(0,0,0,0.08)] sm:px-7 lg:py-3">
+              <h2 className="text-center font-serif text-[30px] sm:text-[32px] font-bold leading-tight text-[#2f2b33]">
                 Admission Enquiry
               </h2>
-              <p className="mt-2 text-center text-[18px] text-[#75707c]">
+              <p className="mt-1 text-center text-base text-[#75707c]">
                 Academic Year 2026-2027
               </p>
-              <form onSubmit={handleSubmit} className="mt-3 flex flex-col gap-y-2">
+              <form onSubmit={handleSubmit} className="mt-2 grid grid-cols-1 gap-x-4 gap-y-1 sm:grid-cols-2 sm:gap-y-2 lg:grid-cols-1">
                 {/* Campus Branch */}
                 {/* <div className="hero-right-animate">
-                  <label className="mb-2 block text-[15px] font-semibold text-[#2d2a30]">
+                  <label className="mb-1 block text-[15px] font-semibold text-[#2d2a30]">
                     Campus Branch*
                   </label>
                   <select
@@ -262,7 +262,7 @@ function HeroAdmissionSection() {
                     value={formData.campusBranch}
                     onChange={handleChange}
                     required
-                    className="h-14 w-full rounded-xl border border-[#d9d6dc] px-4 text-[18px] text-[#423d47] outline-none transition focus:border-[#5a2b63]"
+                    className="h-11 w-full rounded-xl border border-[#d9d6dc] px-4 text-[18px] text-[#423d47] outline-none transition focus:border-[#5a2b63]"
                   >
                     <option value="">Select Branch</option>
                     {branches.map((branch) => (
@@ -274,7 +274,7 @@ function HeroAdmissionSection() {
                 </div> */}
                 {/* Student Name */}
                 <div className="hero-right-animate">
-                  <label className="mb-2 block text-[15px] font-semibold text-[#2d2a30]">
+                  <label className="mb-1 block text-[15px] font-semibold text-[#2d2a30]">
                     Student Name*
                   </label>
                   <input
@@ -284,12 +284,12 @@ function HeroAdmissionSection() {
                     onChange={handleChange}
                     placeholder="Enter student name"
                     required
-                    className="h-14 w-full rounded-xl border border-[#d9d6dc] px-4 text-[18px] text-[#423d47] outline-none transition focus:border-[#5a2b63]"
+                    className="h-11 w-full rounded-xl border border-[#d9d6dc] px-4 text-[18px] text-[#423d47] outline-none transition focus:border-[#5a2b63]"
                   />
                 </div>
                 {/* Grade Required */}
                 <div className="hero-right-animate">
-                  <label className="mb-2 block text-[15px] font-semibold text-[#2d2a30]">
+                  <label className="mb-1 block text-[15px] font-semibold text-[#2d2a30]">
                     Grade Required*
                   </label>
                   <select
@@ -297,7 +297,7 @@ function HeroAdmissionSection() {
                     value={formData.gradeRequired}
                     onChange={handleChange}
                     required
-                    className="h-14 w-full rounded-xl border border-[#d9d6dc] px-4 text-[18px] text-[#423d47] outline-none transition focus:border-[#5a2b63]"
+                    className="h-11 w-full rounded-xl border border-[#d9d6dc] px-4 text-[18px] text-[#423d47] outline-none transition focus:border-[#5a2b63]"
                   >
                     <option value="">Select Class</option>
                     {classes.map((item) => (
@@ -309,7 +309,7 @@ function HeroAdmissionSection() {
                 </div>
                 {/* Parent Name */}
                 <div className="hero-right-animate">
-                  <label className="mb-2 block text-[15px] font-semibold text-[#2d2a30]">
+                  <label className="mb-1 block text-[15px] font-semibold text-[#2d2a30]">
                     Parent's Name*
                   </label>
                   <input
@@ -319,7 +319,7 @@ function HeroAdmissionSection() {
                     onChange={handleChange}
                     placeholder="Enter parent's name"
                     required
-                    className="h-14 w-full rounded-xl border border-[#d9d6dc] px-4 text-[18px] text-[#423d47] outline-none transition focus:border-[#5a2b63]"
+                    className="h-11 w-full rounded-xl border border-[#d9d6dc] px-4 text-[18px] text-[#423d47] outline-none transition focus:border-[#5a2b63]"
                   />
                 </div>
                 {/* Phone */}
@@ -339,10 +339,10 @@ function HeroAdmissionSection() {
                   />
                 </div>
                 {/* Button */}
-                <div className="hero-right-animate pt-2">
+                <div className="hero-right-animate col-span-full pt-1">
                   <button
                     type="submit"
-                    className="h-14 w-full rounded-xl bg-[#E9AA53] text-[18px] font-bold text-black transition hover:bg-[#f8f6f5]"
+                    className="h-11 w-full rounded-xl bg-[#E9AA53] text-[18px] font-bold text-black transition hover:bg-[#f8f6f5]"
                   >
                     SUBMIT APPLICATION
                   </button>

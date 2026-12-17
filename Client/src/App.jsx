@@ -20,18 +20,27 @@ import SmoothScroll from "./component/SmoothScroll.jsx";
 
 
 export default function App() {
-  const { pathname, hash } = useLocation();
+  const { pathname, hash, key } = useLocation();
 
   useEffect(() => {
-    if (hash) {
-      document.getElementById(hash.slice(1))?.scrollIntoView({ block: "center" });
-    } else {
+    if (!hash) {
       window.scrollTo({ top: 0, left: 0, behavior: "instant" });
     }
 
-    const frame = requestAnimationFrame(() => ScrollTrigger.refresh());
+    const frame = requestAnimationFrame(() => {
+      ScrollTrigger.refresh();
+      if (!hash) return;
+
+      const target = document.getElementById(hash.slice(1));
+      if (hash === "#contact-form") {
+        target?.scrollIntoView({ block: "start", behavior: "instant" });
+        target?.focus({ preventScroll: true });
+      } else {
+        target?.scrollIntoView({ block: hash === "#admission-enquiry" ? "start" : "center" });
+      }
+    });
     return () => cancelAnimationFrame(frame);
-  }, [pathname, hash]);
+  }, [pathname, hash, key]);
 
   if (/^\/admin(?:\/|$)/i.test(pathname)) {
     return (

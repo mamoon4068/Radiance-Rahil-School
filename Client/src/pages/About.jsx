@@ -168,20 +168,20 @@ export default function About() {
               <div className="absolute inset-0 bg-linear-to-t from-[#102C50]/40 via-transparent to-transparent" />
             </div>
 
-            <div className="absolute -bottom-5 left-4 right-4 max-w-77.5 rounded-2xl border border-slate-100 bg-white p-5 shadow-xl sm:left-auto sm:-right-4">
-              <div className="flex items-center gap-3">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#FFF4D8]">
+            <div className="absolute -bottom-6 left-4 right-4 max-w-56 rounded-xl border border-slate-100 bg-white p-2 shadow-xl sm:left-auto sm:-right-4 lg:-bottom-5 lg:max-w-77.5 lg:rounded-2xl lg:p-5">
+              <div className="flex items-center gap-1.5 lg:gap-3">
+                <div className="flex size-8 shrink-0 items-center justify-center rounded-xl bg-[#FFF4D8] lg:size-12">
                   <GraduationCap
                     size={25}
-                    className="text-[#A87500]"
+                    className="text-[#A87500] max-lg:size-5"
                   />
                 </div>
 
                 <div>
-                  <p className="font-bold text-[#102C50]">
+                  <p className="text-xs font-bold text-[#102C50] lg:text-base">
                     More Than Classroom Lessons
                   </p>
-                  <p className="mt-1 text-xs text-slate-500">
+                  <p className="mt-0.5 text-[11px] text-slate-500 lg:mt-1 lg:text-xs">
                     Learning • Friendship • Confidence
                   </p>
                 </div>

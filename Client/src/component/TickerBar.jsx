@@ -259,11 +259,11 @@ export default function TickerBar() {
       className="relative z-40 flex h-12 w-full items-center overflow-hidden bg-[#102C50] text-white shadow-sm sm:h-14"
     >
       {/* FIXED SCHOOL NOTICE - SAME X-AXIS */}
-      <div className="relative z-10 flex h-full shrink-0 items-center gap-2 bg-[#F2A900] px-3 text-[#102C50] sm:px-5">
-        <Megaphone size={18} className="shrink-0" />
+      <div className="relative z-10 flex h-full shrink-0 items-center gap-1 bg-[#F2A900] px-1 text-[#102C50] sm:px-1.5">
+        <Megaphone size={18} className="h-3 w-3 shrink-0 sm:h-3.5 sm:w-3.5 lg:h-[18px] lg:w-[18px]" />
 
-        <span className="whitespace-nowrap text-[11px] font-extrabold uppercase tracking-wide sm:text-sm">
-          School Notice
+        <span className="whitespace-nowrap text-[9px] font-extrabold uppercase tracking-normal sm:text-[11px] lg:text-sm lg:tracking-wide">
+         Live Updates
         </span>
       </div>
 
