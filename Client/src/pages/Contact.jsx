@@ -123,10 +123,10 @@ const Contact = () => {
         <div className="absolute inset-0 bg-linear-to-r from-[#FFE59D]/40 via-[#FFF3D1]/40 to-[#003D33]/56" />
 
         {/* Main Content */}
-        <div className="relative z-10 mx-auto flex max-w-7xl flex-col justify-center px-5 py-2.5 sm:px-10 lg:px-14 lg:py-5">
+        <div className="min-h-64 sm:min-h-60 lg:min-h-86 relative z-10 mx-auto flex max-w-7xl flex-col justify-center px-4 py-2 sm:px-8 lg:px-14 lg:py-5">
 
           {/* Small Heading */}
-          <p className="mb-1 text-xs font-bold uppercase tracking-[5px] text-[#F2A900] lg:mb-2 lg:text-sm">
+          <p className="leading-[1.35] mb-1 text-xs font-bold uppercase tracking-[5px] text-[#F2A900] lg:mb-2 lg:text-sm">
             Contact Us
           </p>
 
@@ -139,7 +139,7 @@ const Contact = () => {
           </h1>
 
           {/* Paragraph */}
-          <p className="mt-1.5 max-w-3xl text-sm leading-5 text-white/95 sm:text-base lg:mt-3 lg:text-lg lg:leading-6">
+          <p className="mt-1 max-w-3xl text-sm leading-[1.35] text-white/95 sm:text-base lg:mt-3 lg:text-lg">
             Have a question? Need guidance? We are just a
             message away.
             <span className="block">
@@ -148,7 +148,7 @@ const Contact = () => {
           </p>
 
           {/* Hero Contact Items */}
-          <div className="mt-3 grid grid-cols-2 gap-x-2 gap-y-2 sm:gap-x-3 lg:mt-5 lg:grid-cols-4 lg:gap-y-3">
+          <div className="mt-2 grid grid-cols-2 gap-x-2 gap-y-1 sm:gap-x-3 lg:mt-5 lg:grid-cols-4 lg:gap-y-3">
 
             {contactItems.map((item, index) => {
               const Icon = item.icon;
@@ -160,17 +160,17 @@ const Contact = () => {
                 >
 
                   {/* Icon */}
-                  <div className="flex size-8 shrink-0 items-center justify-center rounded-full border-2 border-[#F2A900] text-white sm:size-11">
+                  <div className="flex size-8 shrink-0 items-center justify-center rounded-full border-2 border-[#F2A900] text-white sm:size-9 lg:size-11">
                     <Icon size={21} strokeWidth={1.8} className="max-sm:size-4" />
                   </div>
 
                   {/* Text */}
                   <div>
-                    <h3 className="text-xs font-bold text-white sm:text-sm">
+                    <h3 className="leading-[1.15] text-xs font-bold text-white sm:text-sm">
                       {item.title}
                     </h3>
 
-                    <p className="mt-0.5 text-[11px] leading-4 text-white/80 sm:mt-1 sm:text-xs">
+                    <p className="mt-0.5 text-[11px] leading-4 text-white/80 lg:mt-1 sm:text-xs">
                       {item.text}
                     </p>
                   </div>
@@ -201,7 +201,7 @@ const Contact = () => {
             </div>
 
             <div className="min-w-0">
-              <h3 className="mb-1 text-xl font-semibold text-[#102C50]">
+              <h3 className="leading-[1.15] mb-1 text-xl font-semibold text-[#102C50]">
                 Call Us
               </h3>
 
@@ -224,12 +224,12 @@ const Contact = () => {
                   )}
                 </>
               ) : (
-                <p className="text-sm leading-6 text-[#64748B]">
+                <p className="text-sm leading-[1.35] text-[#64748B]">
                   School phone number will be added here.
                 </p>
               )}
 
-              <p className="mt-2 text-sm leading-6 text-[#64748B]">
+              <p className="mt-2 text-sm leading-[1.35] text-[#64748B]">
                 For admissions and school enquiries.
               </p>
             </div>
@@ -244,7 +244,7 @@ const Contact = () => {
             </div>
 
             <div className="min-w-0">
-              <h3 className="mb-1 text-xl font-semibold text-[#102C50]">
+              <h3 className="leading-[1.15] mb-1 text-xl font-semibold text-[#102C50]">
                 Email Us
               </h3>
 
@@ -256,12 +256,12 @@ const Contact = () => {
                   {school.email}
                 </a>
               ) : (
-                <p className="text-sm leading-6 text-[#64748B]">
+                <p className="text-sm leading-[1.35] text-[#64748B]">
                   School email address will be added here.
                 </p>
               )}
 
-              <p className="mt-2 text-sm leading-6 text-[#64748B]">
+              <p className="mt-2 text-sm leading-[1.35] text-[#64748B]">
                 We usually respond
                 within 24 hours.
               </p>
@@ -277,11 +277,11 @@ const Contact = () => {
             </div>
 
             <div className="min-w-0">
-              <h3 className="mb-1 text-xl font-semibold text-[#102C50]">
+              <h3 className="leading-[1.15] mb-1 text-xl font-semibold text-[#102C50]">
                 Visit Us
               </h3>
 
-              <p className="text-[15px] leading-6 text-[#27384C]">
+              <p className="text-[15px] leading-[1.35] text-[#27384C]">
                 {school.address}
                 <br />
                 {school.city}
@@ -308,24 +308,24 @@ const Contact = () => {
             </div>
 
             <div className="min-w-0">
-              <h3 className="mb-1 text-xl font-semibold text-[#102C50]">
+              <h3 className="leading-[1.15] mb-1 text-xl font-semibold text-[#102C50]">
                 Our Timings
               </h3>
 
-              <p className="text-[15px] text-[#27384C]">
+              <p className="leading-[1.35] text-[15px] text-[#27384C]">
                 Monday - Saturday
               </p>
 
-              <p className="mt-1 text-sm font-semibold text-[#102C50]">
+              <p className="leading-[1.35] mt-1 text-sm font-semibold text-[#102C50]">
                 {school.mondayToSaturday ||
                   "Hours to be confirmed"}
               </p>
 
-              <p className="mt-2 text-[15px] text-[#27384C]">
+              <p className="leading-[1.35] mt-2 text-[15px] text-[#27384C]">
                 Sunday
               </p>
 
-              <p className="mt-1 text-sm font-semibold text-[#102C50]">
+              <p className="leading-[1.35] mt-1 text-sm font-semibold text-[#102C50]">
                 {school.sunday ||
                   "Hours to be confirmed"}
               </p>
@@ -467,8 +467,8 @@ function ContactFormSection() {
   };
 
   const inputClass =
-    "w-full rounded-lg border border-[#DDE5E8] bg-white px-4 py-3 text-[15px] text-[#102C50] outline-none transition-colors focus:border-[#D9A027] focus:ring-2 focus:ring-[#F2A900]/15";
-  const labelClass = "mb-2 block text-sm font-medium text-[#102C50]";
+    "w-full rounded-lg border border-[#DDE5E8] bg-white px-4 py-2 text-[15px] text-[#102C50] outline-none transition-colors focus:border-[#D9A027] focus:ring-2 focus:ring-[#F2A900]/15";
+  const labelClass = "mb-1 block text-sm font-medium text-[#102C50]";
 
   return (
     <section
@@ -478,20 +478,20 @@ function ContactFormSection() {
       <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-2 lg:gap-16">
         {/* Friendly introduction */}
         <div className="new-contact-form-reveal lg:pt-8">
-          <p className="mb-3 text-sm font-semibold text-[#A67500]">
+          <p className="leading-[1.35] mb-3 text-sm font-semibold text-[#A67500]">
             Send us a message
           </p>
-          <h2 className="max-w-lg text-3xl font-bold leading-tight text-[#102C50] sm:text-4xl">
+          <h2 className="max-w-lg text-3xl font-bold leading-[1.08] text-[#102C50] sm:text-4xl">
             Have a question? We're here to help.
           </h2>
-          <p className="mt-5 max-w-lg text-base leading-8 text-[#526575]">
+          <p className="mt-5 max-w-lg text-base leading-[1.35] text-[#526575]">
             Want to know more about admissions, classes or school activities?
             Fill in the form and tell us what you need. We'd be happy to hear
             from you.
           </p>
 
           <div className="mt-8 border-l-4 border-[#F2A900] pl-4">
-            <p className="text-sm font-medium text-[#102C50]">
+            <p className="leading-[1.35] text-sm font-medium text-[#102C50]">
               Prefer to talk to someone?
             </p>
             <a
@@ -500,23 +500,23 @@ function ContactFormSection() {
             >
               {school.phone1}
             </a>
-            <p className="mt-2 text-sm leading-6 text-[#64748B]">
+            <p className="mt-2 text-sm leading-[1.35] text-[#64748B]">
               You can also call the school during office hours.
             </p>
           </div>
         </div>
 
         {/* Enquiry form */}
-        <div id="contact-form" tabIndex={-1} aria-labelledby="contact-form-title" className="new-contact-form-reveal scroll-mt-28 rounded-2xl border border-[#E1E7EB] bg-[#FAFCFD] p-5 sm:p-8">
-          <h3 id="contact-form-title" className="text-xl font-semibold text-[#102C50]">
+        <div id="contact-form" tabIndex={-1} aria-labelledby="contact-form-title" className="new-contact-form-reveal scroll-mt-28 rounded-2xl border border-[#E1E7EB] bg-[#FAFCFD] px-5 py-4 sm:px-8 sm:py-5">
+          <h3 id="contact-form-title" className="leading-[1.15] text-xl font-semibold text-[#102C50]">
             Write to our school
           </h3>
-          <p className="mb-7 mt-2 text-sm text-[#64748B]">
+          <p className="leading-[1.35] mb-4 mt-1 text-sm text-[#64748B]">
             Fields marked * are required.
           </p>
 
-          <form onSubmit={handleSubmit} className="space-y-5">
-            <div className="grid gap-5 sm:grid-cols-2">
+          <form onSubmit={handleSubmit} className="space-y-3">
+            <div className="grid gap-x-5 gap-y-3 sm:grid-cols-2">
               <div>
                 <label htmlFor="school-contact-name" className={labelClass}>
                   Your name *
@@ -597,13 +597,13 @@ function ContactFormSection() {
               </label>
               <textarea
                 id="school-contact-message"
-                className={`${inputClass} min-h-31.25 resize-y`}
+                className={`${inputClass} min-h-20 resize-y`}
                 name="message"
                 placeholder="Tell us how we can help..."
                 value={formData.message}
                 onChange={handleChange}
                 maxLength={2000}
-                rows={4}
+                rows={3}
                 required
               />
             </div>
@@ -612,7 +612,7 @@ function ContactFormSection() {
               <p
                 role={feedbackType === "error" ? "alert" : "status"}
                 aria-live="polite"
-                className={`rounded-lg border p-3 text-sm leading-6 ${
+                className={`rounded-lg border p-3 text-sm leading-[1.35] ${
                   feedbackType === "error"
                     ? "border-red-200 bg-red-50 text-red-700"
                     : "border-[#D9E8DF] bg-[#EFF8F2] text-[#075B4B]"
@@ -625,12 +625,12 @@ function ContactFormSection() {
             <button
               type="submit"
               disabled={sending}
-              className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#F2A900] px-6 py-3.5 text-sm font-semibold text-[#102C50] transition-colors hover:bg-[#E1A100] disabled:cursor-not-allowed disabled:opacity-60"
+              className="mx-auto flex h-10 w-fit items-center justify-center gap-1.5 rounded-lg bg-[#F2A900] px-4 text-xs sm:px-4 sm:text-[13px] font-semibold text-[#102C50] transition-colors hover:bg-[#E1A100] disabled:cursor-not-allowed disabled:opacity-60"
             >
               {sending ? "Sending..." : "Send Enquiry"}
-              {!sending && <ArrowRight size={18} />}
+              {!sending && <ArrowRight size={16} />}
             </button>
-            <p className="text-center text-xs leading-5 text-[#708090]">
+            <p className="text-center text-xs leading-[1.35] text-[#708090]">
               We'll use your details only to reply to your enquiry.
             </p>
           </form>
@@ -687,13 +687,13 @@ function ContactMapSection() {
       <div className="mx-auto max-w-7xl">
         <div className="new-contact-map-reveal mb-8 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <p className="text-sm font-semibold text-[#A67500]">
+            <p className="leading-[1.35] text-sm font-semibold text-[#A67500]">
               Our location
             </p>
-            <h2 className="mt-3 text-3xl font-bold text-[#102C50] sm:text-4xl">
+            <h2 className="leading-[1.08] mt-3 text-3xl font-bold text-[#102C50] sm:text-4xl">
               Come and visit us
             </h2>
-            <p className="mt-4 max-w-xl text-base leading-7 text-[#526575]">
+            <p className="mt-4 max-w-xl text-base leading-[1.35] text-[#526575]">
               We'd love to welcome you to our school. Use the map to find
               the area, and call us if you need directions.
             </p>
@@ -702,7 +702,7 @@ function ContactMapSection() {
             href={directionsUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex w-fit items-center gap-2 rounded-lg border border-[#C9D6DD] bg-white px-5 py-3 text-sm font-semibold text-[#102C50] transition-colors hover:border-[#F2A900]"
+            className="btn-link inline-flex w-fit items-center gap-1.5 rounded-lg border border-[#C9D6DD] bg-white px-4 py-2 text-[13px] font-semibold text-[#102C50] transition-colors hover:border-[#F2A900]"
           >
             Get Directions <ArrowRight size={18} />
           </a>
@@ -721,10 +721,10 @@ function ContactMapSection() {
             <div className="flex items-start gap-3">
               <MapPin size={22} className="mt-1 shrink-0 text-[#075B4B]" />
               <div>
-                <h3 className="font-semibold text-[#102C50]">
+                <h3 className="leading-[1.15] font-semibold text-[#102C50]">
                   Radiance Rahil International School
                 </h3>
-                <p className="mt-1 text-sm leading-6 text-[#64748B]">
+                <p className="mt-1 text-sm leading-[1.35] text-[#64748B]">
                   {school.address}
                 </p>
               </div>

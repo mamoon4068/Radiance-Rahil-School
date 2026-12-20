@@ -468,7 +468,7 @@ const ManageNoticesEvents = () => {
                   setFilter(link.value)
                 }
 
-                className={`flex items-center gap-2 rounded-lg px-4 py-3 text-left text-sm ${
+                className={`flex items-center gap-1.5 rounded-lg px-3 py-2 text-left text-[13px] ${
                   filter === link.value
                     ? "bg-[#F4BD50] text-[#0B2340]"
                     : "hover:bg-white/10"
@@ -483,7 +483,7 @@ const ManageNoticesEvents = () => {
 
           <Link
             to="/admin/admissionenquiries"
-            className="flex items-center gap-2 rounded-lg px-4 py-3 text-sm hover:bg-white/10"
+            className="btn-link flex items-center gap-1.5 rounded-lg px-3 py-2 text-[13px] hover:bg-white/10"
           >
             <ClipboardList size={18} />
             Admission Enquiries
@@ -491,7 +491,7 @@ const ManageNoticesEvents = () => {
 
           <Link
             to="/admin/ticker"
-            className="flex items-center gap-2 rounded-lg px-4 py-3 text-sm hover:bg-white/10"
+            className="btn-link flex items-center gap-1.5 rounded-lg px-3 py-2 text-[13px] hover:bg-white/10"
           >
             <Megaphone size={18} />
             Ticker Bar
@@ -501,7 +501,7 @@ const ManageNoticesEvents = () => {
 
           <Link
             to="/notices&Event"
-            className="flex items-center gap-2 rounded-lg px-4 py-3 text-sm hover:bg-white/10"
+            className="btn-link flex items-center gap-1.5 rounded-lg px-3 py-2 text-[13px] hover:bg-white/10"
           >
             <Globe size={18} />
 
@@ -512,7 +512,7 @@ const ManageNoticesEvents = () => {
 
           <button
             onClick={handleLogout}
-            className="flex items-center gap-2 rounded-lg px-4 py-3 text-sm hover:bg-white/10"
+            className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-[13px] hover:bg-white/10"
           >
             <LogOut size={18} />
 
@@ -757,7 +757,7 @@ const ManageNoticesEvents = () => {
               <button
                 type="submit"
                 disabled={busy || loading}
-                className="inline-flex items-center gap-2 rounded-lg bg-[#0B2340] px-5 py-3 text-sm font-semibold text-white disabled:opacity-50"
+                className="inline-flex items-center gap-1.5 rounded-lg bg-[#0B2340] px-4 py-2 text-[13px] font-semibold text-white disabled:opacity-50"
               >
                 <Plus size={17} />
 
@@ -775,7 +775,7 @@ const ManageNoticesEvents = () => {
                   type="button"
                   onClick={resetForm}
                   disabled={busy}
-                  className="rounded-lg border border-slate-300 px-5 py-3 text-sm"
+                  className="rounded-lg border border-slate-300 px-4 py-2 text-[13px]"
                 >
                   Cancel
                 </button>
@@ -888,7 +888,7 @@ const ManageNoticesEvents = () => {
 
                             title="Change publication status"
 
-                            className={`rounded-full px-3 py-1 text-xs ${
+                            className={`rounded-full px-2.5 py-1 text-xs ${
                               announcement.isPublished
                                 ? "bg-green-100 text-green-800"
                                 : "bg-slate-100 text-slate-600"
@@ -918,7 +918,7 @@ const ManageNoticesEvents = () => {
 
                               aria-label={`Edit ${announcement.title}`}
 
-                              className="rounded-lg bg-blue-50 p-2 text-blue-700"
+                              className="text-sm rounded-lg bg-blue-50 p-1.5 text-blue-700"
                             >
                               <Pencil size={17} />
                             </button>
@@ -936,7 +936,7 @@ const ManageNoticesEvents = () => {
 
                               aria-label={`Delete ${announcement.title}`}
 
-                              className="rounded-lg bg-red-50 p-2 text-red-700"
+                              className="text-sm rounded-lg bg-red-50 p-1.5 text-red-700"
                             >
                               <Trash2 size={17} />
                             </button>

@@ -29,7 +29,7 @@ const Navbar = () => {
           MAIN NAVBAR
       ==================================== */}
 
-      <nav className="flex h-21.25 w-full items-center justify-between gap-2 px-4 sm:px-6 lg:px-5 xl:h-26.5 xl:gap-4 xl:px-8 2xl:px-12">
+      <nav className="flex h-17 w-full items-center justify-between gap-2 px-4 sm:px-6 lg:px-5 xl:h-19 xl:gap-4 xl:px-8 2xl:px-12">
 
         {/* ====================================
             SCHOOL LOGO + SCHOOL NAME
@@ -47,11 +47,11 @@ const Navbar = () => {
           />
 
           <div className="min-w-0">
-            <h1 className="text-[24px] font-bold leading-[1.2] tracking-tight text-[#102C50] max-[420px]:text-[18px]">
+            <h1 className="text-[24px] font-bold leading-[1.15] tracking-tight text-[#102C50] max-[420px]:text-[18px]">
               Radiance Rahil
             </h1>
 
-            <p className="mt-0.5 text-[11px] font-semibold uppercase tracking-[0.6px] text-[#102C50] max-[420px]:text-[9px]">
+            <p className="leading-[1.35] mt-0.5 text-[11px] font-semibold uppercase tracking-[0.6px] text-[#102C50] max-[420px]:text-[9px]">
               International School
             </p>
           </div>
@@ -97,7 +97,7 @@ const Navbar = () => {
 
         <NavLink
           to="/admissions"
-          className="hidden shrink-0 items-center justify-center text-black gap-2 whitespace-nowrap rounded-lg bg-[#E9AA53] px-3 py-3 text-[14px] xl:px-4 font-bold shadow-md shadow-blue-500/20 hover:bg-[#f8f6f5] hover:shadow-lg lg:inline-flex 2xl:px-5 2xl:text-[15px]"
+          className="btn-link hidden shrink-0 items-center justify-center text-black gap-1.5 whitespace-nowrap rounded-lg bg-[#E9AA53] px-2.5 py-2 text-[13px] xl:px-3 font-bold shadow-md shadow-blue-500/20 hover:bg-[#f8f6f5] hover:shadow-lg lg:inline-flex 2xl:px-4 2xl:text-[13px]"
         >
           <span>Apply Now</span>
 
@@ -117,7 +117,7 @@ const Navbar = () => {
           aria-label={isOpen ? "Close menu" : "Open menu"}
           aria-expanded={isOpen}
           aria-controls="mobile-navigation"
-          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-gray-200 text-[#102C50] hover:border-[#ced8ed] hover:bg-blue-50 lg:hidden"
+          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-gray-200 text-[#102C50] hover:border-[#ced8ed] hover:bg-blue-50 lg:hidden"
         >
           {isOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
@@ -163,7 +163,7 @@ const Navbar = () => {
           <NavLink
             to="/admissions"
             onClick={closeMenu}
-            className="mt-3 flex w-full items-center justify-center gap-2 rounded-lg bg-[#E9AA53] px-5 py-3.5 text-[16px] font-bold text-black shadow-md hover:bg-[#102C50]"
+            className="btn-link mt-3 flex w-full items-center justify-center gap-1.5 rounded-lg bg-[#E9AA53] px-4 py-2.5 text-sm font-bold text-black shadow-md hover:bg-[#102C50]"
           >
             Apply Now
 

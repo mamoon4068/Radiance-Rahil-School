@@ -106,7 +106,7 @@ const ActivityCard = ({ item }) => {
       </div>
 
       {/* Title */}
-      <h3 className="text-base font-semibold leading-6 text-[#27222A] sm:text-lg">
+      <h3 className="text-base font-semibold leading-[1.15] text-[#27222A] sm:text-lg">
         {item.title}
       </h3>
     </div>
@@ -130,7 +130,7 @@ const StudentShine = () => {
         </span>
 
         {/* Main Heading */}
-        <h2 className="mt-7 font-serif text-4xl font-bold leading-tight text-[#211D24] sm:text-5xl lg:text-6xl">
+        <h2 className="mt-7 font-serif text-4xl font-bold leading-[1.08] text-[#211D24] sm:text-5xl lg:text-6xl">
           Our Students Shine
           <br />
           <span className="text-[#F2A900]">
@@ -139,7 +139,7 @@ const StudentShine = () => {
         </h2>
 
         {/* Description */}
-        <p className="mx-auto mt-6 max-w-3xl text-base leading-8 text-[#777280] sm:text-lg">
+        <p className="mx-auto mt-6 max-w-3xl text-base leading-[1.35] text-[#777280] sm:text-lg">
           We believe learning goes beyond textbooks.
           Our students grow through creativity,
           communication, leadership, sports and

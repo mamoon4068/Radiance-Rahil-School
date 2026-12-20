@@ -160,7 +160,7 @@ const FAQ = () => {
 
         <div className="faq-heading mb-12 text-center">
 
-          <h2 className="font-serif text-3xl font-bold leading-tight text-[#231E25] sm:text-4xl lg:text-5xl">
+          <h2 className="font-serif text-3xl font-bold leading-[1.08] text-[#231E25] sm:text-4xl lg:text-5xl">
             Frequently Asked{" "}
             <span className="text-[#402344]">
               Questions
@@ -223,11 +223,11 @@ const FAQ = () => {
                     onClick={() => toggleFAQ(index)}
                     aria-expanded={isOpen}
                     aria-controls={`faq-answer-${index}`}
-                    className="flex w-full items-center justify-between gap-5 px-6 py-6 text-left sm:px-7 lg:py-4"
+                    className="text-sm flex w-full items-center justify-between gap-3 px-4 py-4 text-left sm:px-5 lg:py-3"
                   >
 
                     <span
-                      className={`text-base font-semibold leading-6 sm:text-lg ${
+                      className={`text-sm font-semibold leading-5 sm:text-base ${
                         isOpen
                           ? "text-[#402344]"
                           : "text-[#29242D]"
@@ -239,7 +239,7 @@ const FAQ = () => {
                     {/* Plus / Minus Icon */}
 
                     <span
-                      className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full transition-colors duration-300 ${
+                      className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full transition-colors duration-300 ${
                         isOpen
                           ? "bg-[#402344] text-white"
                           : "bg-[#F6F4F7] text-[#402344]"
@@ -264,7 +264,7 @@ const FAQ = () => {
                     className="invisible h-0 overflow-hidden opacity-0"
                   >
                     <div className="border-t border-[#F0EBF2] px-6 pb-6 pt-4 sm:px-7">
-                      <p className="text-sm leading-7 text-[#777280] sm:text-base">
+                      <p className="text-sm leading-[1.35] text-[#777280] sm:text-base">
                         {item.answer}
                       </p>
                     </div>

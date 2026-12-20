@@ -183,34 +183,34 @@ export default function CoCurricular() {
       ====================================== */}
 
       <section className="relative overflow-hidden bg-[#EDF6F2]">
-        <div className="mx-auto grid max-w-7xl items-center gap-y-3 px-5 pt-3 pb-8 sm:px-8 lg:grid-cols-2 lg:gap-x-16 lg:px-10 lg:pt-6">
+        <div className="page-hero mx-auto grid max-w-7xl items-center gap-y-1 px-5 pt-2 pb-6 sm:px-8 lg:grid-cols-2 lg:gap-x-16 lg:px-10 lg:pt-3">
 
           {/* Left content */}
 
           <div>
-            <div className="cc-hero-text mb-2 inline-flex items-center gap-2 rounded-full border border-[#C5E3D9] bg-white px-4 py-1 text-xs font-bold tracking-wide text-[#F2A900] lg:py-2 lg:text-sm">
+            <div className="cc-hero-text mb-1 inline-flex items-center gap-2 rounded-full border border-[#C5E3D9] bg-white px-4 py-1 text-xs font-bold tracking-wide text-[#F2A900] lg:py-1 lg:text-sm">
               <Sparkles size={16} />
               Learning Beyond Books
             </div>
 
-            <h1 className="cc-hero-text max-w-xl text-[clamp(25px,8vw,28px)] font-extrabold leading-tight tracking-tight text-[#17354A] sm:text-4xl lg:text-[56px]">
+            <h1 className="cc-hero-text max-w-xl text-[clamp(25px,8vw,28px)] font-extrabold leading-[1.08] tracking-tight text-[#17354A] sm:text-3xl lg:text-[clamp(40px,4vw,48px)]">
               Learning is more
               <span className="block text-[#F2A900]">
                 than books.
               </span>
             </h1>
 
-            <p className="cc-hero-text mt-2 max-w-lg text-sm leading-6 text-[#5C6F7B] sm:text-base lg:text-lg">
+            <p className="cc-hero-text mt-1 max-w-lg text-sm leading-[1.35] text-[#5C6F7B] sm:text-sm lg:text-base">
               Some children love to speak. Some love to paint
               or play. At Radiance Rahil International School,
               we believe every child deserves a chance to try
               something new.
             </p>
 
-            <div className="cc-hero-text mt-2 flex flex-wrap gap-2 max-lg:[&>*]:px-2 max-lg:[&>*]:py-3 max-lg:[&>*]:text-xs lg:mt-3 lg:gap-4">
+            <div className="cc-hero-text mt-1 flex flex-wrap gap-2 max-lg:[&>*]:px-2 max-lg:[&>*]:py-2 max-lg:[&>*]:text-xs lg:mt-2 lg:gap-4">
               <a
                 href="#activities"
-                className="inline-flex items-center gap-2 rounded-xl bg-[#F2A900] px-6 py-3.5 text-sm font-bold text-black shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-[#ecf0ef] hover:shadow-lg"
+                className="btn-link inline-flex items-center gap-1.5 rounded-xl bg-[#F2A900] px-4 py-2.5 text-[13px] font-bold text-black shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-[#ecf0ef] hover:shadow-lg"
               >
                 Explore Activities
                 <ArrowRight size={18} />
@@ -218,14 +218,14 @@ export default function CoCurricular() {
 
               <Link
                 to="/admissions"
-                className="inline-flex items-center gap-2 rounded-xl border border-[#C9DAD4] bg-white px-6 py-3.5 text-sm font-bold text-[#17354A] transition-colors hover:border-[#238F85] hover:text-[#238F85]"
+                className="btn-link inline-flex items-center gap-1.5 rounded-xl border border-[#C9DAD4] bg-white px-4 py-2.5 text-[13px] font-bold text-[#17354A] transition-colors hover:border-[#238F85] hover:text-[#238F85]"
               >
                 Admissions
                 <ArrowUpRight size={17} />
               </Link>
             </div>
 
-            <div className="cc-hero-text mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 max-lg:[&>span]:text-xs lg:mt-3 lg:gap-x-6 lg:gap-y-3">
+            <div className="cc-hero-text mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 max-lg:[&>span]:text-xs lg:mt-2 lg:gap-x-6 lg:gap-y-3">
               <span className="flex items-center gap-2 text-sm font-semibold text-[#546B75]">
                 <CheckCircle2 size={17} className="text-[#238F85]" />
                 Creative Learning
@@ -247,7 +247,7 @@ export default function CoCurricular() {
               <img
                 src={import.meta.env.VITE_CO_CURRICULAR_HERO_IMAGE}
                 alt="Students learning together"
-                className="h-60 w-full object-cover sm:h-[315px] lg:h-[352.5px]"
+                className="h-20 w-full object-cover lg:h-72"
                 loading="eager"
               />
 
@@ -256,16 +256,16 @@ export default function CoCurricular() {
 
             {/* Small floating card */}
 
-            <div className="absolute -bottom-5 left-3 right-3 flex items-center gap-2 rounded-2xl border border-white/80 bg-white px-3 py-2 shadow-lg sm:-left-6 sm:right-auto sm:max-w-xs lg:gap-3 lg:p-5">
-              <div className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-[#E3F3EE] text-[#238F85] lg:size-12">
+            <div className="absolute -bottom-5 left-3 right-3 flex items-center gap-2 rounded-2xl border border-white/80 bg-white px-3 py-1 shadow-lg sm:-left-6 sm:right-auto sm:max-w-xs lg:gap-3 lg:px-5 lg:py-2">
+              <div className="flex size-8 shrink-0 items-center justify-center rounded-xl bg-[#E3F3EE] text-[#238F85] lg:size-10">
                 <Heart size={22} className="max-lg:size-4" />
               </div>
 
               <div>
-                <p className="text-sm font-extrabold text-[#17354A]">
+                <p className="leading-[1.35] text-sm font-extrabold text-[#17354A]">
                   Every child matters
                 </p>
-                <p className="text-xs leading-4 text-[#697D85] lg:mt-1 lg:leading-5">
+                <p className="text-xs leading-[1.2] text-[#697D85] lg:leading-4">
                   Every interest deserves encouragement.
                 </p>
               </div>
@@ -291,12 +291,12 @@ export default function CoCurricular() {
               Our Activities
             </span>
 
-            <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-[#17354A] sm:text-4xl">
+            <h2 className="leading-[1.08] mt-4 text-3xl font-extrabold tracking-tight text-[#17354A] sm:text-4xl">
               A chance to try,
               <span className="text-[#F2A900]"> learn and grow.</span>
             </h2>
 
-            <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-[#667985] sm:text-base">
+            <p className="mx-auto mt-4 max-w-xl text-sm leading-[1.35] text-[#667985] sm:text-base">
               School is also about making friends, trying new
               things and finding what you enjoy. These are
               some of the activities that make learning fun.
@@ -336,11 +336,11 @@ export default function CoCurricular() {
                       <Icon size={22} strokeWidth={1.8} />
                     </div>
 
-                    <h3 className="text-xl font-extrabold text-[#17354A]">
+                    <h3 className="leading-[1.15] text-xl font-extrabold text-[#17354A]">
                       {activity.title}
                     </h3>
 
-                    <p className="mt-3 text-sm leading-7 text-[#687C86]">
+                    <p className="mt-3 text-sm leading-[1.35] text-[#687C86]">
                       {activity.description}
                     </p>
                   </div>
@@ -363,12 +363,12 @@ export default function CoCurricular() {
               More Ways To Learn
             </span>
 
-            <h2 className="mt-4 text-3xl font-extrabold tracking-tight sm:text-4xl">
+            <h2 className="leading-[1.08] mt-4 text-3xl font-extrabold tracking-tight sm:text-4xl">
               Little activities.
               <span className="text-[#F2A900]"> Big lessons.</span>
             </h2>
 
-            <p className="mt-4 text-sm leading-7 text-[#667985] sm:text-base">
+            <p className="mt-4 text-sm leading-[1.35] text-[#667985] sm:text-base">
               Everyday experiences can teach children
               important things about themselves and others.
             </p>
@@ -387,12 +387,12 @@ export default function CoCurricular() {
                     <div className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-[#E5F3EE] text-[#238F85]">
                       <Icon size={23} strokeWidth={1.8} />
                     </div>
-                    <h3 className="text-lg font-extrabold text-[#17354A]">
+                    <h3 className="leading-[1.15] text-lg font-extrabold text-[#17354A]">
                       {item.title}
                     </h3>
                   </div>
 
-                  <p className="mt-3 text-sm leading-6 text-[#6A7D86]">
+                  <p className="mt-3 text-sm leading-[1.35] text-[#6A7D86]">
                     {item.description}
                   </p>
                 </div>
@@ -414,11 +414,11 @@ export default function CoCurricular() {
               Growing With Confidence
             </span>
 
-            <h2 className="mt-5 max-w-lg text-3xl font-extrabold leading-tight text-white sm:text-4xl">
+            <h2 className="mt-5 max-w-lg text-3xl font-extrabold leading-[1.08] text-white sm:text-4xl">
               Every child has something special.
             </h2>
 
-            <p className="mt-5 max-w-lg text-sm leading-7 text-[#D5E3E8] sm:text-base">
+            <p className="mt-5 max-w-lg text-sm leading-[1.35] text-[#D5E3E8] sm:text-base">
               A child may discover a love for drawing,
               make a new friend on the playground or find
               the courage to speak in front of others.
@@ -457,11 +457,11 @@ export default function CoCurricular() {
             Radiance Rahil International School
           </span>
 
-          <h2 className="mt-5 text-3xl font-extrabold leading-tight text-[#17354A] sm:text-4xl">
+          <h2 className="mt-5 text-3xl font-extrabold leading-[1.08] text-[#17354A] sm:text-4xl">
             Give your child room to grow.
           </h2>
 
-          <p className="mx-auto mt-5 max-w-lg text-sm leading-7 text-[#5F7380] sm:text-base">
+          <p className="mx-auto mt-5 max-w-lg text-sm leading-[1.35] text-[#5F7380] sm:text-base">
             Good learning starts with curiosity,
             encouragement and the freedom to try.
             We would love to hear from you.
@@ -469,7 +469,7 @@ export default function CoCurricular() {
 
           <Link
             to="/admissions"
-            className="mt-8 inline-flex items-center justify-center gap-2 rounded-xl bg-[#F2A900] px-7 py-4 text-sm font-bold text-black transition-all duration-300 hover:-translate-y-1 hover:bg-[#e8f3f2] hover:shadow-lg"
+            className="btn-link mt-8 inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#F2A900] px-5 py-3 text-[13px] font-bold text-black transition-all duration-300 hover:-translate-y-1 hover:bg-[#e8f3f2] hover:shadow-lg"
           >
             Explore Admissions
             <ArrowRight size={18} />

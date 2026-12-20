@@ -102,10 +102,10 @@ function SectionHeading({ label, title, description }) {
   return (
     <div className="ad-reveal max-w-2xl">
       <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#08768A]">{label}</span>
-      <h2 className="mt-3 text-[29px] font-bold leading-tight tracking-tight text-[#102C50] sm:text-[36px]">
+      <h2 className="mt-3 text-[29px] font-bold leading-[1.15] tracking-tight text-[#102C50] sm:text-[36px]">
         {title}
       </h2>
-      {description && <p className="mt-3 text-[15px] leading-7 text-slate-600">{description}</p>}
+      {description && <p className="mt-3 text-[15px] leading-[1.35] text-slate-600">{description}</p>}
     </div>
   );
 }
@@ -216,36 +216,36 @@ export default function Admissions() {
   return (
     <main ref={pageRef} className="w-full overflow-x-clip bg-white font-sans text-[#102C50]">
       {/* HERO — clean layout, one real school photograph */}
-      <section className="border-b border-[#E6ECEF] bg-[#FAFBFC]">
-        <div className="mx-auto grid max-w-7xl items-center gap-5 px-5 py-3 sm:px-8 md:py-5 lg:grid-cols-2 lg:gap-16 lg:px-10 lg:py-7">
+      <section className="shadow-[inset_0_-1px_#E6ECEF] bg-[#FAFBFC]">
+        <div className="page-hero mx-auto grid max-w-7xl items-center gap-2 px-5 py-2 sm:px-8 lg:grid-cols-2 lg:gap-16 lg:px-10 lg:py-3">
           <div>
             {/* <p className="ad-hero inline-flex items-center gap-2 text-sm font-semibold text-[#08768A]">
               <span className="h-0.5 w-7 " /> Admissions {SCHOOL.session}
             </p> */}
-            <h1 className="ad-hero max-w-xl text-[30px] font-bold leading-[1.12] tracking-tight sm:text-[38px] lg:mt-2 lg:text-[56px]">
+            <h1 className="ad-hero max-w-xl text-[26px] font-bold leading-[1.12] tracking-tight sm:text-[32px] lg:mt-2 lg:text-[clamp(40px,4vw,46px)]">
               A welcoming start for <span className="text-[#08768A]">every child.</span>
             </h1>
-            <p className="ad-hero mt-2 max-w-lg text-sm leading-6 text-slate-600 lg:mt-5 lg:text-base lg:leading-8">
+            <p className="ad-hero mt-2 max-w-lg text-sm leading-[1.35] text-slate-600 lg:mt-2 lg:text-base">
               Choosing a school is an important decision. At {SCHOOL.name}, families can enquire about Nursery to Class 8, our CBSE-oriented learning approach and school transport.
             </p>
-            <div className="ad-hero mt-3 grid max-w-[360px] grid-cols-2 gap-2 text-center text-xs font-semibold sm:text-[13px] lg:mt-7">
+            <div className="ad-hero mt-3 grid max-w-90 grid-cols-2 gap-2 text-center text-xs font-semibold sm:text-[13px] lg:mt-3">
               <button
                 type="button"
                 onClick={scrollToForm}
-                className="inline-flex min-h-11 items-center justify-center gap-1 rounded-md bg-[#E9AA53] px-2 py-1 text-black transition-colors hover:bg-[#e5f4f7] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d6e6e9]"
+                className="text-sm inline-flex min-h-10 items-center justify-center gap-1 rounded-md bg-[#E9AA53] px-2 py-1 text-black transition-colors hover:bg-[#e5f4f7] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d6e6e9]"
               >
-                Ask about admission <ArrowRight size={14} className="hidden shrink-0 sm:block" />
+                Enquire Now <ArrowRight size={14} className="hidden shrink-0 sm:block" />
               </button>
-              <a href="#admission-classes" className="inline-flex min-h-11 items-center justify-center rounded-md border border-[#102C50] px-2 py-1 transition-colors hover:border-[#08768A] hover:text-[#08768A]">
+              <a href="#admission-classes" className="btn-link inline-flex min-h-10 items-center justify-center rounded-md border border-[#102C50] px-2 py-1 transition-colors hover:border-[#08768A] hover:text-[#08768A]">
                 Explore classes
               </a>
             </div>
-            <div className="ad-hero mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-[#E3E9ED] pt-2 text-xs text-slate-600 lg:mt-8 lg:gap-x-5 lg:gap-y-2 lg:pt-5 lg:text-sm">
+            <div className="ad-hero mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-[#E3E9ED] pt-2 text-xs text-slate-600 lg:mt-3 lg:gap-x-5 lg:gap-y-2 lg:pt-3 lg:text-sm">
               <span className="inline-flex items-center gap-2"><School size={16} className="text-[#08768A]" /> Nursery – Class 8</span>
               <span className="inline-flex items-center gap-2"><BusFront size={16} className="text-[#08768A]" /> School transport</span>
             </div>
           </div>
-          <div className="ad-hero relative min-h-56 overflow-hidden rounded-md bg-[#DDE9EB] sm:min-h-68 lg:h-84">
+          <div className="ad-hero relative min-h-20 self-stretch overflow-hidden rounded-md bg-[#DDE9EB] lg:min-h-0 lg:self-center lg:h-76">
             {SCHOOL.heroImage ? (
               <img
                 src={SCHOOL.heroImage}
@@ -256,8 +256,8 @@ export default function Admissions() {
             ) : (
               <div className="absolute inset-0 flex flex-col items-center justify-center bg-[#E8EFF1] px-8 text-center">
                 <School size={76} strokeWidth={1.1} className="text-[#08768A]" />
-                <p className="mt-5 max-w-xs text-lg font-semibold text-[#102C50]">A place to feel at home and learn</p>
-                <p className="mt-2 text-xs leading-5 text-slate-500">A school photo will appear here when added.</p>
+                <p className="leading-[1.35] mt-5 max-w-xs text-lg font-semibold text-[#102C50]">A place to feel at home and learn</p>
+                <p className="mt-2 text-xs leading-[1.35] text-slate-500">A school photo will appear here when added.</p>
               </div>
             )}
             <div className="absolute inset-x-0 bottom-0 bg-[#102C50]/95 px-5 py-4 text-sm font-medium text-white sm:px-7">
@@ -282,7 +282,7 @@ export default function Admissions() {
                   type="button"
                   aria-pressed={selectedGrade === grade}
                   onClick={() => chooseGrade(grade)}
-                  className={`min-w-23 rounded-md border px-4 py-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#08768A] ${
+                  className={`min-w-23 rounded-md border px-3 py-2 text-[13px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#08768A] ${
                     selectedGrade === grade
                       ? "border-[#08768A] bg-[#08768A] text-white"
                       : "border-[#DCE4E9] bg-white text-[#102C50] hover:border-[#08768A]"
@@ -293,9 +293,9 @@ export default function Admissions() {
               ))}
             </div>
             <article ref={stageRef} className="ad-reveal  bg-[#F6F9FA] p-6 sm:p-8      ">
-              <p className="text-xs font-bold uppercase tracking-widest text-[#08768A]">{activeStage.name}</p>
-              <h3 className="mt-2 text-2xl font-bold">{activeStage.heading}</h3>
-              <p className="mt-3 text-sm leading-7 text-slate-600">{activeStage.description}</p>
+              <p className="leading-[1.35] text-xs font-bold uppercase tracking-widest text-[#08768A]">{activeStage.name}</p>
+              <h3 className="leading-[1.15] mt-2 text-2xl font-bold">{activeStage.heading}</h3>
+              <p className="mt-3 text-sm leading-[1.35] text-slate-600">{activeStage.description}</p>
               <div className="mt-5 flex flex-wrap gap-x-5 gap-y-3">
                 {activeStage.focus.map((item) => (
                   <span key={item} className="inline-flex items-center gap-2 text-sm text-[#102C50]">
@@ -306,7 +306,7 @@ export default function Admissions() {
               <button
                 type="button"
                 onClick={() => chooseGrade(selectedGrade, true)}
-                className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-[#08768A] hover:underline"
+                className="mt-6 inline-flex items-center gap-1.5 text-[13px] font-bold text-[#08768A] hover:underline"
               >
                 Enquire for {selectedGrade} <ArrowRight size={17} />
               </button>
@@ -326,8 +326,8 @@ export default function Admissions() {
             {steps.map((step) => (
               <div key={step.no} className="ad-reveal grid grid-cols-[auto_1fr] content-start items-baseline gap-x-2 gap-y-1">
                 <span className="text-sm font-bold tabular-nums text-[#08768A]">{step.no}</span>
-                <h3 className="text-lg font-bold md:text-base lg:text-xl">{step.title}</h3>
-                <p className="col-start-2 text-sm leading-6 text-slate-600">{step.description}</p>
+                <h3 className="leading-[1.15] text-lg font-bold md:text-base lg:text-xl">{step.title}</h3>
+                <p className="col-start-2 text-sm leading-[1.35] text-slate-600">{step.description}</p>
               </div>
             ))}
           </div>
@@ -353,18 +353,18 @@ export default function Admissions() {
               description="If your child needs the school bus, tell us your village or a nearby landmark. The school office can check the route, pickup and drop-off times, and transport charges."
             />
             <div className="ad-reveal mt-6 space-y-3 text-sm text-[#102C50]">
-              <p className="flex items-start gap-3"><Check size={18} className="mt-0.5 shrink-0 text-[#08768A]" /> Find out if your area is on a bus route</p>
-              <p className="flex items-start gap-3"><Check size={18} className="mt-0.5 shrink-0 text-[#08768A]" /> Check pickup and drop-off times</p>
-              <p className="flex items-start gap-3"><Check size={18} className="mt-0.5 shrink-0 text-[#08768A]" /> Ask about charges and safety arrangements</p>
+              <p className="leading-[1.35] flex items-start gap-3"><Check size={18} className="mt-0.5 shrink-0 text-[#08768A]" /> Find out if your area is on a bus route</p>
+              <p className="leading-[1.35] flex items-start gap-3"><Check size={18} className="mt-0.5 shrink-0 text-[#08768A]" /> Check pickup and drop-off times</p>
+              <p className="leading-[1.35] flex items-start gap-3"><Check size={18} className="mt-0.5 shrink-0 text-[#08768A]" /> Ask about charges and safety arrangements</p>
             </div>
             <button
               type="button"
               onClick={() => { changeField("transport", "Yes"); scrollToForm(); }}
-              className="ad-reveal mt-7 inline-flex items-center gap-2 rounded-md bg-[#102C50] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#08768A]"
+              className="ad-reveal mt-7 inline-flex items-center gap-1.5 rounded-md bg-[#102C50] px-4 py-2 text-[13px] font-semibold text-white transition-colors hover:bg-[#08768A]"
             >
               Ask about school transport <ArrowRight size={17} />
             </button>
-            <p className="mt-3 text-xs text-slate-500">Bus routes, timings and charges are confirmed by the school office.</p>
+            <p className="leading-[1.35] mt-3 text-xs text-slate-500">Bus routes, timings and charges are confirmed by the school office.</p>
           </div>
         </div>
       </section>
@@ -390,7 +390,7 @@ export default function Admissions() {
                 </label>
               ))}
             </div>
-            <p className="mt-4 inline-flex items-center gap-2 text-sm font-medium text-[#08768A]">
+            <p className="leading-[1.35] mt-4 inline-flex items-center gap-2 text-sm font-medium text-[#08768A]">
               <ClipboardList size={17} /> {checkedCount} of {documents.length} items checked
             </p>
           </div>
@@ -402,13 +402,13 @@ export default function Admissions() {
             <div className="ad-reveal mt-7 divide-y divide-[#E1E7EA] border-y border-[#E1E7EA]">
               {faqs.map((faq, index) => (
                 <div key={faq.question}>
-                  <h3>
+                  <h3 className="leading-[1.15]">
                     <button
                       type="button"
                       aria-expanded={openFaq === index}
                       aria-controls={`admission-faq-${index}`}
                       onClick={() => setOpenFaq(openFaq === index ? -1 : index)}
-                      className="flex w-full items-center justify-between gap-3 py-4 text-left text-sm font-semibold text-[#102C50] hover:text-[#08768A]"
+                      className="flex w-full items-center justify-between gap-2 py-3 text-left text-[13px] font-semibold text-[#102C50] hover:text-[#08768A]"
                     >
                       {faq.question}
                       <ChevronDown size={18} className={`shrink-0 transition-transform duration-200 ${openFaq === index ? "rotate-180" : ""}`} />
@@ -428,23 +428,23 @@ export default function Admissions() {
         <div className="mx-auto grid max-w-7xl overflow-hidden border border-[#DFE7EB] lg:grid-cols-[0.78fr_1.22fr]">
           <aside className="bg-[#102C50] p-7 text-white sm:p-10 lg:p-12">
             {/* <span className="text-xs font-bold uppercase tracking-widest text-[#F2A900]">Admission enquiry</span> */}
-            <h2 className="mt-4 text-3xl font-bold leading-tight sm:text-[38px]">Let's talk about your child's admission.</h2>
-            <p className="mt-5 max-w-sm text-sm leading-7 text-[#DFE9F0]">
+            <h2 className="mt-4 text-3xl font-bold leading-[1.08] sm:text-[38px]">Let's talk about your child's admission.</h2>
+            <p className="mt-5 max-w-sm text-sm leading-[1.35] text-[#DFE9F0]">
               Tell us a little about your child and the class you're considering. The school office can then get in touch to answer your questions.
             </p>
             <div className="mt-9 space-y-5 border-t border-white/20 pt-7 text-sm">
               <a href={`tel:+91${SCHOOL.phone}`} className="flex items-center gap-3 hover:text-[#F2A900]">
                 <Phone size={18} /> +91 {SCHOOL.phone}
               </a>
-              <p className="flex items-start gap-3 text-[#DFE9F0]">
+              <p className="leading-[1.35] flex items-start gap-3 text-[#DFE9F0]">
                 <MapPin size={18} className="mt-0.5 shrink-0" /> {SCHOOL.location}
               </p>
             </div>
-            <p className="mt-10 text-xs leading-6 text-[#B8CAD5]">Sending this form does not reserve a seat or confirm admission.</p>
+            <p className="mt-10 text-xs leading-[1.35] text-[#B8CAD5]">Sending this form does not reserve a seat or confirm admission.</p>
           </aside>
           <div className="bg-white p-6 sm:p-9 lg:p-11">
-            <h3 className="text-2xl font-bold">Admission enquiry form</h3>
-            <p className="mt-2 text-sm text-slate-600">Please fill in the required fields marked with *.</p>
+            <h3 className="leading-[1.15] text-2xl font-bold">Admission enquiry form</h3>
+            <p className="leading-[1.35] mt-2 text-sm text-slate-600">Please fill in the required fields marked with *.</p>
             <form onSubmit={handleSubmit} className="mt-7 space-y-5">
               <div className="grid gap-5 sm:grid-cols-2">
                 <FormField htmlFor="ad-parent" label="Parent / Guardian name" required>
@@ -489,11 +489,11 @@ export default function Admissions() {
                 I agree that the school may contact me about my child's admission enquiry.
               </label>
               {feedback.message && (
-                <p role="status" aria-live="polite" className={`border-l-[3px] px-4 py-3 text-sm leading-6 ${feedback.type === "success" ? "border-[#08768A] bg-[#EFF8F6] text-[#075A54]" : "border-[#A64242] bg-[#FFF4F3] text-[#9A3535]"}`}>
+                <p role="status" aria-live="polite" className={`border-l-[3px] px-4 py-3 text-sm leading-[1.35] ${feedback.type === "success" ? "border-[#08768A] bg-[#EFF8F6] text-[#075A54]" : "border-[#A64242] bg-[#FFF4F3] text-[#9A3535]"}`}>
                   {feedback.message}
                 </p>
               )}
-              <button type="submit" disabled={sending} className="inline-flex w-full items-center justify-center gap-2 rounded-md bg-[#E9AA53] px-6 py-3.5 text-sm font-semibold text-black transition-colors hover:bg-[#102C50] disabled:cursor-wait disabled:opacity-60 sm:w-auto">
+              <button type="submit" disabled={sending} className="inline-flex w-full items-center justify-center gap-1.5 rounded-md bg-[#E9AA53] px-4 py-2.5 text-[13px] font-semibold text-black transition-colors hover:bg-[#102C50] disabled:cursor-wait disabled:opacity-60 sm:w-auto">
                 {sending ? "Submitting..." : "Send enquiry"} {!sending && <Send size={16} />}
               </button>
             </form>

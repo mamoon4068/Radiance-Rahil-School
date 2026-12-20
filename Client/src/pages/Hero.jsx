@@ -135,12 +135,12 @@ function HeroAdmissionSection() {
   return (
     <section
       ref={sectionRef}
-      className="w-full bg-[#f4f4f4] px-4 py-1.5 sm:px-6 lg:px-8 lg:py-3"
+      className="w-full bg-[#f4f4f4] px-4 sm:px-6 lg:px-8"
     >
       <div className="mx-auto  max-w-[1600px] overflow-hidden rounded-[30px] bg-white shadow-[0_10px_40px_rgba(0,0,0,0.08)]">
         <div className="grid grid-cols-1 lg:grid-cols-[1.8fr_0.8fr] lg:items-stretch">
           {/* LEFT SIDE */}
-          <div className="relative min-h-0 overflow-hidden">
+          <div className="relative grid min-h-64 overflow-hidden sm:min-h-68 lg:min-h-86">
             {/* Background Images */}
             <div className="absolute inset-0">
               {slides.map((slide, index) => (
@@ -159,15 +159,15 @@ function HeroAdmissionSection() {
             {/* Overlay */}
             <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(16,20,40,0.72)_0%,rgba(16,20,40,0.55)_45%,rgba(16,20,40,0.3)_100%)]" />
             {/* Content */}
-            <div className="relative z-10 flex min-h-full flex-col justify-between px-4 py-1 sm:px-6 lg:px-8 lg:py-3">
+            <div className="relative z-10 flex min-h-full flex-col justify-between px-4 py-1 sm:px-6 lg:px-8 lg:py-2">
               <div className="max-w-190">
                 {/* Badge */}
-                <div className="hero-left-animate inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1 lg:py-2 text-sm font-semibold text-white backdrop-blur-md">
-                  <Sparkles size={16} className="text-[#f1b347]" />
+                <div className="hero-left-animate inline-flex items-center gap-1 lg:gap-2 rounded-full border border-white/20 bg-white/10 px-2.5 py-0.5 text-[7px] sm:text-[10px] lg:px-4 lg:py-1 lg:text-[11px] font-semibold text-white backdrop-blur-md">
+                  <Sparkles size={16} className="text-[#f1b347] max-lg:size-3" />
                   Admissions Open 2026–27
                 </div>
                 {/* Heading */}
-                <h1 className="hero-left-animate mt-1 max-w-180 text-[24px] font-bold leading-[1.05] tracking-tight text-white sm:text-[32px] lg:mt-2 lg:text-[clamp(32px,3.3vw,52px)]">
+                <h1 className="hero-left-animate mt-0.5 max-w-180 text-[14px] font-bold leading-[1.05] tracking-tight text-white sm:text-[20px] lg:mt-1 lg:text-[clamp(25px,2.5vw,34px)]">
                   Where Every Child
                   <br />
                   Becomes a Confident
@@ -175,7 +175,7 @@ function HeroAdmissionSection() {
                   Communicator
                 </h1>
                 {/* Inline text */}
-                <div className="hero-left-animate mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm font-semibold text-[#f1a93a] sm:text-base lg:mt-2 lg:text-xl">
+                <div className="hero-left-animate mt-0.5 flex flex-wrap items-center gap-x-1 gap-y-0 text-[7px] max-lg:leading-4 lg:gap-x-1 lg:gap-y-1 font-semibold text-[#f1a93a] sm:text-[11px] lg:mt-1 lg:text-[13px] xl:text-sm">
                   <span>CBSE Curriculum</span>
                   <span>|</span>
                   <span>No Donation Policy</span>
@@ -188,40 +188,40 @@ function HeroAdmissionSection() {
                   speaking regardless of background.
                 </p> */}
                 {/* Feature points */}
-                <div className="hero-left-animate mt-1 text-white max-lg:[&>div]:text-sm lg:mt-2 lg:space-y-1">
-                  <div className="flex items-center gap-3 text-base font-medium sm:text-lg">
+                <div className="hero-left-animate mt-0.5 text-white max-lg:[&_svg]:size-3.5 max-lg:[&_svg]:shrink-0 lg:mt-1 lg:space-y-0">
+                  <div className="flex items-center gap-2 text-[10px] font-medium max-lg:leading-4 sm:text-[11px] lg:gap-3 lg:text-[13px]">
                     <MapPin size={20} className="text-[#f1a93a]" />
                     <span>Simri Bakhtiyarpur, Saharsa, Bihar, India</span>
                   </div>
-                  <div className="flex items-center gap-3 text-base font-medium sm:text-lg">
+                  <div className="flex items-center gap-2 text-[10px] font-medium max-lg:leading-4 sm:text-[11px] lg:gap-3 lg:text-[13px]">
                     <Users size={20} className="text-[#f1a93a]" />
                     <span>Safe & Caring Environment</span>
                   </div>
-                  <div className="flex items-center gap-3 text-base font-medium sm:text-lg">
+                  <div className="flex items-center gap-2 text-[10px] font-medium max-lg:leading-4 sm:text-[11px] lg:gap-3 lg:text-[13px]">
                     <BookOpen size={20} className="text-[#f1a93a]" />
                     <span>Quality Education for All</span>
                   </div>
                 </div>
                 {/* Apply button */}
-                <div className="hero-left-animate mt-1 lg:mt-2">
-                  <button className="inline-flex items-center gap-3 rounded-xl  px-6 py-3 text-base lg:px-6 lg:py-2.5 font-bold bg-[#e9a74b] text-[#302038] transition-colors duration-300 hover:bg-white">
+                <div className="hero-left-animate mt-1 lg:mt-1">
+                  <button className="inline-flex items-center gap-2 rounded-xl  px-4 py-2 text-[10px] lg:text-[11px] lg:px-4 lg:py-2 font-bold bg-[#e9a74b] text-[#302038] transition-colors duration-300 hover:bg-white">
                     <Send size={20} />
                     APPLY NOW
                   </button>
                 </div>
               </div>
               {/* Bottom controls */}
-              <div className="hero-left-animate mt-1 flex items-center justify-between gap-4 lg:mt-2">
+              <div className="hero-left-animate mt-1 flex items-center justify-between gap-4 lg:mt-1">
                 <div className="flex items-center gap-3">
                   <button
                     onClick={prevSlide}
-                    className="flex h-11 w-11 items-center justify-center rounded-full border border-white/25 bg-white/10 text-white backdrop-blur-md transition hover:bg-white/20"
+                    className="flex h-10 w-10 items-center justify-center rounded-full border border-white/25 bg-white/10 text-white backdrop-blur-md transition hover:bg-white/20"
                   >
                     <ChevronLeft size={20} />
                   </button>
                   <button
                     onClick={nextSlide}
-                    className="flex h-11 w-11 items-center justify-center rounded-full border border-white/25 bg-white/10 text-white backdrop-blur-md transition hover:bg-white/20"
+                    className="flex h-10 w-10 items-center justify-center rounded-full border border-white/25 bg-white/10 text-white backdrop-blur-md transition hover:bg-white/20"
                   >
                     <ChevronRight size={20} />
                   </button>
@@ -231,7 +231,7 @@ function HeroAdmissionSection() {
                     <button
                       key={index}
                       onClick={() => setCurrentSlide(index)}
-                      className={`h-3 w-3 rounded-full transition ${
+                      className={`h-2.5 w-2.5 rounded-full transition ${
                         currentSlide === index
                           ? "bg-[#f1b347]"
                           : "bg-white/55"
@@ -243,15 +243,15 @@ function HeroAdmissionSection() {
             </div>
           </div>
           {/* RIGHT SIDE */}
-          <div className="relative self-start bg-[#f7f7f7] px-5 py-1 sm:px-6 lg:px-7 lg:pt-3 lg:pb-2">
-            <div className="hero-right-animate rounded-3xl bg-white px-6 py-2 shadow-[0_8px_30px_rgba(0,0,0,0.08)] sm:px-7 lg:py-3">
-              <h2 className="text-center font-serif text-[30px] sm:text-[32px] font-bold leading-tight text-[#2f2b33]">
+          <div className="relative self-center bg-[#f7f7f7] px-5 py-1 sm:px-6 lg:px-4 lg:py-1">
+            <div className="hero-right-animate rounded-3xl bg-white px-6 py-2 shadow-[0_8px_30px_rgba(0,0,0,0.08)] sm:px-7 lg:px-4 lg:py-1.5">
+              <h2 className="text-center font-serif text-[30px] sm:text-[32px] lg:text-[clamp(20px,1.8vw,28px)] font-bold leading-[1.15] text-[#2f2b33]">
                 Admission Enquiry
               </h2>
-              <p className="mt-1 text-center text-base text-[#75707c]">
+              <p className="leading-[1.35] mt-1 lg:mt-0 text-center text-base text-[#75707c]">
                 Academic Year 2026-2027
               </p>
-              <form onSubmit={handleSubmit} className="mt-2 grid grid-cols-1 gap-x-4 gap-y-1 sm:grid-cols-2 sm:gap-y-2 lg:grid-cols-1">
+              <form onSubmit={handleSubmit} className="mt-2 grid grid-cols-1 gap-x-4 gap-y-1 sm:grid-cols-2 sm:gap-y-2 lg:grid-cols-1 lg:mt-1 lg:gap-y-0.5 lg:[&_input]:h-8 lg:[&_select]:h-8 lg:[&_label]:leading-5 lg:[&_label]:mb-0">
                 {/* Campus Branch */}
                 {/* <div className="hero-right-animate">
                   <label className="mb-1 block text-[15px] font-semibold text-[#2d2a30]">
@@ -342,7 +342,7 @@ function HeroAdmissionSection() {
                 <div className="hero-right-animate col-span-full pt-1">
                   <button
                     type="submit"
-                    className="h-11 w-full rounded-xl bg-[#E9AA53] text-[18px] font-bold text-black transition hover:bg-[#f8f6f5]"
+                    className="mx-auto block min-h-9 max-w-full rounded-lg bg-[#E9AA53] px-5 py-2 text-xs font-bold text-black transition hover:bg-[#f8f6f5]"
                   >
                     SUBMIT APPLICATION
                   </button>
@@ -407,7 +407,7 @@ function RadianceAdvantage() {
           <span className="inline-block rounded-full bg-[#F5F0F6] px-6 py-2 text-xs font-bold tracking-[3px] text-[#F2A900] sm:text-sm">
             THE RADIANCE ADVANTAGE
           </span>
-          <h2 className="mx-auto mt-7 max-w-4xl font-serif text-4xl font-bold leading-tight text-[#211D24] sm:text-5xl lg:text-6xl">
+          <h2 className="mx-auto mt-7 max-w-4xl font-serif text-4xl font-bold leading-[1.08] text-[#211D24] sm:text-5xl lg:text-6xl">
             Where Learning Builds
             <br className="hidden sm:block" />
             <span className="text-[#402344]">
@@ -415,7 +415,7 @@ function RadianceAdvantage() {
             </span>{" "}
             Not Just Marks.
           </h2>
-          <p className="mx-auto mt-6 max-w-3xl text-base leading-8 text-[#6D6875] sm:text-lg">
+          <p className="mx-auto mt-6 max-w-3xl text-base leading-[1.35] text-[#6D6875] sm:text-lg">
             We believe that every child has a voice. Our pedagogy is
             designed to bring out that voice through daily practice,
             stage exposure, and personality-focused learning.
@@ -435,11 +435,11 @@ function RadianceAdvantage() {
                     strokeWidth={1.9}
                     className="shrink-0 text-[#402344] transition-colors duration-300 group-hover:text-[#D58A26]"
                   />
-                  <h3 className="font-serif text-lg font-bold leading-snug text-[#25202A] xl:text-xl">
+                  <h3 className="font-serif text-lg font-bold leading-[1.15] text-[#25202A] xl:text-xl">
                     {item.title}
                   </h3>
                 </div>
-                <p className="text-sm leading-6 text-[#777280] sm:text-base">
+                <p className="text-sm leading-[1.35] text-[#777280] sm:text-base">
                   {item.description}
                 </p>
                 <div className="mt-auto flex justify-end pt-2">

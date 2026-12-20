@@ -60,7 +60,7 @@ export default function MediaUploader({ token }) {
 
   return (
     <section className="mx-auto max-w-xl rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
-      <h2 className="mb-5 text-2xl font-bold text-[#102C50]">
+      <h2 className="leading-[1.15] mb-5 text-2xl font-bold text-[#102C50]">
         Upload School Media
       </h2>
 
@@ -86,7 +86,7 @@ export default function MediaUploader({ token }) {
         <button
           disabled={loading}
           type="submit"
-          className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#102C50] px-4 py-3 font-semibold text-white transition hover:bg-[#3975F6] disabled:opacity-50"
+          className="text-sm flex w-full items-center justify-center gap-1.5 rounded-lg bg-[#102C50] px-3 py-2 font-semibold text-white transition hover:bg-[#3975F6] disabled:opacity-50"
         >
           <UploadCloud size={20} />
           {loading ? "Uploading..." : "Upload to Cloudinary"}
@@ -94,7 +94,7 @@ export default function MediaUploader({ token }) {
       </form>
 
       {message && (
-        <p role="status" className="mt-4 text-sm text-gray-700">
+        <p role="status" className="leading-[1.35] mt-4 text-sm text-gray-700">
           {message}
         </p>
       )}

@@ -31,7 +31,7 @@ const SCHOOL = {
   // Ya yahan Cloudinary ka image URL dein
   logo: import.meta.env.VITE_SCHOOL_LOGO_URL,
 
-  address: "Simri Bakhtiyarpur, Saharsa, Bihar",
+  address: "Bakhtiyarpur, Saharsa, Bihar",
 
   // Official details yahan update karein
   phone: "+91 7835899123",
@@ -44,6 +44,7 @@ const SCHOOL = {
     "https://www.facebook.com/radiancerahil.international.school.saharsa/",
   twitter:
   " ",
+
 
   mapQuery:
     "Radiance Rahil International School, Simri Bakhtiyarpur, Saharsa, Bihar",
@@ -130,7 +131,7 @@ const Footer = () => {
   return (
     <footer
       ref={footerRef}
-        className="relative overflow-hidden bg-[#0B2340] pb-[calc(3.5rem+env(safe-area-inset-bottom))] text-white lg:pb-0"
+        className="relative overflow-hidden bg-[#0B2340] pb-[calc(2.5rem+env(safe-area-inset-bottom))] text-white lg:pb-0"
     >
       {/* BACKGROUND DECORATION */}
 
@@ -145,14 +146,14 @@ const Footer = () => {
       <div className="relative border-b border-white/10 bg-white/5">
         <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-y-2 gap-x-6 px-5 py-2 sm:px-8 lg:flex-row lg:items-center lg:px-10">
           <div className="footer-reveal">
-            <h2 className="text-2xl font-bold leading-tight sm:text-3xl">
+            <h2 className="text-2xl font-bold leading-[1.08] sm:text-3xl">
               Give Your Child a{" "}
               <span className="text-[#F4BD50]">
                 Brighter Future.
               </span>
             </h2>
 
-            <p className="mt-1 max-w-xl text-sm leading-5 text-slate-300">
+            <p className="mt-1 max-w-xl text-sm leading-[1.35] text-slate-300">
               Discover a nurturing learning environment where
               knowledge, confidence and creativity grow together.
             </p>
@@ -160,7 +161,7 @@ const Footer = () => {
 
           <Link
             to="/contact#contact-form"
-            className="footer-reveal group inline-flex shrink-0 items-center justify-center gap-3 rounded-xl bg-[#F4BD50] px-7 py-2 text-sm font-bold text-[#0B2340] shadow-lg shadow-black/10 transition-all duration-300 hover:-translate-y-1 hover:bg-[#FFD36D] hover:shadow-xl"
+            className="btn-link footer-reveal group inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-[#F4BD50] px-5 py-1.5 text-[13px] font-bold text-[#0B2340] shadow-lg shadow-black/10 transition-all duration-300 hover:-translate-y-1 hover:bg-[#FFD36D] hover:shadow-xl"
           >
             Apply for Admission
             <ArrowRight
@@ -210,7 +211,7 @@ const Footer = () => {
               </div>
 
               <div>
-                <h3 className="max-w-60 text-lg font-extrabold leading-6 tracking-tight text-white transition-colors group-hover:text-[#F4BD50]">
+                <h3 className="max-w-60 text-lg font-extrabold leading-[1.15] tracking-tight text-white transition-colors group-hover:text-[#F4BD50]">
                   Radiance Rahil
                   <span className="block text-sm font-semibold tracking-[0.09em] text-[#F4BD50]">
                     INTERNATIONAL SCHOOL
@@ -219,7 +220,7 @@ const Footer = () => {
               </div>
             </Link>
 
-            <p className="mt-2 max-w-sm text-sm leading-6 text-slate-300">
+            <p className="mt-2 max-w-sm text-sm leading-[1.35] text-slate-300">
               Inspiring young minds through quality education,
               creativity, discipline and strong values. We help
               every child learn with confidence, discover their
@@ -229,7 +230,7 @@ const Footer = () => {
             {/* SOCIAL MEDIA */}
 
             <div className="mt-4">
-              <p className="mb-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#F4BD50]">
+              <p className="leading-[1.35] mb-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#F4BD50]">
                 Connect With Us
               </p>
 
@@ -239,7 +240,7 @@ const Footer = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Facebook"
-                  className="group flex h-11 w-11 items-center justify-center rounded-xl border border-white/15 bg-white/5 text-white transition-all duration-300 hover:-translate-y-1 hover:border-[#F4BD50] hover:bg-[#F4BD50] hover:text-[#0B2340]"
+                  className="btn-link group flex h-10 w-10 items-center justify-center rounded-xl border border-white/15 bg-white/5 text-white transition-all duration-300 hover:-translate-y-1 hover:border-[#F4BD50] hover:bg-[#F4BD50] hover:text-[#0B2340]"
                 >
                   <Facebook
                     size={19}
@@ -252,7 +253,7 @@ const Footer = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Instagram"
-                  className="group flex h-11 w-11 items-center justify-center rounded-xl border border-white/15 bg-white/5 text-white transition-all duration-300 hover:-translate-y-1 hover:border-[#F4BD50] hover:bg-[#F4BD50] hover:text-[#0B2340]"
+                  className="btn-link group flex h-10 w-10 items-center justify-center rounded-xl border border-white/15 bg-white/5 text-white transition-all duration-300 hover:-translate-y-1 hover:border-[#F4BD50] hover:bg-[#F4BD50] hover:text-[#0B2340]"
                 >
                   <Instagram
                     size={19}
@@ -268,7 +269,7 @@ const Footer = () => {
           ================================= */}
 
           <div className="footer-reveal lg:col-span-2">
-            <h3 className="text-base font-bold text-white sm:text-lg">
+            <h3 className="leading-[1.15] text-base font-bold text-white sm:text-lg">
               Quick Links
             </h3>
 
@@ -297,7 +298,7 @@ const Footer = () => {
           ================================= */}
 
           <div id="contact" className="footer-reveal wrap-anywhere lg:col-span-3">
-            <h3 className="text-base font-bold text-white sm:text-lg">
+            <h3 className="leading-[1.15] text-base font-bold text-white sm:text-lg">
               Get in Touch
             </h3>
 
@@ -313,11 +314,11 @@ const Footer = () => {
                 </div>
 
                 <div>
-                  <p className="mb-1 text-sm font-semibold text-white">
+                  <p className="leading-[1.35] mb-1 text-sm font-semibold text-white">
                     Our Location
                   </p>
 
-                  <p className="text-sm leading-6 text-slate-300">
+                  <p className="text-sm leading-[1.35] text-slate-300">
                     {SCHOOL.address}
                   </p>
                 </div>
@@ -331,7 +332,7 @@ const Footer = () => {
                 </div>
 
                 <div>
-                  <p className="mb-1 text-sm font-semibold text-white">
+                  <p className="leading-[1.35] mb-1 text-sm font-semibold text-white">
                     Call Us
                   </p>
 
@@ -343,7 +344,7 @@ const Footer = () => {
                       {SCHOOL.phone}
                     </a>
                   ) : (
-                    <p className="text-sm text-slate-400">
+                    <p className="leading-[1.35] text-sm text-slate-400">
                       Phone number to be added
                     </p>
                   )}
@@ -358,7 +359,7 @@ const Footer = () => {
                 </div>
 
                 <div className="min-w-0">
-                  <p className="mb-1 text-sm font-semibold text-white">
+                  <p className="leading-[1.35] mb-1 text-sm font-semibold text-white">
                     Email Us
                   </p>
 
@@ -370,7 +371,7 @@ const Footer = () => {
                       {SCHOOL.email}
                     </a>
                   ) : (
-                    <p className="text-sm text-slate-400">
+                    <p className="leading-[1.35] text-sm text-slate-400">
                       School email to be added
                     </p>
                   )}
@@ -385,13 +386,13 @@ const Footer = () => {
           ================================= */}
 
           <div className="footer-reveal col-span-full lg:col-span-3">
-            <h3 className="text-lg font-bold text-white">
+            <h3 className="leading-[1.15] text-lg font-bold text-white">
               Find Our School
             </h3>
 
             {/* <div className="mt-3 h-0.75 w-12 rounded-full bg-[#F4BD50]" /> */}
 
-            <p className="mt-3 mb-2 text-sm leading-6 text-slate-300">
+            <p className="mt-3 mb-2 text-sm leading-[1.35] text-slate-300">
               Explore our location and get directions to visit
               the school.
             </p>
@@ -432,7 +433,7 @@ const Footer = () => {
 
           {/* COPYRIGHT */}
 
-          <p className="text-xs leading-6 text-slate-400 sm:text-sm lg:max-xl:text-xs">
+          <p className="text-xs leading-[1.35] text-slate-400 sm:text-sm lg:max-xl:text-xs">
             © {currentYear}{" "}
             <span className="font-semibold text-white">
               {SCHOOL.name}.
@@ -470,7 +471,7 @@ const Footer = () => {
           {/* ADMIN LOGIN */}
           <Link
             to="/admin/login"
-            className="group inline-flex shrink-0 items-center justify-center gap-2 rounded-xl border border-[#F4BD50]/40 px-4 py-2.5 text-xs font-semibold text-[#F4BD50] transition-all duration-300 hover:-translate-y-1 hover:border-[#F4BD50] hover:bg-[#F4BD50] hover:text-[#0B2340] sm:text-sm lg:max-xl:text-xs"
+            className="btn-link group inline-flex shrink-0 items-center justify-center gap-1.5 rounded-xl border border-[#F4BD50]/40 px-3 py-2 text-xs font-semibold text-[#F4BD50] transition-all duration-300 hover:-translate-y-1 hover:border-[#F4BD50] hover:bg-[#F4BD50] hover:text-[#0B2340] sm:text-[13px] lg:max-xl:text-xs"
           >
             <ShieldCheck size={17} />
             Admin Login
@@ -483,16 +484,16 @@ const Footer = () => {
       >
         <a
           href={`tel:${SCHOOL.phone.replace(/[^\d+]/g, "")}`}
-          className="flex h-14 items-center justify-center gap-2 font-bold text-white active:bg-[#163b60]"
+          className="btn-link flex h-10 items-center justify-center gap-1.5 text-[13px] font-bold text-white active:bg-[#163b60]"
         >
-          <Phone size={20} aria-hidden="true" />
+          <Phone size={16} aria-hidden="true" />
           Call
         </a>
         <Link
           to="/contact#contact-form"
-          className="flex h-14 items-center justify-center gap-2 bg-[#F4BD50] font-bold text-[#0B2340] active:bg-[#FFD36D]"
+          className="btn-link flex h-10 items-center justify-center gap-1.5 text-[13px] bg-[#F4BD50] font-bold text-[#0B2340] active:bg-[#FFD36D]"
         >
-          <GraduationCap size={24} aria-hidden="true" />
+          <GraduationCap size={19} aria-hidden="true" />
           Apply
         </Link>
       </nav>

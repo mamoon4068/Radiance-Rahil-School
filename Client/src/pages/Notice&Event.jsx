@@ -916,9 +916,9 @@ const NoticesEvents = () => {
       ======================================== */}
 
       <section
-        className="relative flex min-h-58
+        className="relative flex min-h-64 sm:min-h-68 lg:min-h-86
         items-center overflow-hidden bg-[#102C50]
-        bg-cover bg-right md:min-h-68 md:bg-center lg:min-h-76"
+        bg-cover bg-right md:bg-center"
         style={{
           backgroundImage: heroImage
             ? `url("${heroImage}")`
@@ -948,7 +948,7 @@ const NoticesEvents = () => {
           </span>
 
           <h1
-            className="mt-2 text-4xl font-bold lg:mt-3
+            className="leading-[1.08] sm:leading-none mt-2 text-4xl font-bold lg:mt-3
             text-white sm:text-5xl lg:text-6xl"
           >
             Notices &{" "}
@@ -959,7 +959,7 @@ const NoticesEvents = () => {
 
           <p
             className="mt-2 max-w-xl text-sm lg:mt-3
-            leading-6 text-white/85 md:text-base"
+            leading-[1.35] text-white/85 md:text-base"
           >
             Stay informed about upcoming school activities,
             important announcements, academic updates and
@@ -1008,13 +1008,13 @@ const NoticesEvents = () => {
           </span>
 
           <h2
-            className="mt-3 text-3xl
+            className="leading-[1.08] mt-3 text-3xl
             font-bold md:text-4xl"
           >
             What's Happening at Our School
           </h2>
 
-          <p className="mt-3 text-sm text-slate-500">
+          <p className="leading-[1.35] mt-3 text-sm text-slate-500">
             Important information for students and parents.
           </p>
         </div>
@@ -1024,7 +1024,7 @@ const NoticesEvents = () => {
         {error && (
           <p
             role="alert"
-            className="mb-6 rounded-lg bg-red-50
+            className="leading-[1.35] mb-6 rounded-lg bg-red-50
             p-4 text-sm text-red-700"
           >
             {error}
@@ -1060,13 +1060,13 @@ const NoticesEvents = () => {
 
               <div>
                 <h3
-                  className="font-serif text-2xl
+                  className="leading-[1.15] font-serif text-2xl
                   font-bold text-[#FFCA18]"
                 >
                   Upcoming Events
                 </h3>
 
-                <p className="mt-1 text-xs text-white/80">
+                <p className="leading-[1.35] mt-1 text-xs text-white/80">
                   Learn, participate and celebrate
                 </p>
               </div>
@@ -1080,7 +1080,7 @@ const NoticesEvents = () => {
               {loading && (
                 <p
                   role="status"
-                  className="py-5 text-center
+                  className="leading-[1.35] py-5 text-center
                   text-sm text-slate-500"
                 >
                   Loading upcoming events...
@@ -1091,7 +1091,7 @@ const NoticesEvents = () => {
                 !error &&
                 upcomingEvents.length === 0 && (
                   <p
-                    className="py-5 text-center
+                    className="leading-[1.35] py-5 text-center
                     text-sm text-slate-500"
                   >
                     No upcoming events at the moment.
@@ -1151,7 +1151,7 @@ const NoticesEvents = () => {
                     </span>
 
                     <h4
-                      className="mt-2 wrap-break-word
+                      className="leading-[1.15] mt-2 wrap-break-word
                       text-base font-semibold"
                     >
                       {event.title}
@@ -1160,7 +1160,7 @@ const NoticesEvents = () => {
                     <p
                       className="mt-2 whitespace-pre-wrap
                       wrap-break-word text-sm
-                      leading-6 text-slate-500"
+                      leading-[1.35] text-slate-500"
                     >
                       {event.description}
                     </p>
@@ -1209,13 +1209,13 @@ const NoticesEvents = () => {
 
               <div>
                 <h3
-                  className="font-serif text-2xl
+                  className="leading-[1.15] font-serif text-2xl
                   font-bold text-[#FFCA18]"
                 >
                   Latest Notices
                 </h3>
 
-                <p className="mt-1 text-xs text-white/80">
+                <p className="leading-[1.35] mt-1 text-xs text-white/80">
                   Stay updated with announcements
                 </p>
               </div>
@@ -1229,7 +1229,7 @@ const NoticesEvents = () => {
               {loading && (
                 <p
                   role="status"
-                  className="py-5 text-center
+                  className="leading-[1.35] py-5 text-center
                   text-sm text-slate-500"
                 >
                   Loading latest notices...
@@ -1240,7 +1240,7 @@ const NoticesEvents = () => {
                 !error &&
                 latestNotices.length === 0 && (
                   <p
-                    className="py-5 text-center
+                    className="leading-[1.35] py-5 text-center
                     text-sm text-slate-500"
                   >
                     No new notices at the moment.
@@ -1293,7 +1293,7 @@ const NoticesEvents = () => {
                     </div>
 
                     <h4
-                      className="mt-2 wrap-break-word
+                      className="leading-[1.15] mt-2 wrap-break-word
                       text-base font-semibold"
                     >
                       {notice.title}
@@ -1302,7 +1302,7 @@ const NoticesEvents = () => {
                     <p
                       className="mt-2 whitespace-pre-wrap
                       wrap-break-word text-sm
-                      leading-6 text-slate-500"
+                      leading-[1.35] text-slate-500"
                     >
                       {notice.description}
                     </p>
@@ -1348,7 +1348,7 @@ const NoticesEvents = () => {
             </div>
 
             <h2
-              className="font-serif text-2xl font-bold
+              className="leading-[1.08] font-serif text-2xl font-bold
               text-[#FFCA18] sm:text-3xl"
             >
               Downloads
@@ -1367,11 +1367,11 @@ const NoticesEvents = () => {
                 href={`${import.meta.env.BASE_URL}documents/${document.file}`}
                 download={document.file}
                 aria-label={`Download ${document.title} PDF`}
-                className="group flex min-h-16.5
+                className="btn-link group flex min-h-14
                 w-full items-center justify-between
-                gap-3 rounded-xl
+                gap-2 rounded-xl
                 border border-[#D5DFEC]
-                bg-white px-4 py-4
+                bg-white px-3 py-3
                 transition-all duration-300
                 hover:border-[#F2A900]
                 hover:bg-[#FFFBEB]

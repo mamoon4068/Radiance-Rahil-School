@@ -103,7 +103,7 @@ const AcademicPathway = () => {
             OUR ACADEMIC PATHWAY
           </span>
 
-          <h2 className="mx-auto mt-6 max-w-4xl font-serif text-3xl font-bold leading-tight text-[#211D24] sm:text-4xl lg:text-5xl">
+          <h2 className="mx-auto mt-6 max-w-4xl font-serif text-3xl font-bold leading-[1.08] text-[#211D24] sm:text-4xl lg:text-5xl">
             Building Strong Foundations
             <br className="hidden sm:block" />
             for a{" "}
@@ -112,7 +112,7 @@ const AcademicPathway = () => {
             </span>
           </h2>
 
-          <p className="mx-auto mt-5 max-w-3xl text-base leading-7 text-[#777280] sm:text-lg">
+          <p className="mx-auto mt-5 max-w-3xl text-base leading-[1.35] text-[#777280] sm:text-lg">
             From everyday classroom learning to competitive
             entrance preparation, we nurture confidence,
             curiosity and academic excellence.
@@ -137,7 +137,7 @@ const AcademicPathway = () => {
                     <Icon size={25} strokeWidth={1.8} />
                   </div>
 
-                  <h3 className="min-w-0 text-base font-bold text-[#29212E] xl:text-lg">
+                  <h3 className="leading-[1.15] min-w-0 text-base font-bold text-[#29212E] xl:text-lg">
                     {item.title}
                   </h3>
                   <span className="ml-auto shrink-0 text-sm font-semibold text-[#B7A6BA]">
@@ -145,7 +145,7 @@ const AcademicPathway = () => {
                   </span>
                 </div>
 
-                <p className="text-sm leading-6 text-[#777280]">
+                <p className="text-sm leading-[1.35] text-[#777280]">
                   {item.description}
                 </p>
               </div>
@@ -164,7 +164,7 @@ const AcademicPathway = () => {
               SPECIAL ENTRANCE GUIDANCE
             </span>
 
-            <h2 className="mt-5 font-serif text-3xl font-bold text-[#211D24] sm:text-4xl lg:text-5xl">
+            <h2 className="leading-[1.08] lg:leading-none mt-5 font-serif text-3xl font-bold text-[#211D24] sm:text-4xl lg:text-5xl">
               Preparing Students for
               <br className="hidden sm:block" />
               <span className="text-[#F2A900]">
@@ -172,7 +172,7 @@ const AcademicPathway = () => {
               </span>
             </h2>
 
-            <p className="mx-auto mt-5 max-w-3xl text-base leading-7 text-[#777280]">
+            <p className="mx-auto mt-5 max-w-3xl text-base leading-[1.35] text-[#777280]">
               Along with regular academics, we provide special
               guidance for competitive school entrance
               examinations, helping students prepare with
@@ -200,7 +200,7 @@ const AcademicPathway = () => {
                       />
                     </div>
 
-                    <h3 className="font-serif text-3xl font-bold text-[#402344] lg:max-xl:text-xl">
+                    <h3 className="leading-[1.08] font-serif text-3xl font-bold text-[#402344] lg:max-xl:text-xl">
                       {item.title}
                     </h3>
                     <CheckCircle2
@@ -209,11 +209,11 @@ const AcademicPathway = () => {
                     />
                   </div>
 
-                  <h4 className="mt-2 min-h-12 text-sm font-semibold text-[#29212E]">
+                  <h4 className="leading-[1.15] mt-2 min-h-12 text-sm font-semibold text-[#29212E]">
                     {item.fullName}
                   </h4>
 
-                  <p className="mt-3 flex-1 text-sm leading-7 text-[#777280]">
+                  <p className="mt-3 flex-1 text-sm leading-[1.35] text-[#777280]">
                     {item.description}
                   </p>
 
@@ -241,11 +241,11 @@ const AcademicPathway = () => {
               </span>
             </div>
 
-            <h3 className="font-serif text-2xl font-bold sm:text-3xl">
+            <h3 className="leading-[1.08] font-serif text-2xl font-bold sm:text-3xl">
               Every Child Deserves a Bright Future
             </h3>
 
-            <p className="mt-3 max-w-2xl text-sm leading-7 text-white/75">
+            <p className="mt-3 max-w-2xl text-sm leading-[1.35] text-white/75">
               Strong academics, personal development and
               focused entrance guidance — all aimed at helping
               every student reach their full potential.
@@ -254,7 +254,7 @@ const AcademicPathway = () => {
 
           <a
             href="/admissions"
-            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#E9AA53] px-6 py-3 text-sm font-bold text-[#302038] transition-colors duration-300 hover:bg-white"
+            className="btn-link inline-flex shrink-0 items-center gap-1.5 rounded-full bg-[#E9AA53] px-4 py-2 text-[13px] font-bold text-[#302038] transition-colors duration-300 hover:bg-white"
           >
             Explore Admissions
             <ArrowUpRight size={18} />

@@ -148,7 +148,7 @@ export default function AdminAdmissionEnquiries() {
           type="button"
           onClick={() => setRefresh((prev) => prev + 1)}
           disabled={loading}
-          className="flex items-center gap-2 rounded-lg bg-[#F2A900] px-5 py-3 text-sm font-semibold text-black transition hover:bg-[#D99500] disabled:opacity-50"
+          className="flex items-center gap-1.5 rounded-lg bg-[#F2A900] px-4 py-2 text-[13px] font-semibold text-black transition hover:bg-[#D99500] disabled:opacity-50"
         >
           <RefreshCw
             size={18}
@@ -233,7 +233,7 @@ export default function AdminAdmissionEnquiries() {
 
             <button
               onClick={() => setRefresh((prev) => prev + 1)}
-              className="mt-4 rounded-lg bg-[#F2A900] px-5 py-2 font-medium text-black"
+              className="text-sm mt-4 rounded-lg bg-[#F2A900] px-4 py-1.5 font-medium text-black"
             >
               Try Again
             </button>
@@ -342,7 +342,7 @@ export default function AdminAdmissionEnquiries() {
 
                       <a
                         href={`tel:${item.phoneNumber}`}
-                        className="inline-flex items-center gap-2 rounded-lg bg-green-50 px-3 py-2 text-sm font-medium text-green-700 hover:bg-green-100"
+                        className="btn-link inline-flex items-center gap-1.5 rounded-lg bg-green-50 px-2.5 py-1.5 text-[13px] font-medium text-green-700 hover:bg-green-100"
                       >
                         <Phone size={16} />
                         Call
@@ -372,7 +372,7 @@ export default function AdminAdmissionEnquiries() {
               type="button"
               disabled={page <= 1}
               onClick={() => setPage((prev) => prev - 1)}
-              className="flex items-center gap-1 rounded-lg border px-3 py-2 text-sm disabled:opacity-40"
+              className="flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-[13px] disabled:opacity-40"
             >
               <ChevronLeft size={16} />
               Previous
@@ -386,7 +386,7 @@ export default function AdminAdmissionEnquiries() {
               type="button"
               disabled={page >= totalPages}
               onClick={() => setPage((prev) => prev + 1)}
-              className="flex items-center gap-1 rounded-lg border px-3 py-2 text-sm disabled:opacity-40"
+              className="flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-[13px] disabled:opacity-40"
             >
               Next
               <ChevronRight size={16} />

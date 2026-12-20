@@ -208,7 +208,7 @@ export default function TickerBar() {
               key={notice._id}
               className="flex shrink-0 items-center gap-3 whitespace-nowrap"
             >
-              <span className="shrink-0 text-lg sm:text-xl">
+              <span className="shrink-0 text-sm sm:text-base lg:text-xl">
                 {notice.icon || "📢"}
               </span>
 
@@ -226,19 +226,19 @@ export default function TickerBar() {
                       : undefined
                   }
                   tabIndex={hidden ? -1 : undefined}
-                  className="text-sm font-semibold text-white transition hover:text-[#F2A900] sm:text-base lg:text-lg"
+                  className="text-xs font-semibold text-white transition hover:text-[#F2A900] sm:text-sm lg:text-[15px]"
                 >
                   {notice.text}
                 </a>
               ) : (
-                <span className="text-sm font-semibold text-white sm:text-base lg:text-lg">
+                <span className="text-xs font-semibold text-white sm:text-sm lg:text-[15px]">
                   {notice.text}
                 </span>
               )}
 
               <span
                 aria-hidden="true"
-                className="mx-6 shrink-0 text-lg font-bold text-[#FFCC00]"
+                className="mx-6 shrink-0 text-sm sm:text-base lg:text-lg font-bold text-[#FFCC00]"
               >
                 ✦
               </span>
@@ -252,13 +252,13 @@ export default function TickerBar() {
   return (
     <section
       aria-label="School announcements"
-      className="relative z-40 flex h-12 w-full items-center overflow-hidden bg-[#102C50] text-white shadow-sm sm:h-14"
+      className="relative z-40 flex h-8 w-full items-center overflow-hidden bg-[#102C50] text-white shadow-sm sm:h-9 lg:h-10"
     >
       {/* FIXED SCHOOL NOTICE - SAME X-AXIS */}
       <div className="relative z-10 flex h-full shrink-0 items-center gap-1 bg-[#F2A900] px-1 text-[#102C50] sm:px-1.5">
-        <Megaphone size={18} className="h-3 w-3 shrink-0 sm:h-3.5 sm:w-3.5 lg:h-4.5 lg:w-4.5" />
+        <Megaphone size={18} className="h-2.5 w-2.5 shrink-0 sm:h-3 sm:w-3 lg:h-4.5 lg:w-4.5" />
 
-        <span className="whitespace-nowrap text-[9px] font-extrabold uppercase tracking-normal sm:text-[11px] lg:text-sm lg:tracking-wide">
+        <span className="whitespace-nowrap text-[8px] font-extrabold uppercase tracking-normal sm:text-[10px] lg:text-xs lg:tracking-wide">
          Live Updates
         </span>
       </div>

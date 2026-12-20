@@ -247,7 +247,7 @@ const AdminLogin = () => {
 
                 onClick={togglePasswordVisibility}
 
-                className="absolute right-4 top-5"
+                className="text-sm absolute right-4 top-5"
               >
                 {showPassword ? (
                   <EyeOff size={18} />
@@ -281,7 +281,7 @@ const AdminLogin = () => {
           <button
             type="submit"
             disabled={loading}
-            className="w-full rounded-xl bg-[#0B2340] py-3 font-semibold text-white hover:bg-[#173A60] disabled:opacity-50"
+            className="text-sm w-full rounded-xl bg-[#0B2340] py-2 font-semibold text-white hover:bg-[#173A60] disabled:opacity-50"
           >
             {loading
               ? "Signing in..."

@@ -104,7 +104,7 @@ export default function About() {
       className="w-full overflow-x-hidden bg-white text-[#102C50]"
     >
       {/* ================= HERO ================= */}
-      <section className="relative flex min-h-60 items-center overflow-hidden bg-[#102C50] py-6 sm:min-h-72 sm:py-8 lg:min-h-105 lg:py-20">
+      <section className="relative flex min-h-64 items-center overflow-hidden bg-[#102C50] py-3 sm:min-h-68 lg:min-h-86 lg:py-8">
         <video
           src={images.hero}
           autoPlay
@@ -129,22 +129,22 @@ export default function About() {
               </span> */}
             </div>
 
-            <div className="about-hero-item mb-3 inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-xs font-semibold tracking-wider text-white uppercase backdrop-blur-sm lg:mb-5">
+            <div className="about-hero-item mb-2 inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-xs font-semibold tracking-wider text-white uppercase backdrop-blur-sm lg:mb-5">
               <Sparkles size={15} className="text-[#F2A900]" />
               Get to Know Our School
             </div>
 
-            <h1 className="about-hero-item text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
+            <h1 className="leading-[1.08] sm:leading-none about-hero-item text-[clamp(28px,9vw,36px)] font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
               Life at <span className="text-[#F2A900]">Radiance Rahil</span>
             </h1>
 
-            <p className="about-hero-item mt-3 max-w-2xl text-sm leading-6 text-slate-200 sm:text-base lg:mt-5 lg:leading-8">
+            <p className="about-hero-item mt-2 max-w-2xl text-sm leading-[1.35] text-slate-200 sm:text-base lg:mt-5">
               School is where children make friends, ask questions
               and try things for the first time. Here's a little more
               about the place we want them to feel at home.
             </p>
 
-            <div className="about-hero-item mt-4 flex items-center gap-2 text-sm text-white/85 lg:mt-7">
+            <div className="about-hero-item mt-2 flex items-center gap-2 text-sm text-white/85 lg:mt-7">
               <MapPin size={17} className="text-[#F2A900]" />
               Simri Bakhtiyarpur, Saharsa, Bihar
             </div>
@@ -204,7 +204,7 @@ export default function About() {
               International School
             </h2>
 
-            <p className="mt-3 text-[15px] leading-6 text-slate-600">
+            <p className="mt-3 text-[15px] leading-[1.35] text-slate-600">
               At Radiance Rahil International School, we want
               children to enjoy coming to school and feel
               comfortable asking questions. Along with their
@@ -212,7 +212,7 @@ export default function About() {
               work with others and grow in confidence.
             </p>
 
-            <p className="mt-2 text-[15px] leading-6 text-slate-600">
+            <p className="mt-2 text-[15px] leading-[1.35] text-slate-600">
               Every child learns a little differently. Our aim
               is to offer patient guidance, encourage curiosity
               and give children chances to discover what they
@@ -237,7 +237,7 @@ export default function About() {
 
             <Link
               to="/contact"
-              className="mt-4 inline-flex items-center gap-3 rounded-xl px-6 py-3.5 text-sm bg-[#F2A900] font-bold text-[#102C50] transition-all duration-300 hover:bg-[#FFD05B]  hover:shadow-lg"
+              className="btn-link mt-4 inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-[13px] bg-[#F2A900] font-bold text-[#102C50] transition-all duration-300 hover:bg-[#FFD05B]  hover:shadow-lg"
             >
               Talk to Us <ArrowRight size={18} />
             </Link>
@@ -253,11 +253,11 @@ export default function About() {
               What Matters to Us
             </span>
 
-            <h2 className="mt-1 text-3xl font-bold tracking-tight sm:text-4xl">
+            <h2 className="leading-[1.08] mt-1 text-3xl font-bold tracking-tight sm:text-4xl">
               What We <span className="text-[#B78100]">Believe In</span>
             </h2>
 
-            <p className="mt-2 text-sm leading-6 text-slate-600 sm:text-base">
+            <p className="mt-2 text-sm leading-[1.35] text-slate-600 sm:text-base">
               We want children to understand what they learn,
               feel confident speaking up and treat the people
               around them with care.
@@ -299,14 +299,14 @@ export default function About() {
                         className="text-[#B78100] transition-colors duration-300 group-hover:text-white"
                       />
                     </div>
-                    <h3 className="text-xl font-bold md:max-lg:text-base">
+                    <h3 className="leading-[1.15] text-xl font-bold md:max-lg:text-base">
                       {item.title}
                     </h3>
                   </div>
 
                   {/* <div className="mt-4 h-1 w-10 rounded-full bg-[#F2A900]" /> */}
 
-                  <p className="mt-5 text-sm leading-7 text-slate-600">
+                  <p className="mt-5 text-sm leading-[1.35] text-slate-600">
                     {item.description}
                   </p>
                 </div>
@@ -324,12 +324,12 @@ export default function About() {
               How Children Learn Here
             </span>
 
-            <h2 className="mt-1 text-3xl font-bold tracking-tight sm:text-4xl">
+            <h2 className="leading-[1.08] mt-1 text-3xl font-bold tracking-tight sm:text-4xl">
               Learning That{" "}
               <span className="text-[#B78100]">Makes Sense</span>
             </h2>
 
-            <p className="mt-2 text-sm leading-6 text-slate-600 sm:text-base">
+            <p className="mt-2 text-sm leading-[1.35] text-slate-600 sm:text-base">
               Children learn best when they understand the lesson
               and feel free to ask questions. We make space for
               practice, conversation and new ideas.
@@ -350,7 +350,7 @@ export default function About() {
                       <Icon size={25} />
                     </div>
 
-                    <h3 className="text-base font-bold xl:text-lg">
+                    <h3 className="leading-[1.15] text-base font-bold xl:text-lg">
                       {item.title}
                     </h3>
                     <span className="ml-auto text-lg font-bold text-slate-200">
@@ -358,7 +358,7 @@ export default function About() {
                     </span>
                   </div>
 
-                  <p className="mt-3 text-sm leading-7 text-slate-600">
+                  <p className="mt-3 text-sm leading-[1.35] text-slate-600">
                     {item.description}
                   </p>
                 </div>
@@ -389,14 +389,14 @@ export default function About() {
               />
             </div>
 
-            <h2 className="mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+            <h2 className="leading-[1.08] mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl">
               Thinking About Admission?
               <span className="mt-1 block text-[#F2A900]">
                 We'd Be Glad to Help
               </span>
             </h2>
 
-            <p className="mx-auto mt-3 max-w-xl text-sm leading-7 text-slate-200 sm:text-base">
+            <p className="mx-auto mt-3 max-w-xl text-sm leading-[1.35] text-slate-200 sm:text-base">
               Choosing a school takes thought. If you'd like
               to know more about our classes, the admission
               process or visiting the campus, please get
@@ -406,7 +406,7 @@ export default function About() {
             <div className="mt-5 flex flex-col items-center justify-center gap-2 sm:flex-row">
               <Link
                 to="/admissions"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#F2A900] px-7 py-3.5 text-sm font-bold text-[#102C50] transition-all duration-300 hover:bg-[#FFD05B] sm:w-auto"
+                className="btn-link inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#F2A900] px-5 py-2.5 text-[13px] font-bold text-[#102C50] transition-all duration-300 hover:bg-[#FFD05B] sm:w-auto"
               >
                 Ask About Admissions
                 <ArrowRight size={18} />
@@ -414,7 +414,7 @@ export default function About() {
 
               <Link
                 to="/contact"
-                className="inline-flex w-full items-center justify-center rounded-xl border border-white/35 px-7 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-white/10 sm:w-auto"
+                className="btn-link inline-flex w-full items-center justify-center rounded-xl border border-white/35 px-5 py-2.5 text-[13px] font-semibold text-white transition-all duration-300 hover:bg-white/10 sm:w-auto"
               >
                 Contact the School
               </Link>

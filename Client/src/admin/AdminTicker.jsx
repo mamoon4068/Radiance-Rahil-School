@@ -90,7 +90,7 @@ export default function AdminTicker() {
         <Link to="/admin/notices-events">Notices &amp; Events</Link>
         <Link to="/admin/admissionenquiries">Admission Enquiries</Link>
         <Link to="/">View website</Link>
-        <button className="ml-auto text-[#F4BD50]" onClick={logout}>Logout</button>
+        <button className="text-sm ml-auto text-[#F4BD50]" onClick={logout}>Logout</button>
       </nav>
       <div className="mx-auto max-w-6xl px-4 py-7">
         <h1 className="flex items-center gap-3 text-2xl font-bold"><Megaphone /> Ticker Bar</h1>
@@ -113,7 +113,7 @@ export default function AdminTicker() {
               </div>
               <label className="flex items-center gap-2"><input type="checkbox" name="isActive" checked={draft.isActive} onChange={update} /> Active on website</label>
               <div className="flex flex-wrap gap-3">
-                <button className="rounded-lg bg-[#F4BD50] px-4 py-3">{draft._id ? "Save changes" : "Create message"}</button>
+                <button className="text-sm rounded-lg bg-[#F4BD50] px-3 py-2">{draft._id ? "Save changes" : "Create message"}</button>
                 {draft._id && <button type="button" onClick={() => edit(blank)}>Cancel</button>}
               </div>
             </fieldset>
@@ -121,7 +121,7 @@ export default function AdminTicker() {
           <section className={panel} aria-busy={busy}>
             <div className="flex justify-between gap-2">
               <h2 className="text-lg font-bold">Messages ({items.length})</h2>
-              <button disabled={busy} className="text-sm underline" onClick={() => {
+              <button disabled={busy} className="text-[13px] underline" onClick={() => {
                 setBusy(true);
                 setError("");
                 load();
@@ -139,8 +139,8 @@ export default function AdminTicker() {
                   <p className="mt-2 [overflow-wrap:anywhere]">{item.icon} {item.text}</p>
                   {item.link && <p className="mt-1 break-all text-xs text-slate-500">{item.link}</p>}
                   <div className="mt-2 flex gap-5 text-sm font-semibold">
-                    <button disabled={busy} onClick={() => edit(item)} className="flex items-center gap-1 py-2"><Pencil size={15} /> Edit</button>
-                    <button disabled={busy} onClick={() => save(item)} className="flex items-center gap-1 py-2 text-red-700"><Trash2 size={15} /> Delete</button>
+                    <button disabled={busy} onClick={() => edit(item)} className="text-sm flex items-center gap-1 py-1.5"><Pencil size={15} /> Edit</button>
+                    <button disabled={busy} onClick={() => save(item)} className="text-sm flex items-center gap-1 py-1.5 text-red-700"><Trash2 size={15} /> Delete</button>
                   </div>
                 </li>
               ))}
