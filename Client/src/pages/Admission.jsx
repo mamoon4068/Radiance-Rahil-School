@@ -245,22 +245,22 @@ export default function Admissions() {
               <span className="inline-flex items-center gap-2"><BusFront size={16} className="text-[#08768A]" /> School transport</span>
             </div>
           </div>
-          <div className="ad-hero relative min-h-20 self-stretch overflow-hidden rounded-md bg-[#DDE9EB] lg:min-h-0 lg:self-center lg:h-76">
+          <div className="ad-hero relative mx-auto w-full max-w-lg lg:max-w-none overflow-hidden rounded-md bg-[#DDE9EB] lg:min-h-0 lg:self-center lg:h-76">
             {SCHOOL.heroImage ? (
               <img
                 src={SCHOOL.heroImage}
                 alt="Learning activities at Radiance Rahil International School"
-                className="absolute inset-0 h-full w-full object-cover"
+                className="block h-auto w-full lg:absolute lg:inset-0 lg:h-full lg:object-cover"
                 fetchPriority="high"
               />
             ) : (
-              <div className="absolute inset-0 flex flex-col items-center justify-center bg-[#E8EFF1] px-8 text-center">
+              <div className="flex min-h-40 flex-col lg:absolute lg:inset-0 items-center justify-center bg-[#E8EFF1] px-8 text-center">
                 <School size={76} strokeWidth={1.1} className="text-[#08768A]" />
                 <p className="leading-[1.35] mt-5 max-w-xs text-lg font-semibold text-[#102C50]">A place to feel at home and learn</p>
                 <p className="mt-2 text-xs leading-[1.35] text-slate-500">A school photo will appear here when added.</p>
               </div>
             )}
-            <div className="absolute inset-x-0 bottom-0 bg-[#102C50]/95 px-5 py-4 text-sm font-medium text-white sm:px-7">
+            <div className="bg-[#102C50]/95 px-3 py-2 text-xs font-medium text-white sm:px-7 sm:text-sm lg:absolute lg:inset-x-0 lg:bottom-0 lg:py-4">
               Nursery, LKG, UKG &amp; Classes 1 to 8
             </div>
           </div>

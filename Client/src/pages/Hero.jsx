@@ -415,7 +415,7 @@ function RadianceAdvantage() {
             </span>{" "}
             Not Just Marks.
           </h2>
-          <p className="mx-auto mt-6 max-w-3xl text-base leading-[1.35] text-[#6D6875] sm:text-lg">
+          <p className="mx-auto mt-4 max-w-3xl text-base leading-[1.35] text-[#6D6875] sm:text-lg">
             We believe that every child has a voice. Our pedagogy is
             designed to bring out that voice through daily practice,
             stage exposure, and personality-focused learning.

@@ -303,14 +303,14 @@ export default function Curriculum() {
 
     {/* Right image */}
 
-    <div className="curr-hero relative mx-auto w-full max-w-xl">
+    <div className="curr-hero relative mx-auto w-full max-w-xl max-sm:rounded-2xl max-sm:bg-white max-sm:shadow-lg">
       <div className="absolute -right-5 -top-5 h-32 w-32 rounded-full bg-[#F4BC65]/40 blur-2xl" />
 
-      <div className="relative overflow-hidden rounded-2xl border-4 border-white shadow-xl">
+      <div className="relative overflow-hidden rounded-2xl border-4 border-white sm:shadow-xl">
         <img
           src={heroImage}
           alt="Classroom learning activity"
-          className="h-16 w-full object-cover sm:h-40 lg:h-60"
+          className="h-auto w-full object-cover sm:h-40 lg:h-60"
         />
 
         <div className="absolute inset-0 bg-linear-to-t from-[#17354A]/25 to-transparent" />
@@ -318,7 +318,7 @@ export default function Curriculum() {
 
       {/* Floating card */}
 
-      <div className="absolute -bottom-2 lg:-bottom-3 left-3 flex w-fit max-w-[calc(100%-1.5rem)] items-center gap-1.5 rounded-xl border border-[#E6EFEA] bg-white px-2 py-1 shadow-md sm:-left-2 lg:-left-5">
+      <div className="relative mx-auto mb-1 sm:mx-0 sm:mb-0 sm:absolute sm:-bottom-2 lg:-bottom-3 flex w-fit max-w-full sm:max-w-[calc(100%-1.5rem)] items-center gap-1.5 rounded-xl border border-[#E6EFEA] bg-white px-2 py-1 sm:shadow-md sm:-left-2 lg:-left-5">
         <div className="flex size-7 shrink-0 items-center justify-center rounded-lg bg-[#E6F4EE] text-[#F2A900]">
           <GraduationCap size={16} />
         </div>
@@ -339,18 +339,18 @@ export default function Curriculum() {
           2. INTRODUCTION
       ================================== */}
 
-      <section className="px-5 py-6 sm:px-8 lg:px-10 lg:py-8">
+      <section className="px-5 py-4 sm:px-8 lg:px-10 lg:py-5">
         <div className="curr-reveal mx-auto max-w-3xl text-center">
           <span className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#F2A900]">
             About Learning
           </span>
 
-          <h2 className="leading-[1.08] mt-4 text-3xl font-extrabold tracking-tight sm:text-4xl">
+          <h2 className="leading-[1.08] mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">
             Learning that makes sense
             <span className="text-[#F2A900]"> in everyday life.</span>
           </h2>
 
-          <p className="mt-5 text-base leading-[1.35] text-[#687B85]">
+          <p className="mt-2.5 text-base leading-[1.35] text-[#687B85]">
             A good lesson is more than something written
             in a notebook. Children learn better when
             they can connect ideas with real life,
@@ -365,37 +365,37 @@ export default function Curriculum() {
 
       <section
         id="subjects"
-        className="bg-[#F0F6F3] px-5 py-6 sm:px-8 lg:px-10 lg:py-8"
+        className="bg-[#F0F6F3] px-5 py-4 sm:px-8 lg:px-10 lg:py-5"
       >
         <div className="mx-auto max-w-7xl">
 
-          <div className="curr-reveal mb-12 max-w-2xl">
+          <div className="curr-reveal mb-5 max-w-2xl">
             <span className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#F2A900]">
               Areas of Learning
             </span>
 
-            <h2 className="leading-[1.08] mt-4 text-3xl font-extrabold tracking-tight sm:text-4xl">
+            <h2 className="leading-[1.08] mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">
               Every subject opens
               <span className="text-[#F2A900]">
                 {" "}a new door.
               </span>
             </h2>
 
-            <p className="mt-4 max-w-xl text-sm leading-[1.35] text-[#687B85] sm:text-base">
+            <p className="mt-2 max-w-xl text-sm leading-[1.35] text-[#687B85] sm:text-base">
               Different subjects help children build
               different skills. Here are some important
               areas of school learning.
             </p>
           </div>
 
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {subjects.map((subject) => {
               const Icon = subject.icon;
 
               return (
                 <article
                   key={subject.title}
-                  className="curr-reveal group rounded-2xl border border-[#E1EBE5] bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#B8DFD1] hover:shadow-lg"
+                  className="curr-reveal group rounded-2xl border border-[#E1EBE5] bg-white px-7 py-4 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#B8DFD1] hover:shadow-lg"
                 >
                   <div className="flex items-center gap-3">
                     <div className="flex size-14 shrink-0 items-center justify-center rounded-2xl bg-[#E5F4EE] text-[#F2A900] transition-colors duration-300 group-hover:bg-[#238F85] group-hover:text-white">
@@ -407,7 +407,7 @@ export default function Curriculum() {
                   </div>
                 
 
-                  <p className="mt-3 text-sm leading-[1.35] text-[#687B85]">
+                  <p className="mt-2 text-sm leading-[1.35] text-[#687B85]">
                     {subject.description}
                   </p>
                 </article>
@@ -423,23 +423,23 @@ export default function Curriculum() {
 
       <section
         id="learning-stages"
-        className="scroll-mt-24 px-5 py-6 sm:px-8 lg:px-10 lg:py-8"
+        className="scroll-mt-24 px-5 py-4 sm:px-8 lg:px-10 lg:py-5"
       >
         <div className="mx-auto max-w-7xl">
 
-          <div className="curr-reveal mx-auto mb-12 max-w-2xl text-center">
+          <div className="curr-reveal mx-auto mb-5 max-w-2xl text-center">
             <span className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#F2A900]">
               Learning Stages
             </span>
 
-            <h2 className="leading-[1.08] mt-4 text-3xl font-extrabold tracking-tight sm:text-4xl">
+            <h2 className="leading-[1.08] mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">
               Growing one step
               <span className="text-[#F2A900]">
                 {" "}at a time.
               </span>
             </h2>
 
-            <p className="mt-4 text-sm leading-[1.35] text-[#687B85] sm:text-base">
+            <p className="mt-2 text-sm leading-[1.35] text-[#687B85] sm:text-base">
               Children learn differently as they grow.
               Explore the four stages described in
               India's National Curriculum Framework.
@@ -448,7 +448,7 @@ export default function Curriculum() {
 
           {/* Stage selection buttons */}
 
-          <div className="curr-reveal mb-8 grid grid-cols-2 gap-3 md:grid-cols-4">
+          <div className="curr-reveal mb-4 grid grid-cols-2 gap-3 md:grid-cols-4">
             {stages.map((stage, index) => (
               <button
                 key={stage.name}
@@ -482,28 +482,28 @@ export default function Curriculum() {
 
           <div
             key={selectedStage.name}
-            className="grid gap-10 rounded-[26px] border border-[#E1EDE6] bg-[#EDF6F2] p-6 sm:p-10 lg:grid-cols-2 lg:items-center lg:p-12"
+            className="grid gap-5 rounded-[26px] border border-[#E1EDE6] bg-[#EDF6F2] px-6 py-4 sm:px-10 sm:py-6 lg:grid-cols-2 lg:items-center lg:px-12 lg:py-7"
           >
             <div>
               <span className="inline-block rounded-full bg-white px-4 py-2 text-xs font-bold text-[#238F85]">
                 {selectedStage.classes}
               </span>
 
-              <h3 className="mt-6 text-2xl font-extrabold leading-[1.08] sm:text-3xl">
+              <h3 className="mt-3 text-2xl font-extrabold leading-[1.08] sm:text-3xl">
                 {selectedStage.heading}
               </h3>
 
-              <p className="mt-5 text-sm leading-[1.35] text-[#627782] sm:text-base">
+              <p className="mt-2.5 text-sm leading-[1.35] text-[#627782] sm:text-base">
                 {selectedStage.description}
               </p>
             </div>
 
-            <div className="rounded-2xl border border-[#DCECE5] bg-white p-6 shadow-sm sm:p-8">
-              <h4 className="leading-[1.15] mb-6 text-lg font-extrabold">
+            <div className="rounded-2xl border border-[#DCECE5] bg-white px-6 py-4 shadow-sm sm:px-8 sm:py-5">
+              <h4 className="leading-[1.15] mb-3 text-lg font-extrabold">
                 What children explore
               </h4>
 
-              <div className="space-y-4">
+              <div className="space-y-2">
                 {selectedStage.points.map((point) => (
                   <div
                     key={point}
@@ -531,35 +531,35 @@ export default function Curriculum() {
           5. HOW CHILDREN LEARN
       ================================== */}
 
-      <section className="bg-[#EDF6F2] px-5 py-6 sm:px-8 lg:px-10 lg:py-8">
+      <section className="bg-[#EDF6F2] px-5 py-4 sm:px-8 lg:px-10 lg:py-5">
         <div className="mx-auto max-w-7xl">
 
-          <div className="curr-reveal mx-auto mb-12 max-w-2xl text-center">
+          <div className="curr-reveal mx-auto mb-5 max-w-2xl text-center">
             <span className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#F2A900]">
               Our Approach
             </span>
 
-            <h2 className="leading-[1.08] mt-4 text-3xl font-extrabold sm:text-4xl">
+            <h2 className="leading-[1.08] mt-2 text-3xl font-extrabold sm:text-4xl">
               Simple ways to
               <span className="text-[#F2A900]">
                 {" "}learn better.
               </span>
             </h2>
 
-            <p className="mt-4 text-sm leading-[1.35] text-[#687B85] sm:text-base">
+            <p className="mt-2 text-sm leading-[1.35] text-[#687B85] sm:text-base">
               Small moments of learning can make
               a big difference over time.
             </p>
           </div>
 
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {approach.map((item) => {
               const Icon = item.icon;
 
               return (
                 <article
                   key={item.title}
-                  className="curr-reveal rounded-2xl border border-[#E2ECE6] bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+                  className="curr-reveal rounded-2xl border border-[#E2ECE6] bg-white px-6 py-4 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
                 >
                   <div className="flex items-center gap-2">
                     <div className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-[#E5F3ED] text-[#F2A900]">
@@ -574,7 +574,7 @@ export default function Curriculum() {
                     </span>
                   </div>
 
-                  <p className="mt-3 text-sm leading-[1.35] text-[#687B85]">
+                  <p className="mt-2 text-sm leading-[1.35] text-[#687B85]">
                     {item.description}
                   </p>
                 </article>
@@ -588,8 +588,8 @@ export default function Curriculum() {
           6. LEARNING MESSAGE
       ================================== */}
 
-      <section className="px-5 py-6 sm:px-8 lg:px-10 lg:py-8">
-        <div className="relative isolate mx-auto grid max-w-7xl items-center gap-8 [clip-path:inset(0_round_28px)] rounded-[28px] bg-[#17354A] px-6 pt-[24vw] pb-12 sm:px-10 lg:grid-cols-2 lg:px-14 lg:py-16">
+      <section className="px-5 py-4 sm:px-8 lg:px-10 lg:py-5">
+        <div className="relative isolate mx-auto grid max-w-7xl items-center gap-4 [clip-path:inset(0_round_28px)] rounded-[28px] bg-[#17354A] px-6 pt-[24vw] pb-5 sm:px-10 lg:grid-cols-2 lg:px-14 lg:py-8">
           <div className="pointer-events-none absolute inset-0 -z-10 lg:contents">
             <img
               src="https://res.cloudinary.com/dbmivpy1j/image/upload/a_270/v1797753865/WhatsApp_Image_2026-12-18_at_3.51.41_PM.jpg"
@@ -602,19 +602,19 @@ export default function Curriculum() {
               More Than Marks
             </span>
 
-            <h2 className="mt-5 text-3xl font-extrabold leading-[1.08] text-white sm:text-4xl">
+            <h2 className="mt-2.5 text-3xl font-extrabold leading-[1.08] text-white sm:text-4xl">
               Understanding matters
               more than memorising.
             </h2>
 
-            <p className="mt-5 max-w-lg text-sm leading-[1.35] text-[#D3E1E6] sm:text-base">
+            <p className="mt-2.5 max-w-lg text-sm leading-[1.35] text-[#D3E1E6] sm:text-base">
               Good learning takes time. Every question
               asked, every mistake corrected and every
               idea understood is a step forward.
             </p>
           </div>
 
-          <div className="grid gap-4 sm:grid-cols-2">
+          <div className="grid gap-3 sm:grid-cols-2">
             {[
               "Clear concepts",
               "Daily practice",
@@ -623,7 +623,7 @@ export default function Curriculum() {
             ].map((item) => (
               <div
                 key={item}
-                className="flex items-center gap-3 rounded-xl border border-white/15 bg-white/10 px-5 py-5"
+                className="flex items-center gap-3 rounded-xl border border-white/15 bg-white/10 px-5 py-3"
               >
                 <CheckCircle2
                   size={20}
@@ -643,9 +643,9 @@ export default function Curriculum() {
           7. ADMISSION CALL TO ACTION
       ================================== */}
 
-      <section className="bg-[#E7F3EE] px-5 py-6 text-center sm:px-8 lg:py-8">
+      <section className="bg-[#E7F3EE] px-5 py-4 text-center sm:px-8 lg:py-5">
         <div className="curr-reveal mx-auto max-w-2xl">
-          <div className="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-[#F2A900]">
+          <div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-[#F2A900]">
             <Heart size={25} />
           </div>
 
@@ -653,12 +653,12 @@ export default function Curriculum() {
             Radiance Rahil International School
           </span>
 
-          <h2 className="mt-5 text-3xl font-extrabold leading-[1.08] sm:text-4xl">
+          <h2 className="mt-2.5 text-3xl font-extrabold leading-[1.08] sm:text-4xl">
             A good beginning makes
             a difference.
           </h2>
 
-          <p className="mx-auto mt-5 max-w-lg text-sm leading-[1.35] text-[#657985] sm:text-base">
+          <p className="mx-auto mt-2.5 max-w-lg text-sm leading-[1.35] text-[#657985] sm:text-base">
             Have questions about classes, subjects
             or admissions? Get in touch with our
             school team. We are happy to help.
@@ -666,7 +666,7 @@ export default function Curriculum() {
 
           <Link
             to="/admissions"
-            className="btn-link mt-8 inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#F2A900] px-5 py-3 text-[13px] font-bold text-black transition-all duration-300 hover:-translate-y-1 hover:bg-[#18796F] hover:shadow-lg"
+            className="btn-link mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#F2A900] px-5 py-3 text-[13px] font-bold text-black transition-all duration-300 hover:-translate-y-1 hover:bg-[#18796F] hover:shadow-lg"
           >
             Explore Admissions
             <ArrowRight size={18} />

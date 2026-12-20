@@ -161,9 +161,9 @@ const Footer = () => {
 
           <Link
             to="/contact#contact-form"
-            className="btn-link footer-reveal group inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-[#F4BD50] px-5 py-1.5 text-[13px] font-bold text-[#0B2340] shadow-lg shadow-black/10 transition-all duration-300 hover:-translate-y-1 hover:bg-[#FFD36D] hover:shadow-xl"
+            className="btn-link footer-reveal group inline-flex shrink-0 items-center justify-center gap-1 sm:gap-2 rounded-xl bg-[#F4BD50] px-2.5 sm:px-5 py-1.5 text-[13px] font-bold text-[#0B2340] shadow-lg shadow-black/10 transition-all duration-300 hover:-translate-y-1 hover:bg-[#FFD36D] hover:shadow-xl"
           >
-            Apply for Admission
+            Enroll Now
             <ArrowRight
               size={18}
               className="transition-transform duration-300 group-hover:translate-x-1"
