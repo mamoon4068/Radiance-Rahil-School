@@ -39,7 +39,7 @@ const activities = [
   {
     title: "Public Speaking",
     description:
-      "Small talks and stage activities help children speak with more confidence.",
+      "Short talks and stage activities give children practice speaking to a group.",
     icon: Mic2,
     category: "Communication",
     image: photo("photo-1531482615713-2afd69097998"),
@@ -47,7 +47,7 @@ const activities = [
   {
     title: "Sports & Games",
     description:
-      "Playing together teaches teamwork, patience and fair play.",
+      "Games give children a chance to practise teamwork and fair play.",
     icon: Trophy,
     category: "Fitness",
     image: photo("photo-1546519638-68e109498ffc"),
@@ -55,7 +55,7 @@ const activities = [
   {
     title: "Art & Craft",
     description:
-      "Drawing, painting and making things give children room to be creative.",
+      "Children use drawing, painting and simple projects to explore their ideas.",
     icon: Palette,
     category: "Creativity",
     image: photo("photo-1513364776144-60967b0f800f"),
@@ -63,7 +63,7 @@ const activities = [
   {
     title: "Music & Cultural Events",
     description:
-      "Songs, dance and celebrations bring happiness to school life.",
+      "Songs, dance and celebrations let children share in school traditions.",
     icon: Music2,
     category: "Culture",
     image: photo("photo-1492684223066-81342ee5ff30"),
@@ -71,7 +71,7 @@ const activities = [
   {
     title: "Science & Discovery",
     description:
-      "Simple experiments and projects encourage children to ask questions.",
+      "Simple experiments and projects help children explore how things work.",
     icon: FlaskConical,
     category: "Exploration",
     image: photo("photo-1532094349884-543bc11b234d"),
@@ -79,7 +79,7 @@ const activities = [
   {
     title: "Quizzes & Team Activities",
     description:
-      "Fun challenges help students think, share ideas and learn together.",
+      "Quizzes and group challenges give students a chance to solve problems together.",
     icon: UsersRound,
     category: "Teamwork",
     image: photo("photo-1523240795612-9a054b0db644"),
@@ -190,7 +190,7 @@ export default function CoCurricular() {
           <div>
             <div className="cc-hero-text mb-1 inline-flex items-center gap-2 rounded-full border border-[#C5E3D9] bg-white px-4 py-1 text-xs font-bold tracking-wide text-[#F2A900] lg:py-1 lg:text-sm">
               <Sparkles size={16} />
-              Learning Beyond Books
+              Beyond the classroom
             </div>
 
             <h1 className="cc-hero-text max-w-xl text-[clamp(25px,8vw,28px)] font-extrabold leading-[1.08] tracking-tight text-[#17354A] sm:text-3xl lg:text-[clamp(40px,4vw,48px)]">
@@ -201,10 +201,7 @@ export default function CoCurricular() {
             </h1>
 
             <p className="cc-hero-text mt-1 max-w-lg text-sm leading-[1.35] text-[#5C6F7B] sm:text-sm lg:text-base">
-              Some children love to speak. Some love to paint
-              or play. At Radiance Rahil International School,
-              we believe every child deserves a chance to try
-              something new.
+              From sport and art to speaking and science, activities give children new ways to learn and take part.
             </p>
 
             <div className="cc-hero-text mt-1 flex flex-wrap gap-2 max-lg:[&>*]:px-2 max-lg:[&>*]:py-2 max-lg:[&>*]:text-xs lg:mt-2 lg:gap-4">
@@ -212,7 +209,7 @@ export default function CoCurricular() {
                 href="#activities"
                 className="btn-link inline-flex items-center gap-1.5 rounded-xl bg-[#F2A900] px-4 py-2.5 text-[13px] font-bold text-black shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-[#ecf0ef] hover:shadow-lg"
               >
-                Explore Activities
+                See school activities
                 <ArrowRight size={18} />
               </a>
 
@@ -228,12 +225,12 @@ export default function CoCurricular() {
             <div className="cc-hero-text mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 max-lg:[&>span]:text-xs lg:mt-2 lg:gap-x-6 lg:gap-y-3">
               <span className="flex items-center gap-2 text-sm font-semibold text-[#546B75]">
                 <CheckCircle2 size={17} className="text-[#238F85]" />
-                Creative Learning
+                Try new activities
               </span>
 
               <span className="flex items-center gap-2 text-sm font-semibold text-[#546B75]">
                 <CheckCircle2 size={17} className="text-[#238F85]" />
-                Growing Together
+                Learn with others
               </span>
             </div>
           </div>
@@ -263,10 +260,10 @@ export default function CoCurricular() {
 
               <div>
                 <p className="leading-[1.35] text-sm font-extrabold text-[#17354A]">
-                  Every child matters
+                  Room to explore
                 </p>
                 <p className="text-xs leading-[1.2] text-[#697D85] lg:leading-4">
-                  Every interest deserves encouragement.
+                  Children can try something new.
                 </p>
               </div>
             </div>
@@ -292,14 +289,12 @@ export default function CoCurricular() {
             </span>
 
             <h2 className="leading-[1.08] mt-4 text-3xl font-extrabold tracking-tight text-[#17354A] sm:text-4xl">
-              A chance to try,
-              <span className="text-[#F2A900]"> learn and grow.</span>
+              Activities to try,
+              <span className="text-[#F2A900]"> skills to build.</span>
             </h2>
 
             <p className="mx-auto mt-4 max-w-xl text-sm leading-[1.35] text-[#667985] sm:text-base">
-              School is also about making friends, trying new
-              things and finding what you enjoy. These are
-              some of the activities that make learning fun.
+              Children can explore their interests, spend time with classmates and learn skills beyond their lessons.
             </p>
           </div>
 
@@ -312,7 +307,7 @@ export default function CoCurricular() {
               return (
                 <article
                   key={activity.title}
-                  className="cc-reveal group overflow-hidden rounded-2xl border border-[#E4ECE8] bg-white shadow-[0_4px_20px_rgba(23,53,74,0.04)] transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
+                  className="cc-reveal group overflow-hidden rounded-xl border border-[#E4ECE8] bg-white shadow-sm transition-shadow duration-300 hover:shadow-md"
                 >
                   {/* Card image */}
 
@@ -340,7 +335,7 @@ export default function CoCurricular() {
                       {activity.title}
                     </h3>
 
-                    <p className="mt-3 text-sm leading-[1.35] text-[#687C86]">
+                    <p className="mt-3 text-sm leading-relaxed text-[#687C86]">
                       {activity.description}
                     </p>
                   </div>
@@ -364,13 +359,11 @@ export default function CoCurricular() {
             </span>
 
             <h2 className="leading-[1.08] mt-4 text-3xl font-extrabold tracking-tight sm:text-4xl">
-              Little activities.
-              <span className="text-[#F2A900]"> Big lessons.</span>
+              More ways to learn
             </h2>
 
             <p className="mt-4 text-sm leading-[1.35] text-[#667985] sm:text-base">
-              Everyday experiences can teach children
-              important things about themselves and others.
+              These activities help children build useful habits and learn alongside their classmates.
             </p>
           </div>
 
@@ -381,7 +374,7 @@ export default function CoCurricular() {
               return (
                 <div
                   key={item.title}
-                  className="cc-reveal rounded-2xl border border-[#DEEAE5] bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+                  className="cc-reveal rounded-xl border border-[#DEEAE5] bg-white p-6 transition-shadow duration-300 hover:shadow-md"
                 >
                   <div className="flex items-center gap-3">
                     <div className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-[#E5F3EE] text-[#238F85]">
@@ -392,7 +385,7 @@ export default function CoCurricular() {
                     </h3>
                   </div>
 
-                  <p className="mt-3 text-sm leading-[1.35] text-[#6A7D86]">
+                  <p className="mt-3 text-sm leading-relaxed text-[#6A7D86]">
                     {item.description}
                   </p>
                 </div>
@@ -411,18 +404,15 @@ export default function CoCurricular() {
 
           <div>
             <span className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#F4BC65]">
-              Growing With Confidence
+              What children gain
             </span>
 
             <h2 className="mt-5 max-w-lg text-3xl font-extrabold leading-[1.08] text-white sm:text-4xl">
-              Every child has something special.
+              A chance to find what they enjoy.
             </h2>
 
             <p className="mt-5 max-w-lg text-sm leading-[1.35] text-[#D5E3E8] sm:text-base">
-              A child may discover a love for drawing,
-              make a new friend on the playground or find
-              the courage to speak in front of others.
-              These small moments are worth celebrating.
+              Trying an activity can help a child find an interest, make friends or feel more comfortable speaking up.
             </p>
           </div>
 
@@ -458,20 +448,18 @@ export default function CoCurricular() {
           </span>
 
           <h2 className="mt-5 text-3xl font-extrabold leading-[1.08] text-[#17354A] sm:text-4xl">
-            Give your child room to grow.
+            Find out more about our school.
           </h2>
 
           <p className="mx-auto mt-5 max-w-lg text-sm leading-[1.35] text-[#5F7380] sm:text-base">
-            Good learning starts with curiosity,
-            encouragement and the freedom to try.
-            We would love to hear from you.
+            Contact us to ask about classes, activities or admission.
           </p>
 
           <Link
             to="/admissions"
             className="btn-link mt-8 inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#F2A900] px-5 py-3 text-[13px] font-bold text-black transition-all duration-300 hover:-translate-y-1 hover:bg-[#e8f3f2] hover:shadow-lg"
           >
-            Explore Admissions
+            Ask about admission
             <ArrowRight size={18} />
           </Link>
         </div>

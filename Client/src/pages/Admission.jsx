@@ -105,7 +105,7 @@ function SectionHeading({ label, title, description }) {
       <h2 className="mt-3 text-[29px] font-bold leading-[1.15] tracking-tight text-[#102C50] sm:text-[36px]">
         {title}
       </h2>
-      {description && <p className="mt-3 text-[15px] leading-[1.35] text-slate-600">{description}</p>}
+      {description && <p className="mt-3 text-[15px] leading-relaxed text-slate-600">{description}</p>}
     </div>
   );
 }
@@ -219,14 +219,11 @@ export default function Admissions() {
       <section className="shadow-[inset_0_-1px_#E6ECEF] bg-[#FAFBFC]">
         <div className="page-hero mx-auto grid max-w-7xl items-center gap-2 px-5 py-2 sm:px-8 lg:grid-cols-2 lg:gap-16 lg:px-10 lg:py-3">
           <div>
-            {/* <p className="ad-hero inline-flex items-center gap-2 text-sm font-semibold text-[#08768A]">
-              <span className="h-0.5 w-7 " /> Admissions {SCHOOL.session}
-            </p> */}
             <h1 className="ad-hero max-w-xl text-[26px] font-bold leading-[1.12] tracking-tight sm:text-[32px] lg:mt-2 lg:text-[clamp(40px,4vw,46px)]">
               A welcoming start for <span className="text-[#08768A]">every child.</span>
             </h1>
             <p className="ad-hero mt-2 max-w-lg text-sm leading-[1.35] text-slate-600 lg:mt-2 lg:text-base">
-              Choosing a school is an important decision. At {SCHOOL.name}, families can enquire about Nursery to Class 8, our CBSE-oriented learning approach and school transport.
+              Looking for a school for your child? Enquire about Nursery to Class 8, our CBSE-based learning and school transport.
             </p>
             <div className="ad-hero mt-3 grid max-w-90 grid-cols-2 gap-2 text-center text-xs font-semibold sm:text-[13px] lg:mt-3">
               <button
@@ -257,7 +254,6 @@ export default function Admissions() {
               <div className="flex min-h-40 flex-col lg:absolute lg:inset-0 items-center justify-center bg-[#E8EFF1] px-8 text-center">
                 <School size={76} strokeWidth={1.1} className="text-[#08768A]" />
                 <p className="leading-[1.35] mt-5 max-w-xs text-lg font-semibold text-[#102C50]">A place to feel at home and learn</p>
-                <p className="mt-2 text-xs leading-[1.35] text-slate-500">A school photo will appear here when added.</p>
               </div>
             )}
             <div className="bg-[#102C50]/95 px-3 py-2 text-xs font-medium text-white sm:px-7 sm:text-sm lg:absolute lg:inset-x-0 lg:bottom-0 lg:py-4">
@@ -267,22 +263,22 @@ export default function Admissions() {
         </div>
       </section>
       {/* CLASSES — usable selector, restrained editorial layout */}
-      <section id="admission-classes" className="scroll-mt-28 px-5 py-6 sm:px-8 lg:px-10 lg:py-10">
+      <section id="admission-classes" className="scroll-mt-28 px-5 py-5 sm:px-8 lg:px-10 lg:py-7">
         <div className="mx-auto max-w-7xl">
           <SectionHeading
             label="Learning at every stage"
             title="Choose your child's class"
-            description="Select a class below for a quick look at what children learn at that stage. For details about the class you need, please speak with our school office."
+            description="Choose a class to see what children learn at that stage. Contact the school office for more details."
           />
-          <div className="mt-9 grid gap-7 lg:grid-cols-[0.9fr_1.1fr] lg:gap-10">
-            <div className="ad-reveal flex content-start flex-wrap gap-2.5" role="group" aria-label="Choose a class">
+          <div className="mt-5 grid items-start gap-5 lg:grid-cols-[0.9fr_1.1fr] lg:gap-7">
+            <div className="ad-reveal grid grid-cols-2 content-start gap-2 sm:grid-cols-3" role="group" aria-label="Choose a class">
               {classes.map((grade) => (
                 <button
                   key={grade}
                   type="button"
                   aria-pressed={selectedGrade === grade}
                   onClick={() => chooseGrade(grade)}
-                  className={`min-w-23 rounded-md border px-3 py-2 text-[13px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#08768A] ${
+                  className={`min-h-11 rounded-md border px-2 py-2 text-[13px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#08768A] ${
                     selectedGrade === grade
                       ? "border-[#08768A] bg-[#08768A] text-white"
                       : "border-[#DCE4E9] bg-white text-[#102C50] hover:border-[#08768A]"
@@ -292,11 +288,11 @@ export default function Admissions() {
                 </button>
               ))}
             </div>
-            <article ref={stageRef} className="ad-reveal  bg-[#F6F9FA] p-6 sm:p-8      ">
+            <article ref={stageRef} className="ad-reveal bg-[#F6F9FA] p-5 sm:p-6">
               <p className="leading-[1.35] text-xs font-bold uppercase tracking-widest text-[#08768A]">{activeStage.name}</p>
               <h3 className="leading-[1.15] mt-2 text-2xl font-bold">{activeStage.heading}</h3>
-              <p className="mt-3 text-sm leading-[1.35] text-slate-600">{activeStage.description}</p>
-              <div className="mt-5 flex flex-wrap gap-x-5 gap-y-3">
+              <p className="mt-2 text-sm leading-relaxed text-slate-600">{activeStage.description}</p>
+              <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2">
                 {activeStage.focus.map((item) => (
                   <span key={item} className="inline-flex items-center gap-2 text-sm text-[#102C50]">
                     <Check size={16} className="text-[#08768A]" /> {item}
@@ -306,7 +302,7 @@ export default function Admissions() {
               <button
                 type="button"
                 onClick={() => chooseGrade(selectedGrade, true)}
-                className="mt-6 inline-flex items-center gap-1.5 text-[13px] font-bold text-[#08768A] hover:underline"
+                className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-bold text-[#08768A] hover:underline"
               >
                 Enquire for {selectedGrade} <ArrowRight size={17} />
               </button>
@@ -320,22 +316,22 @@ export default function Admissions() {
           <SectionHeading
             label="Admission process"
             title="How to get started"
-            description="Start by sharing a few details about your child. Our school office can then explain what to do next."
+            description="Send us a few details about your child. The school office will explain the next steps."
           />
           <div className="mt-5 grid gap-y-4 md:grid-cols-3 md:gap-x-5">
             {steps.map((step) => (
               <div key={step.no} className="ad-reveal grid grid-cols-[auto_1fr] content-start items-baseline gap-x-2 gap-y-1">
                 <span className="text-sm font-bold tabular-nums text-[#08768A]">{step.no}</span>
                 <h3 className="leading-[1.15] text-lg font-bold md:text-base lg:text-xl">{step.title}</h3>
-                <p className="col-start-2 text-sm leading-[1.35] text-slate-600">{step.description}</p>
+                <p className="col-start-2 text-sm leading-relaxed text-slate-600">{step.description}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
       {/* TRANSPORT */}
-      <section id="admission-transport" className="px-5 py-6 sm:px-8 lg:px-10 lg:py-10">
-        <div className="mx-auto grid max-w-7xl items-center gap-9 lg:grid-cols-2 lg:gap-14">
+      <section id="admission-transport" className="px-5 py-5 sm:px-8 lg:px-10 lg:py-7">
+        <div className="mx-auto grid max-w-7xl items-center gap-6 lg:grid-cols-2 lg:gap-10">
           <div className="ad-reveal relative min-h-70 overflow-hidden rounded-md bg-[#DFE9ED] sm:min-h-92.5">
             {SCHOOL.transportImage ? (
               <img src={SCHOOL.transportImage} alt="School transport" loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
@@ -350,9 +346,9 @@ export default function Admissions() {
             <SectionHeading
               label="School transport"
               title="Need a school bus near your home?"
-              description="If your child needs the school bus, tell us your village or a nearby landmark. The school office can check the route, pickup and drop-off times, and transport charges."
+              description="Share your village or a nearby landmark, and the school office can check the route, timings and charges."
             />
-            <div className="ad-reveal mt-6 space-y-3 text-sm text-[#102C50]">
+            <div className="ad-reveal mt-4 space-y-2 text-sm text-[#102C50]">
               <p className="leading-[1.35] flex items-start gap-3"><Check size={18} className="mt-0.5 shrink-0 text-[#08768A]" /> Find out if your area is on a bus route</p>
               <p className="leading-[1.35] flex items-start gap-3"><Check size={18} className="mt-0.5 shrink-0 text-[#08768A]" /> Check pickup and drop-off times</p>
               <p className="leading-[1.35] flex items-start gap-3"><Check size={18} className="mt-0.5 shrink-0 text-[#08768A]" /> Ask about charges and safety arrangements</p>
@@ -360,11 +356,11 @@ export default function Admissions() {
             <button
               type="button"
               onClick={() => { changeField("transport", "Yes"); scrollToForm(); }}
-              className="ad-reveal mt-7 inline-flex items-center gap-1.5 rounded-md bg-[#102C50] px-4 py-2 text-[13px] font-semibold text-white transition-colors hover:bg-[#08768A]"
+              className="ad-reveal mt-4 inline-flex items-center gap-1.5 rounded-md bg-[#102C50] px-4 py-2 text-[13px] font-semibold text-white transition-colors hover:bg-[#08768A]"
             >
               Ask about school transport <ArrowRight size={17} />
             </button>
-            <p className="leading-[1.35] mt-3 text-xs text-slate-500">Bus routes, timings and charges are confirmed by the school office.</p>
+            <p className="mt-2 text-xs leading-relaxed text-slate-500">The school office can confirm routes, timings and charges.</p>
           </div>
         </div>
       </section>
@@ -375,7 +371,7 @@ export default function Admissions() {
             <SectionHeading
               label="Before you visit"
               title="Documents to keep ready"
-              description="You may be asked for the following documents. Please check with the school office before your visit, as the requirements can differ by class."
+              description="These documents may be needed. Check with the school office for the list for your child's class."
             />
             <div className="ad-reveal mt-7 divide-y divide-[#E1E7EA] border-y border-[#E1E7EA]">
               {documents.map((item) => (
@@ -429,8 +425,8 @@ export default function Admissions() {
           <aside className="bg-[#102C50] p-7 text-white sm:p-10 lg:p-12">
             {/* <span className="text-xs font-bold uppercase tracking-widest text-[#F2A900]">Admission enquiry</span> */}
             <h2 className="mt-4 text-3xl font-bold leading-[1.08] sm:text-[38px]">Let's talk about your child's admission.</h2>
-            <p className="mt-5 max-w-sm text-sm leading-[1.35] text-[#DFE9F0]">
-              Tell us a little about your child and the class you're considering. The school office can then get in touch to answer your questions.
+            <p className="mt-5 max-w-sm text-sm leading-relaxed text-[#DFE9F0]">
+              Share your child's name and the class you're considering. Our school office will contact you to help with your questions.
             </p>
             <div className="mt-9 space-y-5 border-t border-white/20 pt-7 text-sm">
               <a href={`tel:+91${SCHOOL.phone}`} className="flex items-center gap-3 hover:text-[#F2A900]">
@@ -444,7 +440,7 @@ export default function Admissions() {
           </aside>
           <div className="bg-white p-6 sm:p-9 lg:p-11">
             <h3 className="leading-[1.15] text-2xl font-bold">Admission enquiry form</h3>
-            <p className="leading-[1.35] mt-2 text-sm text-slate-600">Please fill in the required fields marked with *.</p>
+            <p className="mt-2 text-sm leading-relaxed text-slate-600">Fields marked with * are required.</p>
             <form onSubmit={handleSubmit} className="mt-7 space-y-5">
               <div className="grid gap-5 sm:grid-cols-2">
                 <FormField htmlFor="ad-parent" label="Parent / Guardian name" required>

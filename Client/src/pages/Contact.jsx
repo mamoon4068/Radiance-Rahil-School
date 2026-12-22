@@ -23,23 +23,23 @@ const contactBg = import.meta.env.VITE_CONTACT_HERO_IMAGE;
 const contactItems = [
   {
     icon: MessageCircle,
-    title: "Get Information",
-    text: "About Our School",
+    title: "School information",
+    text: "Classes and activities",
   },
   {
     icon: Users,
-    title: "Connect With Us",
-    text: "For Admissions",
+    title: "Admissions",
+    text: "Application questions",
   },
   {
     icon: Headphones,
-    title: "Academic Support",
-    text: "We're Here to Help",
+    title: "School support",
+    text: "Talk with our team",
   },
   {
     icon: MapPin,
-    title: "Visit Our Campus",
-    text: "See the Difference",
+    title: "Visit the campus",
+    text: "Plan a school visit",
   },
 ];
 
@@ -132,19 +132,12 @@ const Contact = () => {
 
           {/* Main Heading */}
           <h1 className="max-w-4xl font-serif text-[26px] font-bold leading-[1.12] text-white sm:text-[32px] md:text-4xl lg:text-6xl">
-            We Are Always
-            <span className="block text-[#F2A900]">
-              Here for You
-            </span>
+            Contact our school
           </h1>
 
           {/* Paragraph */}
           <p className="mt-1 max-w-3xl text-sm leading-[1.35] text-white/95 sm:text-base lg:mt-3 lg:text-lg">
-            Have a question? Need guidance? We are just a
-            message away.
-            <span className="block">
-              Let's build a brighter future together.
-            </span>
+            Ask us about admissions, classes or visiting the campus. Our team can help.
           </p>
 
           {/* Hero Contact Items */}
@@ -239,7 +232,7 @@ const Contact = () => {
           {/* Card 2 - Email Us */}
           <div className={cardStyle}>
 
-            <div className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-[#1675D1] text-white">
+            <div className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-[#075B4B] text-white">
               <Mail size={25} strokeWidth={1.8} />
             </div>
 
@@ -272,7 +265,7 @@ const Contact = () => {
           {/* Card 3 - Visit Us */}
           <div className={cardStyle}>
 
-            <div className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-[#E83E58] text-white">
+            <div className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-[#075B4B] text-white">
               <MapPin size={25} strokeWidth={1.8} />
             </div>
 
@@ -303,7 +296,7 @@ const Contact = () => {
           {/* Card 4 - Our Timings */}
           <div className={cardStyle}>
 
-            <div className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-[#6D28D9] text-white">
+            <div className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-[#075B4B] text-white">
               <Clock3 size={25} strokeWidth={1.8} />
             </div>
 
@@ -484,14 +477,12 @@ function ContactFormSection() {
           <h2 className="max-w-lg text-3xl font-bold leading-[1.08] text-[#102C50] sm:text-4xl">
             Have a question? We're here to help.
           </h2>
-          <p className="mt-5 max-w-lg text-base leading-[1.35] text-[#526575]">
-            Want to know more about admissions, classes or school activities?
-            Fill in the form and tell us what you need. We'd be happy to hear
-            from you.
+          <p className="mt-5 max-w-lg text-base leading-relaxed text-[#526575]">
+            Ask us about admissions, classes or school activities. Leave a message and we’ll get back to you.
           </p>
 
           <div className="mt-8 border-l-4 border-[#F2A900] pl-4">
-            <p className="leading-[1.35] text-sm font-medium text-[#102C50]">
+            <p className="text-sm font-medium leading-relaxed text-[#102C50]">
               Prefer to talk to someone?
             </p>
             <a
@@ -500,7 +491,7 @@ function ContactFormSection() {
             >
               {school.phone1}
             </a>
-            <p className="mt-2 text-sm leading-[1.35] text-[#64748B]">
+            <p className="mt-2 text-sm leading-relaxed text-[#64748B]">
               You can also call the school during office hours.
             </p>
           </div>
@@ -511,7 +502,7 @@ function ContactFormSection() {
           <h3 id="contact-form-title" className="leading-[1.15] text-xl font-semibold text-[#102C50]">
             Write to our school
           </h3>
-          <p className="leading-[1.35] mb-4 mt-1 text-sm text-[#64748B]">
+          <p className="mb-4 mt-1 text-sm leading-relaxed text-[#64748B]">
             Fields marked * are required.
           </p>
 
@@ -694,8 +685,7 @@ function ContactMapSection() {
               Come and visit us
             </h2>
             <p className="mt-4 max-w-xl text-base leading-[1.35] text-[#526575]">
-              We'd love to welcome you to our school. Use the map to find
-              the area, and call us if you need directions.
+              Find our school on the map below. Call us if you need help with directions.
             </p>
           </div>
           <a
@@ -724,7 +714,7 @@ function ContactMapSection() {
                 <h3 className="leading-[1.15] font-semibold text-[#102C50]">
                   Radiance Rahil International School
                 </h3>
-                <p className="mt-1 text-sm leading-[1.35] text-[#64748B]">
+                <p className="mt-1 text-sm leading-relaxed text-[#64748B]">
                   {school.address}
                 </p>
               </div>

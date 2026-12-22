@@ -164,29 +164,27 @@ function HeroAdmissionSection() {
                 {/* Badge */}
                 <div className="hero-left-animate inline-flex items-center gap-1 lg:gap-2 rounded-full border border-white/20 bg-white/10 px-2.5 py-0.5 text-[7px] sm:text-[10px] lg:px-4 lg:py-1 lg:text-[11px] font-semibold text-white backdrop-blur-md">
                   <Sparkles size={16} className="text-[#f1b347] max-lg:size-3" />
-                  Admissions Open 2026–27
+                  Admissions open for 2026–27
                 </div>
                 {/* Heading */}
                 <h1 className="hero-left-animate mt-0.5 max-w-180 text-[14px] font-bold leading-[1.05] tracking-tight text-white sm:text-[20px] lg:mt-1 lg:text-[clamp(25px,2.5vw,34px)]">
-                  Where Every Child
+                  A strong start
                   <br />
-                  Becomes a Confident
+                  for your child’s
                   <br />
-                  Communicator
+                  future
                 </h1>
                 {/* Inline text */}
                 <div className="hero-left-animate mt-0.5 flex flex-wrap items-center gap-x-1 gap-y-0 text-[7px] max-lg:leading-4 lg:gap-x-1 lg:gap-y-1 font-semibold text-[#f1a93a] sm:text-[11px] lg:mt-1 lg:text-[13px] xl:text-sm">
                   <span>CBSE Curriculum</span>
                   <span>|</span>
-                  <span>No Donation Policy</span>
+                  <span>No donations</span>
                   <span>|</span>
                   <span>Affordable Fees</span>
                 </div>
-                {/* Paragraph */}
-                {/* <p className="hero-left-animate mt-3 max-w-175 text-base leading-6 text-white/95 sm:text-lg">
-                  ✨ Within 6–8 months, every child gains confidence in English
-                  speaking regardless of background.
-                </p> */}
+                <p className="hero-left-animate mt-2 max-w-xl text-xs leading-relaxed text-white/90 sm:text-sm lg:mt-3 lg:text-base">
+                  A caring school community, a CBSE-based education, and room for every child to grow.
+                </p>
                 {/* Feature points */}
                 <div className="hero-left-animate mt-0.5 text-white max-lg:[&_svg]:size-3.5 max-lg:[&_svg]:shrink-0 lg:mt-1 lg:space-y-0">
                   <div className="flex items-center gap-2 text-[10px] font-medium max-lg:leading-4 sm:text-[11px] lg:gap-3 lg:text-[13px]">
@@ -195,19 +193,19 @@ function HeroAdmissionSection() {
                   </div>
                   <div className="flex items-center gap-2 text-[10px] font-medium max-lg:leading-4 sm:text-[11px] lg:gap-3 lg:text-[13px]">
                     <Users size={20} className="text-[#f1a93a]" />
-                    <span>Safe & Caring Environment</span>
+                    <span>A safe, caring environment</span>
                   </div>
                   <div className="flex items-center gap-2 text-[10px] font-medium max-lg:leading-4 sm:text-[11px] lg:gap-3 lg:text-[13px]">
                     <BookOpen size={20} className="text-[#f1a93a]" />
-                    <span>Quality Education for All</span>
+                    <span>Quality education at affordable fees</span>
                   </div>
                 </div>
                 {/* Apply button */}
                 <div className="hero-left-animate mt-1 lg:mt-1">
-                  <button className="inline-flex items-center gap-2 rounded-xl  px-4 py-2 text-[10px] lg:text-[11px] lg:px-4 lg:py-2 font-bold bg-[#e9a74b] text-[#302038] transition-colors duration-300 hover:bg-white">
-                    <Send size={20} />
-                    APPLY NOW
-                  </button>
+                  <a href="#admission-enquiry" className="inline-flex items-center gap-2 rounded-xl bg-[#E9AA53] px-4 py-2 text-[10px] font-bold text-black transition-colors duration-300 hover:bg-[#f8f6f5] lg:px-4 lg:py-2 lg:text-[11px]">
+                    <Send size={16} />
+                    Enquire about admission
+                  </a>
                 </div>
               </div>
               {/* Bottom controls */}
@@ -215,13 +213,15 @@ function HeroAdmissionSection() {
                 <div className="flex items-center gap-3">
                   <button
                     onClick={prevSlide}
-                    className="flex h-10 w-10 items-center justify-center rounded-full border border-white/25 bg-white/10 text-white backdrop-blur-md transition hover:bg-white/20"
+                    aria-label="Previous slide"
+                    className="flex h-9 w-9 items-center justify-center rounded-full border border-white/25 bg-white/10 text-white backdrop-blur-md transition hover:bg-white/20 sm:h-10 sm:w-10"
                   >
                     <ChevronLeft size={20} />
                   </button>
                   <button
                     onClick={nextSlide}
-                    className="flex h-10 w-10 items-center justify-center rounded-full border border-white/25 bg-white/10 text-white backdrop-blur-md transition hover:bg-white/20"
+                    aria-label="Next slide"
+                    className="flex h-9 w-9 items-center justify-center rounded-full border border-white/25 bg-white/10 text-white backdrop-blur-md transition hover:bg-white/20 sm:h-10 sm:w-10"
                   >
                     <ChevronRight size={20} />
                   </button>
@@ -231,6 +231,8 @@ function HeroAdmissionSection() {
                     <button
                       key={index}
                       onClick={() => setCurrentSlide(index)}
+                      aria-label={`Show slide ${index + 1}`}
+                      aria-current={currentSlide === index ? "true" : undefined}
                       className={`h-2.5 w-2.5 rounded-full transition ${
                         currentSlide === index
                           ? "bg-[#f1b347]"
@@ -248,10 +250,10 @@ function HeroAdmissionSection() {
               <h2 className="text-center font-serif text-[30px] sm:text-[32px] lg:text-[clamp(20px,1.8vw,28px)] font-bold leading-[1.15] text-[#2f2b33]">
                 Admission Enquiry
               </h2>
-              <p className="leading-[1.35] mt-1 lg:mt-0 text-center text-base text-[#75707c]">
-                Academic Year 2026-2027
+              <p className="leading-[1.35] mt-1 lg:mt-0 text-center text-sm text-[#75707c]">
+                Start a conversation about admission.
               </p>
-              <form onSubmit={handleSubmit} className="mt-2 grid grid-cols-1 gap-x-4 gap-y-1 sm:grid-cols-2 sm:gap-y-2 lg:grid-cols-1 lg:mt-1 lg:gap-y-0.5 lg:[&_input]:h-8 lg:[&_select]:h-8 lg:[&_label]:leading-5 lg:[&_label]:mb-0">
+              <form id="admission-enquiry" onSubmit={handleSubmit} className="mt-2 grid grid-cols-1 gap-x-4 gap-y-1 sm:grid-cols-2 sm:gap-y-2 lg:grid-cols-1 lg:mt-1 lg:gap-y-0.5 lg:[&_input]:h-8 lg:[&_select]:h-8 lg:[&_label]:leading-5 lg:[&_label]:mb-0">
                 {/* Campus Branch */}
                 {/* <div className="hero-right-animate">
                   <label className="mb-1 block text-[15px] font-semibold text-[#2d2a30]">
@@ -262,7 +264,7 @@ function HeroAdmissionSection() {
                     value={formData.campusBranch}
                     onChange={handleChange}
                     required
-                    className="h-11 w-full rounded-xl border border-[#d9d6dc] px-4 text-[18px] text-[#423d47] outline-none transition focus:border-[#5a2b63]"
+                    className="h-11 w-full rounded-xl border border-[#d9d6dc] px-4 text-base text-[#423d47] outline-none transition focus:border-[#5a2b63]"
                   >
                     <option value="">Select Branch</option>
                     {branches.map((branch) => (
@@ -275,29 +277,29 @@ function HeroAdmissionSection() {
                 {/* Student Name */}
                 <div className="hero-right-animate">
                   <label className="mb-1 block text-[15px] font-semibold text-[#2d2a30]">
-                    Student Name*
+                    Student’s name*
                   </label>
                   <input
                     type="text"
                     name="studentName"
                     value={formData.studentName}
                     onChange={handleChange}
-                    placeholder="Enter student name"
+                    placeholder="Enter student’s name"
                     required
-                    className="h-11 w-full rounded-xl border border-[#d9d6dc] px-4 text-[18px] text-[#423d47] outline-none transition focus:border-[#5a2b63]"
+                    className="h-11 w-full rounded-xl border border-[#d9d6dc] px-4 text-base text-[#423d47] outline-none transition focus:border-[#5a2b63]"
                   />
                 </div>
                 {/* Grade Required */}
                 <div className="hero-right-animate">
                   <label className="mb-1 block text-[15px] font-semibold text-[#2d2a30]">
-                    Grade Required*
+                    Class applying for*
                   </label>
                   <select
                     name="gradeRequired"
                     value={formData.gradeRequired}
                     onChange={handleChange}
                     required
-                    className="h-11 w-full rounded-xl border border-[#d9d6dc] px-4 text-[18px] text-[#423d47] outline-none transition focus:border-[#5a2b63]"
+                    className="h-11 w-full rounded-xl border border-[#d9d6dc] px-4 text-base text-[#423d47] outline-none transition focus:border-[#5a2b63]"
                   >
                     <option value="">Select Class</option>
                     {classes.map((item) => (
@@ -310,32 +312,32 @@ function HeroAdmissionSection() {
                 {/* Parent Name */}
                 <div className="hero-right-animate">
                   <label className="mb-1 block text-[15px] font-semibold text-[#2d2a30]">
-                    Parent's Name*
+                    Parent or guardian’s name*
                   </label>
                   <input
                     type="text"
                     name="parentName"
                     value={formData.parentName}
                     onChange={handleChange}
-                    placeholder="Enter parent's name"
+                    placeholder="Enter parent or guardian’s name"
                     required
-                    className="h-11 w-full rounded-xl border border-[#d9d6dc] px-4 text-[18px] text-[#423d47] outline-none transition focus:border-[#5a2b63]"
+                    className="h-11 w-full rounded-xl border border-[#d9d6dc] px-4 text-base text-[#423d47] outline-none transition focus:border-[#5a2b63]"
                   />
                 </div>
                 {/* Phone */}
                 <div className="hero-right-animate">
                   <label className="mb-2 block text-[15px] font-semibold text-[#2d2a30]">
-                    Phone Number*
+                    Mobile number*
                   </label>
                   <input
                     type="tel"
                     name="phoneNumber"
                     value={formData.phoneNumber}
                     onChange={handleChange}
-                    placeholder="10-digit mobile number"
+                    placeholder="Enter 10-digit mobile number"
                     required
                     maxLength={10}
-                    className="h-14 w-full rounded-xl border border-[#d9d6dc] px-4 text-[18px] text-[#423d47] outline-none transition focus:border-[#5a2b63]"
+                    className="h-11 w-full rounded-xl border border-[#d9d6dc] px-4 text-base text-[#423d47] outline-none transition focus:border-[#5a2b63]"
                   />
                 </div>
                 {/* Button */}
@@ -344,7 +346,7 @@ function HeroAdmissionSection() {
                     type="submit"
                     className="mx-auto block min-h-9 max-w-full rounded-lg bg-[#E9AA53] px-5 py-2 text-xs font-bold text-black transition hover:bg-[#f8f6f5]"
                   >
-                    SUBMIT APPLICATION
+                    Send enquiry
                   </button>
                 </div>
               </form>
@@ -361,42 +363,42 @@ const advantageData = [
     icon: Mic,
     title: "Daily Assembly Presentations",
     description:
-      "Every morning begins with students leading the assembly, building confidence, communication skills, and leadership from the start.",
+      "Students take turns speaking and helping lead the morning assembly.",
   },
   {
     id: 2,
     icon: MessageSquare,
     title: "Classroom Speaking",
     description:
-      "Our interactive classrooms encourage every child to express ideas, ask questions, and communicate with confidence every day.",
+      "Children are encouraged to share ideas, ask questions, and take part in class.",
   },
   {
     id: 3,
     icon: Presentation,
     title: "Stage Exposure for Every Child",
     description:
-      "We ensure every child gets opportunities to perform on stage, develop public speaking skills, and overcome hesitation.",
+      "Every child gets a chance to take part in stage activities and practise speaking in front of others.",
   },
   {
     id: 4,
     icon: BookOpen,
     title: "100-Day Reading Challenge",
     description:
-      "Our daily reading challenge helps students develop strong reading habits, improve vocabulary, and discover the joy of books.",
+      "Regular reading helps children build a lasting reading habit and learn new words.",
   },
   {
     id: 5,
     icon: Apple,
     title: "Healthy Food Habits",
     description:
-      "We encourage balanced nutrition, healthy lunchbox choices, and positive eating habits to support children's overall growth.",
+      "We help children learn about balanced meals and healthy lunchbox choices.",
   },
   {
     id: 6,
     icon: Sparkles,
     title: "Personality Development",
     description:
-      "Through practical activities, teamwork, and creative learning, students build confidence, discipline, and leadership qualities.",
+      "Group work and hands-on activities help children practise teamwork and take responsibility.",
   },
 ];
 function RadianceAdvantage() {
@@ -408,17 +410,14 @@ function RadianceAdvantage() {
             THE RADIANCE ADVANTAGE
           </span>
           <h2 className="mx-auto mt-7 max-w-4xl font-serif text-4xl font-bold leading-[1.08] text-[#211D24] sm:text-5xl lg:text-6xl">
-            Where Learning Builds
+            Learning for life,
             <br className="hidden sm:block" />
             <span className="text-[#402344]">
-              {" "}Confidence,
+              {" "}every day.
             </span>{" "}
-            Not Just Marks.
           </h2>
-          <p className="mx-auto mt-4 max-w-3xl text-base leading-[1.35] text-[#6D6875] sm:text-lg">
-            We believe that every child has a voice. Our pedagogy is
-            designed to bring out that voice through daily practice,
-            stage exposure, and personality-focused learning.
+          <p className="mx-auto mt-4 max-w-3xl text-base leading-relaxed text-[#6D6875] sm:text-lg">
+            Children learn by doing, reading, speaking, and working together. We make space for those everyday experiences in school.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-3">

@@ -7,6 +7,12 @@
 @import "@fontsource/poppins/800.css";
 @import "@fontsource/poppins/900.css";
 
+.inter {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
 :root {
   --font-sans: "Poppins", sans-serif;
   --font-serif: var(--font-sans);

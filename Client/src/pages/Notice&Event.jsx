@@ -944,7 +944,7 @@ const NoticesEvents = () => {
             text-xs font-semibold uppercase tracking-wider"
           >
             <Megaphone size={16} />
-            Stay Connected
+            School updates
           </span>
 
           <h1
@@ -959,12 +959,9 @@ const NoticesEvents = () => {
 
           <p
             className="mt-2 max-w-xl text-sm lg:mt-3
-            leading-[1.35] text-white/85 md:text-base"
+            leading-relaxed text-white/85 md:text-base"
           >
-            Stay informed about upcoming school activities,
-            important announcements, academic updates and
-            memorable moments at Radiance Rahil
-            International School.
+            Find upcoming events, school announcements and useful documents here.
           </p>
 
           {/* Breadcrumb */}
@@ -1011,11 +1008,11 @@ const NoticesEvents = () => {
             className="leading-[1.08] mt-3 text-3xl
             font-bold md:text-4xl"
           >
-            What's Happening at Our School
+            What's happening at school?
           </h2>
 
-          <p className="leading-[1.35] mt-3 text-sm text-slate-500">
-            Important information for students and parents.
+          <p className="mt-3 text-sm leading-relaxed text-slate-500">
+            Events and notices for students and families.
           </p>
         </div>
 
@@ -1041,7 +1038,7 @@ const NoticesEvents = () => {
 
           <div
             className="reveal-section overflow-hidden lg:flex lg:flex-col
-            rounded-3xl border border-[#D5DFEC]
+            rounded-2xl border border-[#D5DFEC]
             bg-white"
           >
             {/* Events Header */}
@@ -1066,8 +1063,8 @@ const NoticesEvents = () => {
                   Upcoming Events
                 </h3>
 
-                <p className="leading-[1.35] mt-1 text-xs text-white/80">
-                  Learn, participate and celebrate
+                <p className="mt-1 text-xs leading-relaxed text-white/80">
+                  Dates and details for school events
                 </p>
               </div>
             </div>
@@ -1094,7 +1091,7 @@ const NoticesEvents = () => {
                     className="leading-[1.35] py-5 text-center
                     text-sm text-slate-500"
                   >
-                    No upcoming events at the moment.
+                    There are no upcoming events right now.
                   </p>
                 )}
 
@@ -1160,7 +1157,7 @@ const NoticesEvents = () => {
                     <p
                       className="mt-2 whitespace-pre-wrap
                       wrap-break-word text-sm
-                      leading-[1.35] text-slate-500"
+                      leading-relaxed text-slate-500"
                     >
                       {event.description}
                     </p>
@@ -1190,7 +1187,7 @@ const NoticesEvents = () => {
 
           <div
             className="reveal-section overflow-hidden lg:flex lg:flex-col
-            rounded-3xl border border-[#D5DFEC]
+            rounded-2xl border border-[#D5DFEC]
             bg-white"
           >
             {/* Notices Header */}
@@ -1215,8 +1212,8 @@ const NoticesEvents = () => {
                   Latest Notices
                 </h3>
 
-                <p className="leading-[1.35] mt-1 text-xs text-white/80">
-                  Stay updated with announcements
+                <p className="mt-1 text-xs leading-relaxed text-white/80">
+                  Updates from the school
                 </p>
               </div>
             </div>
@@ -1243,7 +1240,7 @@ const NoticesEvents = () => {
                     className="leading-[1.35] py-5 text-center
                     text-sm text-slate-500"
                   >
-                    No new notices at the moment.
+                    There are no new notices right now.
                   </p>
                 )}
 
@@ -1302,7 +1299,7 @@ const NoticesEvents = () => {
                     <p
                       className="mt-2 whitespace-pre-wrap
                       wrap-break-word text-sm
-                      leading-[1.35] text-slate-500"
+                      leading-relaxed text-slate-500"
                     >
                       {notice.description}
                     </p>
@@ -1351,7 +1348,7 @@ const NoticesEvents = () => {
               className="leading-[1.08] font-serif text-2xl font-bold
               text-[#FFCA18] sm:text-3xl"
             >
-              Downloads
+              School documents
             </h2>
           </div>
 
