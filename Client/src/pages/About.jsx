@@ -30,26 +30,22 @@ const principles = [
   {
     icon: BookOpen,
     title: "Quality Education",
-    description:
-      "We focus on clear explanations, regular practice and helping children understand what they learn.",
+    description: "Clear lessons and regular practice help children understand what they learn.",
   },
   {
     icon: Heart,
     title: "Values & Character",
-    description:
-      "Good manners matter. We encourage children to be kind, responsible and respectful of others.",
+    description: "We help children grow into kind, responsible and respectful people.",
   },
   {
     icon: Users,
     title: "Confidence Building",
-    description:
-      "Children are encouraged to ask questions, share their thoughts and take part in group activities.",
+    description: "Children ask questions, share ideas and join in with confidence.",
   },
   {
     icon: Lightbulb,
     title: "Creative Thinking",
-    description:
-      "We give children room to explore ideas, think for themselves and try different solutions.",
+    description: "Children explore ideas, think independently and try new ways to solve problems.",
   },
 ];
 
@@ -223,19 +219,19 @@ export default function About() {
                 icon: Target,
                 title: "Our Mission",
                 description:
-                  "To teach with care, explain lessons clearly and help children become capable and considerate.",
+                  "We teach with care, explain ideas clearly, and help every child grow into a capable learner.",
               },
               {
                 icon: Eye,
                 title: "Our Vision",
                 description:
-                  "We want children to enjoy learning, think for themselves and treat others well.",
+                  "We want children to enjoy learning, think independently, and build confidence as they prepare for tomorrow.",
               },
               {
                 icon: ShieldCheck,
                 title: "Our Values",
                 description:
-                  "We value honesty, kindness, respect, responsibility and working together. These are habits we encourage every day.",
+                  "Kindness, honesty, respect, and responsibility help children treat others well, work together, and grow each day.",
               },
             ].map((item) => {
               const Icon = item.icon;
@@ -307,7 +303,7 @@ export default function About() {
                     </span>
                   </div>
 
-                  <p className="mt-3 text-sm leading-relaxed text-slate-600">
+                  <p className="mt-3 line-clamp-3 text-sm leading-[1.3] text-slate-600">
                     {item.description}
                   </p>
                 </div>

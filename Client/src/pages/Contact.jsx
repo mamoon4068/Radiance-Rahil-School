@@ -109,7 +109,7 @@ const Contact = () => {
           SECTION 1 - CONTACT HERO
       ==================================== */}
 
-      <section className="relative w-full overflow-hidden bg-[#F2A900]">
+      <section className="relative w-full overflow-hidden bg-[#102C50]">
 
         {/* Background Image */}
         <div
@@ -120,7 +120,7 @@ const Contact = () => {
         />
 
         {/* Background Overlay */}
-        <div className="absolute inset-0 bg-linear-to-r from-[#FFE59D]/40 via-[#FFF3D1]/40 to-[#003D33]/56" />
+        <div className="absolute inset-0 bg-linear-to-r from-[#102C50]/90 via-[#102C50]/70 to-[#102C50]/50" />
 
         {/* Main Content */}
         <div className="min-h-64 sm:min-h-60 lg:min-h-86 relative z-10 mx-auto flex max-w-7xl flex-col justify-center px-4 py-2 sm:px-8 lg:px-14 lg:py-5">
@@ -132,8 +132,10 @@ const Contact = () => {
 
           {/* Main Heading */}
           <h1 className="max-w-4xl font-serif text-[26px] font-bold leading-[1.12] text-white sm:text-[32px] md:text-4xl lg:text-6xl">
-            Contact our school
+            Contact  <span className="text-[#F2A900]  md:text-4xl lg:text-6xl ">our school</span>
+            
           </h1>
+          
 
           {/* Paragraph */}
           <p className="mt-1 max-w-3xl text-sm leading-[1.35] text-white/95 sm:text-base lg:mt-3 lg:text-lg">

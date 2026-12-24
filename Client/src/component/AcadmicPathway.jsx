@@ -21,29 +21,25 @@ const pathways = [
     id: " ",
     icon: BookOpen,
     title: "Foundational Learning",
-    description:
-      "Developing strong reading, writing, numeracy and basic communication skills through joyful learning.",
+    description: "Fun, hands-on lessons help children build reading, writing, number and speaking skills.",
   },
   {
     id: " ",
     icon: Brain,
     title: "Concept-Based Learning",
-    description:
-      "Building clear concepts in Mathematics, Science and Languages through interactive classroom activities.",
+    description: "Children explore Maths, Science and Languages through activities that make ideas clear.",
   },
   {
     id: " ",
     icon: Users,
     title: "Skills & Confidence",
-    description:
-      "Encouraging public speaking, creativity, teamwork and personality development for every child.",
+    description: "Speaking, creative projects and teamwork help children grow in confidence.",
   },
   {
     id: " ",
     icon: Target,
     title: "Future Readiness",
-    description:
-      "Strengthening academic knowledge, problem-solving skills and readiness for future entrance examinations.",
+    description: "Strong subject knowledge and problem-solving skills help students prepare for entrance exams.",
   },
 ];
 
@@ -57,32 +53,28 @@ const entranceGuidance = [
     title: "JNV",
     fullName: "Jawahar Navodaya Vidyalaya",
     icon: School,
-    description:
-      "Focused preparation for entrance examinations covering mental ability, arithmetic and language skills.",
+    description: "We practise reasoning, maths and language skills for the JNV entrance exam.",
   },
   {
     id: 2,
     title: "BHU",
     fullName: "Banaras Hindu University",
     icon: Landmark,
-    description:
-      "Academic support and entrance guidance for relevant BHU school admission opportunities.",
+    description: "Students strengthen core subjects and prepare for relevant BHU school entrance tests.",
   },
   {
     id: 3,
     title: "JAMIA",
     fullName: "Jamia Millia Islamia",
     icon: GraduationCap,
-    description:
-      "Preparation guidance for applicable school entrance tests with emphasis on concepts and practice.",
+    description: "We build strong concepts and practise for Jamia school entrance tests.",
   },
   {
     id: 4,
     title: "AMU",
     fullName: "Aligarh Muslim University",
     icon: Landmark,
-    description:
-      "Special guidance for relevant AMU school entrance examinations, reasoning and subject knowledge.",
+    description: "Students practise reasoning and core subjects for relevant AMU entrance exams.",
   },
 ];
 
@@ -112,10 +104,8 @@ const AcademicPathway = () => {
             </span>
           </h2>
 
-          <p className="mx-auto mt-5 max-w-3xl text-base leading-[1.35] text-[#777280] sm:text-lg">
-            From everyday classroom learning to competitive
-            entrance preparation, we nurture confidence,
-            curiosity and academic excellence.
+          <p className="mx-auto mt-5 max-w-3xl text-base leading-[1.25] text-[#777280] sm:text-lg">
+            From daily lessons to entrance exam prep, we help students build confidence, stay curious, and reach their goals.
           </p>
         </div>
 
@@ -123,7 +113,7 @@ const AcademicPathway = () => {
             ACADEMIC PATHWAY CARDS
         ================================= */}
 
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-4">
           {pathways.map((item) => {
             const Icon = item.icon;
 
@@ -137,7 +127,7 @@ const AcademicPathway = () => {
                     <Icon size={25} strokeWidth={1.8} />
                   </div>
 
-                  <h3 className="leading-[1.15] min-w-0 text-base font-bold text-[#29212E] xl:text-lg">
+                  <h3 className="leading-[1.15] min-w-0 flex-1 whitespace-nowrap text-sm font-bold tracking-tight text-[#29212E] xl:text-base">
                     {item.title}
                   </h3>
                   <span className="ml-auto shrink-0 text-sm font-semibold text-[#B7A6BA]">
@@ -145,7 +135,7 @@ const AcademicPathway = () => {
                   </span>
                 </div>
 
-                <p className="text-sm leading-[1.35] text-[#777280]">
+                <p className="line-clamp-3 text-sm leading-[1.3] text-[#777280]">
                   {item.description}
                 </p>
               </div>
@@ -159,7 +149,7 @@ const AcademicPathway = () => {
 
         <div className="mt-20">
 
-          <div className="mb-10 text-center">
+          <div className="mb-6 text-center">
             <span className="inline-block rounded-full bg-[#FFF2E1] px-5 py-2 text-xs font-bold tracking-[2px] text-[#AD6819] sm:text-sm">
               SPECIAL ENTRANCE GUIDANCE
             </span>
@@ -173,10 +163,7 @@ const AcademicPathway = () => {
             </h2>
 
             <p className="mx-auto mt-5 max-w-3xl text-base leading-[1.35] text-[#777280]">
-              Along with regular academics, we provide special
-              guidance for competitive school entrance
-              examinations, helping students prepare with
-              knowledge and confidence.
+              We help students prepare for school entrance exams with focused lessons and regular practice.
             </p>
           </div>
 
@@ -209,15 +196,15 @@ const AcademicPathway = () => {
                     />
                   </div>
 
-                  <h4 className="leading-[1.15] mt-2 min-h-12 text-sm font-semibold text-[#29212E]">
+                  <h4 className="leading-[1.15] mt-2 text-sm font-semibold text-[#29212E]">
                     {item.fullName}
                   </h4>
 
-                  <p className="mt-3 flex-1 text-sm leading-[1.35] text-[#777280]">
+                  <p className="mt-2 line-clamp-3 text-sm leading-[1.3] text-[#777280]">
                     {item.description}
                   </p>
 
-                  <div className="mt-6 flex items-center gap-2 border-t border-[#F0EBF2] pt-5 text-xs font-semibold text-[#704579]">
+                  <div className="mt-4 flex items-center gap-2 border-t border-[#F0EBF2] pt-3 text-xs font-semibold text-[#704579]">
                     <GraduationCap size={17} />
                     Entrance Exam Guidance
                   </div>

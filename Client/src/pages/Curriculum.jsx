@@ -18,7 +18,6 @@ import {
   UsersRound,
   ClipboardCheck,
   CheckCircle2,
-  GraduationCap,
   Heart,
 } from "lucide-react";
 
@@ -125,19 +124,19 @@ const stages = [
       "Projects and group discussions",
     ],
   },
-  {
-    name: "Secondary",
-    classes: "Classes 9 – 12",
-    heading: "Getting ready for what comes next",
-    description:
-      "Learning becomes more detailed and focused. Students develop subject knowledge, study habits and the confidence to make informed choices.",
-    points: [
-      "Deeper subject understanding",
-      "Critical thinking and reasoning",
-      "Independent study and revision",
-      "Exploring future interests",
-    ],
-  },
+  // {
+  //   name: "Secondary",
+  //   classes: "Classes 9 – 12",
+  //   heading: "Getting ready for what comes next",
+  //   description:
+  //     "Learning becomes more detailed and focused. Students develop subject knowledge, study habits and the confidence to make informed choices.",
+  //   points: [
+  //     "Deeper subject understanding",
+  //     "Critical thinking and reasoning",
+  //     "Independent study and revision",
+  //     "Exploring future interests",
+  //   ],
+  // },
 ];
 
 // --------------------------------------
@@ -232,42 +231,41 @@ export default function Curriculum() {
           1. HERO SECTION
       ================================== */}
 
-     <section
-  className="relative bg-[#EDF6F2] bg-cover bg-center bg-no-repeat"
-  style={{
-    backgroundImage: curriculumBgImage
-      ? `url("${curriculumBgImage}")`
-      : "none",
-  }}
->
-  {/* Background overlay - keeps text readable */}
-  <div className="pointer-events-none absolute inset-0 bg-[#EDF6F2]/85" />
+      <section
+        className="relative flex min-h-64 items-center overflow-hidden bg-[#17354A] bg-cover bg-right sm:min-h-68 lg:min-h-86 md:bg-center"
+        style={{
+          backgroundImage: `url("${curriculumBgImage || heroImage}")`,
+        }}
+      >
+        <div className="absolute inset-0 bg-linear-to-r from-[#17354A]/95 via-[#17354A]/80 to-[#17354A]/40" />
 
-  <div className="min-h-64 sm:min-h-56 lg:min-h-86 relative z-10 mx-auto grid max-w-7xl items-center gap-y-1 px-3 pt-1 pb-3 lg:pt-2 sm:grid-cols-[1.2fr_1fr] sm:gap-x-5 sm:px-5 lg:gap-y-2 lg:gap-x-8 lg:px-10 lg:pb-4">
+        <div className="relative z-10 mx-auto w-full max-w-7xl px-6 py-3 md:py-5 lg:px-10 lg:py-7">
+          <div className="max-w-xl">
 
     {/* Left content */}
 
     <div>
-      <div className="curr-hero mb-1 inline-flex items-center gap-2 rounded-full border border-[#C9E7DB] bg-white px-4 py-1 lg:py-2 text-xs font-bold text-[#F2A900] sm:text-sm">
+      <div className="curr-hero inline-flex items-center gap-2 rounded-full bg-[#F2A900] px-4 py-2 text-xs font-semibold uppercase tracking-wider">
         <BookOpen size={16} />
         Our Curriculum
       </div>
 
-      <h1 className="curr-hero text-[20px] font-extrabold leading-[1.12] tracking-tight sm:text-[22px] lg:text-[34px]">
-        A better way
-        <span className="block text-[#F2A900]">
-          to learn and grow.
+      <h1 className="curr-hero mt-2 text-4xl font-bold leading-[1.08] text-white sm:text-5xl sm:leading-none lg:mt-3 lg:text-6xl">
+        A better way to
+        <span className="text-[#F2A900]">
+          {" "}
+          learn and grow.
         </span>
       </h1>
 
-      <p className="curr-hero mt-1 lg:mt-2 text-xs lg:text-sm leading-[1.35] text-[#526975]">
+      <p className="curr-hero mt-2 max-w-xl text-sm leading-relaxed text-white/85 md:text-base lg:mt-3">
         At Radiance Rahil International School, we encourage understanding, curiosity, confidence, and exploration.
       </p>
 
-      <div className="curr-hero mt-1 lg:mt-2 flex flex-wrap gap-1 lg:gap-2">
+      <div className="curr-hero mt-3 flex flex-wrap gap-2">
         <a
           href="#learning-stages"
-          className="btn-link inline-flex min-h-9 lg:min-h-10 items-center gap-1 rounded-xl bg-[#F2A900] px-1.5 py-1.5 text-[11px] sm:px-2 sm:text-xs lg:px-3 lg:text-[13px] font-bold text-black transition-all duration-300 hover:-translate-y-1 hover:bg-[#e7f0ef] hover:shadow-lg"
+          className="btn-link inline-flex min-h-10 items-center gap-1 rounded-xl bg-[#F2A900] px-3 py-2 text-sm font-bold text-black transition-all duration-300 hover:-translate-y-1 hover:bg-[#e7f0ef] hover:shadow-lg"
         >
           Explore Curriculum
           <ArrowRight size={18} />
@@ -275,7 +273,7 @@ export default function Curriculum() {
 
         <Link
           to="/admissions"
-          className="btn-link inline-flex min-h-9 lg:min-h-10 items-center gap-1 rounded-xl border border-[#C7DCD2] bg-white px-1.5 py-1.5 text-[11px] sm:px-2 sm:text-xs lg:px-3 lg:text-[13px] font-bold text-[#17354A] transition-colors hover:border-[#238F85]"
+          className="btn-link inline-flex min-h-10 items-center gap-1 rounded-xl border border-white/40 bg-white px-3 py-2 text-sm font-bold text-[#17354A] transition-colors hover:border-[#238F85]"
         >
           Admissions
           <ArrowUpRight size={17} />
@@ -301,40 +299,9 @@ export default function Curriculum() {
       </div> */}
     </div>
 
-    {/* Right image */}
-
-    <div className="curr-hero relative mx-auto w-full max-w-xl max-sm:rounded-2xl max-sm:bg-white max-sm:shadow-lg">
-      <div className="absolute -right-5 -top-5 h-32 w-32 rounded-full bg-[#F4BC65]/40 blur-2xl" />
-
-      <div className="relative overflow-hidden rounded-2xl border-4 border-white sm:shadow-xl">
-        <img
-          src={heroImage}
-          alt="Classroom learning activity"
-          className="h-auto w-full object-cover sm:h-40 lg:h-60"
-        />
-
-        <div className="absolute inset-0 bg-linear-to-t from-[#17354A]/25 to-transparent" />
-      </div>
-
-      {/* Floating card */}
-
-      <div className="relative mx-auto mb-1 sm:mx-0 sm:mb-0 sm:absolute sm:-bottom-2 lg:-bottom-3 flex w-fit max-w-full sm:max-w-[calc(100%-1.5rem)] items-center gap-1.5 rounded-xl border border-[#E6EFEA] bg-white px-2 py-1 sm:shadow-md sm:-left-2 lg:-left-5">
-        <div className="flex size-7 shrink-0 items-center justify-center rounded-lg bg-[#E6F4EE] text-[#F2A900]">
-          <GraduationCap size={16} />
+          </div>
         </div>
-
-        <div>
-          <h3 className="leading-[1.15] text-xs font-extrabold">
-            Small steps, big progress
-          </h3>
-          <p className="text-[11px] leading-3.5 text-[#536977]">
-            Learning something new every day.
-          </p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+      </section>
       {/* ==================================
           2. INTRODUCTION
       ================================== */}
@@ -351,10 +318,7 @@ export default function Curriculum() {
           </h2>
 
           <p className="mt-2.5 text-base leading-[1.35] text-[#687B85]">
-            A good lesson is more than something written
-            in a notebook. Children learn better when
-            they can connect ideas with real life,
-            practise what they know and share their thoughts.
+            Lessons stick when children connect them to everyday life, practise what they learn, and share their ideas.
           </p>
         </div>
       </section>
@@ -448,14 +412,14 @@ export default function Curriculum() {
 
           {/* Stage selection buttons */}
 
-          <div className="curr-reveal mb-4 grid grid-cols-2 gap-3 md:grid-cols-4">
+          <div className="curr-reveal mx-auto mb-4 grid w-full max-w-5xl grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {stages.map((stage, index) => (
               <button
                 key={stage.name}
                 type="button"
                 onClick={() => setActiveStage(index)}
                 aria-pressed={activeStage === index}
-                className={`rounded-xl border px-3 py-3 text-left transition-all duration-300 ${
+                className={`rounded-xl border px-3  py-3 text-left transition-all duration-300 ${
                   activeStage === index
                     ? "border-[#F2A900] bg-[#F2A900] text-white shadow-lg"
                     : "border-[#DCE9E2] bg-white text-[#17354A] hover:border-[#F2A900]"

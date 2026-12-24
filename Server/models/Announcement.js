@@ -60,6 +60,22 @@ const announcementSchema = new mongoose.Schema(
       type: Boolean,
       default: true,
     },
+
+    source: {
+      type: String,
+      enum: ["admin", "indian-calendar", "bihar-calendar"],
+      default: "admin",
+    },
+
+    sourceId: {
+      type: String,
+      trim: true,
+    },
+
+    isDeleted: {
+      type: Boolean,
+      default: false,
+    },
   },
   {
     timestamps: true,
@@ -71,6 +87,7 @@ announcementSchema.index({
   isPublished: 1,
   date: 1,
 });
+announcementSchema.index({ sourceId: 1 }, { unique: true, sparse: true });
 
 const Announcement = mongoose.model(
   "Announcement",

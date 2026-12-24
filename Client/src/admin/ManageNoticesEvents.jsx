@@ -23,6 +23,7 @@ import {
   Globe,
   ClipboardList,
   Megaphone,
+  RefreshCw,
 } from "lucide-react";
 
 import schoolApi, {
@@ -364,6 +365,52 @@ const ManageNoticesEvents = () => {
   };
 
   // ==========================================
+  // SYNC INDIAN CALENDAR EVENTS
+  // ==========================================
+
+  const handleSyncIndianCalendar = async () => {
+    setBusy(true);
+    setError("");
+    setMessage("");
+
+    try {
+      const { data } = await schoolApi.post(
+        "/announcements/admin/sync-indian-calendar",
+        {},
+        adminHeaders()
+      );
+
+      setMessage(data.message || "Indian calendar synced");
+      await fetchAnnouncements();
+    } catch (error) {
+      handleError(error);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const handleSyncBiharCalendar = async () => {
+    setBusy(true);
+    setError("");
+    setMessage("");
+
+    try {
+      const { data } = await schoolApi.post(
+        "/announcements/admin/sync-bihar-calendar",
+        {},
+        adminHeaders()
+      );
+
+      setMessage(data.message || "Bihar calendar synced");
+      await fetchAnnouncements();
+    } catch (error) {
+      handleError(error);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  // ==========================================
   // FILTER EVENTS & NOTICES
   // ==========================================
 
@@ -530,13 +577,39 @@ const ManageNoticesEvents = () => {
 
         {/* Dashboard Heading */}
 
-        <h2 className="text-3xl font-bold">
-          Manage Notices & Events
-        </h2>
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h2 className="text-3xl font-bold">
+              Manage Notices & Events
+            </h2>
 
-        <p className="mt-2 text-sm text-slate-500">
-          Create, edit and publish school updates.
-        </p>
+            <p className="mt-2 text-sm text-slate-500">
+              Create, edit, publish and delete school updates.
+            </p>
+          </div>
+
+          <div className="flex flex-wrap gap-2">
+            <button
+              type="button"
+              onClick={handleSyncBiharCalendar}
+              disabled={busy}
+              className="inline-flex min-h-10 items-center gap-2 rounded-lg bg-[#0B2340] px-4 py-2 text-sm font-semibold text-white transition hover:bg-[#173D69] disabled:cursor-not-allowed disabled:opacity-60"
+            >
+              <RefreshCw size={16} className={busy ? "animate-spin" : ""} />
+              Sync Bihar Calendar
+            </button>
+
+            <button
+              type="button"
+              onClick={handleSyncIndianCalendar}
+              disabled={busy}
+              className="inline-flex min-h-10 items-center gap-2 rounded-lg border border-[#0B2340] px-4 py-2 text-sm font-semibold text-[#0B2340] transition hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-60"
+            >
+              <RefreshCw size={16} className={busy ? "animate-spin" : ""} />
+              Sync Indian Calendar
+            </button>
+          </div>
+        </div>
 
         {/* ====================================
             STATISTICS CARDS
@@ -859,6 +932,13 @@ const ManageNoticesEvents = () => {
 
                         <td className="p-3 font-medium">
                           {announcement.title}
+                          {announcement.source && announcement.source !== "admin" && (
+                            <span className="ml-2 rounded-full bg-blue-50 px-2 py-0.5 text-[10px] font-semibold text-blue-700">
+                              {announcement.source === "bihar-calendar"
+                                ? "Bihar calendar"
+                                : "Indian calendar"}
+                            </span>
+                          )}
                         </td>
 
                         {/* Type */}

@@ -245,15 +245,15 @@ function HeroAdmissionSection() {
             </div>
           </div>
           {/* RIGHT SIDE */}
-          <div className="relative self-center bg-[#f7f7f7] px-5 py-1 sm:px-6 lg:px-4 lg:py-1">
-            <div className="hero-right-animate rounded-3xl bg-white px-6 py-2 shadow-[0_8px_30px_rgba(0,0,0,0.08)] sm:px-7 lg:px-4 lg:py-1.5">
+          <div className="relative self-stretch bg-[#f7f7f7] px-5 py-1 sm:px-6 lg:h-full lg:px-4 lg:py-0">
+            <div className="hero-right-animate rounded-3xl bg-white px-6 py-2 shadow-[0_8px_30px_rgba(0,0,0,0.08)] sm:px-7 lg:flex lg:h-full lg:flex-col lg:px-4 lg:py-1.5">
               <h2 className="text-center font-serif text-[30px] sm:text-[32px] lg:text-[clamp(20px,1.8vw,28px)] font-bold leading-[1.15] text-[#2f2b33]">
                 Admission Enquiry
               </h2>
               <p className="leading-[1.35] mt-1 lg:mt-0 text-center text-sm text-[#75707c]">
                 Start a conversation about admission.
               </p>
-              <form id="admission-enquiry" onSubmit={handleSubmit} className="mt-2 grid grid-cols-1 gap-x-4 gap-y-1 sm:grid-cols-2 sm:gap-y-2 lg:grid-cols-1 lg:mt-1 lg:gap-y-0.5 lg:[&_input]:h-8 lg:[&_select]:h-8 lg:[&_label]:leading-5 lg:[&_label]:mb-0">
+              <form id="admission-enquiry" onSubmit={handleSubmit} className="mt-2 grid grid-cols-1 gap-x-4 gap-y-1 sm:grid-cols-2 sm:gap-y-2 lg:mt-1 lg:flex-1 lg:grid-cols-1 lg:content-between lg:gap-y-0.5 lg:[&_input]:h-8 lg:[&_select]:h-8 lg:[&_label]:leading-5 lg:[&_label]:mb-0">
                 {/* Campus Branch */}
                 {/* <div className="hero-right-animate">
                   <label className="mb-1 block text-[15px] font-semibold text-[#2d2a30]">
@@ -341,7 +341,7 @@ function HeroAdmissionSection() {
                   />
                 </div>
                 {/* Button */}
-                <div className="hero-right-animate col-span-full pt-1">
+                <div className="hero-right-animate col-span-full pt-1 lg:pt-0">
                   <button
                     type="submit"
                     className="mx-auto block min-h-9 max-w-full rounded-lg bg-[#E9AA53] px-5 py-2 text-xs font-bold text-black transition hover:bg-[#f8f6f5]"
@@ -358,48 +358,44 @@ function HeroAdmissionSection() {
   );
 }
 const advantageData = [
+ 
   {
     id: 1,
     icon: Mic,
-    title: "Daily Assembly Presentations",
-    description:
-      "Students take turns speaking and helping lead the morning assembly.",
+    title: "Morning Assembly Activities",
+    description: "Students share ideas and take turns leading the morning assembly.",
   },
   {
     id: 2,
     icon: MessageSquare,
-    title: "Classroom Speaking",
-    description:
-      "Children are encouraged to share ideas, ask questions, and take part in class.",
+    title: "Speak with Confidence",
+    description: "Children ask questions, share ideas, and grow comfortable speaking in class.",
   },
   {
     id: 3,
     icon: Presentation,
-    title: "Stage Exposure for Every Child",
-    description:
-      "Every child gets a chance to take part in stage activities and practise speaking in front of others.",
+    title: "Every Child Shines",
+    description: "From activities to performances, every child gets a turn to shine.",
   },
   {
     id: 4,
     icon: BookOpen,
     title: "100-Day Reading Challenge",
-    description:
-      "Regular reading helps children build a lasting reading habit and learn new words.",
+    description: "A little reading each day helps children enjoy books and discover new words.",
   },
   {
     id: 5,
     icon: Apple,
-    title: "Healthy Food Habits",
-    description:
-      "We help children learn about balanced meals and healthy lunchbox choices.",
+    title: "Healthy Eating Habits",
+    description: "Children explore healthy foods and build good habits through everyday choices.",
   },
   {
     id: 6,
     icon: Sparkles,
-    title: "Personality Development",
-    description:
-      "Group work and hands-on activities help children practise teamwork and take responsibility.",
+    title: "Growing Beyond Classroom",
+    description: "Activities teach children to work together, help others, and take responsibility.",
   },
+
 ];
 function RadianceAdvantage() {
   return (
@@ -409,15 +405,15 @@ function RadianceAdvantage() {
           <span className="inline-block rounded-full bg-[#F5F0F6] px-6 py-2 text-xs font-bold tracking-[3px] text-[#F2A900] sm:text-sm">
             THE RADIANCE ADVANTAGE
           </span>
-          <h2 className="mx-auto mt-7 max-w-4xl font-serif text-4xl font-bold leading-[1.08] text-[#211D24] sm:text-5xl lg:text-6xl">
+          <h2 className="mx-auto mt-7 max-w-4xl font-serif text-4xl font-bold leading-[0.95] text-[#211D24] sm:text-5xl lg:text-6xl">
             Learning for life,
             <br className="hidden sm:block" />
             <span className="text-[#402344]">
               {" "}every day.
             </span>{" "}
           </h2>
-          <p className="mx-auto mt-4 max-w-3xl text-base leading-relaxed text-[#6D6875] sm:text-lg">
-            Children learn by doing, reading, speaking, and working together. We make space for those everyday experiences in school.
+          <p className="mx-auto mt-4 max-w-3xl text-base leading-[1.3] text-[#6D6875] sm:text-lg">
+            At school, children learn by reading, trying things out, and sharing ideas. We make time for all of it every day.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-3">
@@ -438,15 +434,15 @@ function RadianceAdvantage() {
                     {item.title}
                   </h3>
                 </div>
-                <p className="text-sm leading-[1.35] text-[#777280] sm:text-base">
+                <p className="line-clamp-3 text-sm leading-[1.35] text-[#777280] sm:text-base">
                   {item.description}
                 </p>
                 <div className="mt-auto flex justify-end pt-2">
-                  <CircleCheck
+                  {/* <CircleCheck
                     size={21}
                     strokeWidth={1.8}
                     className="text-[#402344] transition-colors duration-300 group-hover:text-[#D58A26]"
-                  />
+                  /> */}
                 </div>
               </div>
             );

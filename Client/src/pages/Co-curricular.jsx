@@ -22,6 +22,8 @@ import {
 
 gsap.registerPlugin(ScrollTrigger);
 
+const heroImage = import.meta.env.VITE_CO_CURRICULAR_HERO_IMAGE;
+
 // ----------------------------------------
 // SAMPLE PHOTOS
 // Replace these with your Cloudinary URLs.
@@ -145,14 +147,6 @@ export default function CoCurricular() {
         ease: "power2.out",
       });
 
-      // Hero image animation
-      gsap.from(".cc-hero-image", {
-        opacity: 0,
-        scale: 0.96,
-        duration: 1,
-        ease: "power2.out",
-      });
-
       // Animation when sections enter viewport
       gsap.utils.toArray(".cc-reveal").forEach((element) => {
         gsap.from(element, {
@@ -182,32 +176,37 @@ export default function CoCurricular() {
           1. HERO SECTION
       ====================================== */}
 
-      <section className="relative overflow-hidden bg-[#EDF6F2]">
-        <div className="page-hero mx-auto grid max-w-7xl items-center gap-y-1 px-5 pt-2 pb-6 sm:px-8 lg:grid-cols-2 lg:gap-x-16 lg:px-10 lg:pt-3">
+      <section
+        className="relative flex min-h-64 items-center overflow-hidden bg-[#17354A] bg-cover bg-right sm:min-h-68 lg:min-h-86 md:bg-center"
+        style={{
+          backgroundImage: heroImage ? `url("${heroImage}")` : undefined,
+        }}
+      >
+        <div className="absolute inset-0 bg-linear-to-r from-[#17354A]/95 via-[#17354A]/80 to-[#17354A]/40" />
 
-          {/* Left content */}
-
-          <div>
-            <div className="cc-hero-text mb-1 inline-flex items-center gap-2 rounded-full border border-[#C5E3D9] bg-white px-4 py-1 text-xs font-bold tracking-wide text-[#F2A900] lg:py-1 lg:text-sm">
+        <div className="relative z-10 mx-auto w-full max-w-7xl px-5 py-3 sm:px-8 md:py-5 lg:px-10 lg:py-7">
+          <div className="max-w-xl">
+            {/* Hero content */}
+            <div className="cc-hero-text inline-flex items-center gap-2 rounded-full bg-[#F2A900] px-4 py-2 text-xs font-semibold uppercase tracking-wider">
               <Sparkles size={16} />
               Beyond the classroom
             </div>
 
-            <h1 className="cc-hero-text max-w-xl text-[clamp(25px,8vw,28px)] font-extrabold leading-[1.08] tracking-tight text-[#17354A] sm:text-3xl lg:text-[clamp(40px,4vw,48px)]">
+            <h1 className="cc-hero-text mt-2 max-w-xl text-4xl font-bold leading-[1.08] text-white sm:text-5xl sm:leading-none lg:mt-3 lg:text-6xl">
               Learning is more
               <span className="block text-[#F2A900]">
                 than books.
               </span>
             </h1>
 
-            <p className="cc-hero-text mt-1 max-w-lg text-sm leading-[1.35] text-[#5C6F7B] sm:text-sm lg:text-base">
+            <p className="cc-hero-text mt-2 max-w-lg text-sm leading-relaxed text-white/85 md:text-base lg:mt-3">
               From sport and art to speaking and science, activities give children new ways to learn and take part.
             </p>
 
-            <div className="cc-hero-text mt-1 flex flex-wrap gap-2 max-lg:[&>*]:px-2 max-lg:[&>*]:py-2 max-lg:[&>*]:text-xs lg:mt-2 lg:gap-4">
+            <div className="cc-hero-text mt-3 flex flex-wrap gap-2">
               <a
                 href="#activities"
-                className="btn-link inline-flex items-center gap-1.5 rounded-xl bg-[#F2A900] px-4 py-2.5 text-[13px] font-bold text-black shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-[#ecf0ef] hover:shadow-lg"
+                className="btn-link inline-flex min-h-10 items-center gap-1.5 rounded-xl bg-[#F2A900] px-4 py-2 text-sm font-bold text-black shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-[#ecf0ef] hover:shadow-lg"
               >
                 See school activities
                 <ArrowRight size={18} />
@@ -215,57 +214,23 @@ export default function CoCurricular() {
 
               <Link
                 to="/admissions"
-                className="btn-link inline-flex items-center gap-1.5 rounded-xl border border-[#C9DAD4] bg-white px-4 py-2.5 text-[13px] font-bold text-[#17354A] transition-colors hover:border-[#238F85] hover:text-[#238F85]"
+                className="btn-link inline-flex min-h-10 items-center gap-1.5 rounded-xl border border-white/40 bg-white px-4 py-2 text-sm font-bold text-[#17354A] transition-colors hover:border-[#238F85] hover:text-[#238F85]"
               >
                 Admissions
                 <ArrowUpRight size={17} />
               </Link>
             </div>
 
-            <div className="cc-hero-text mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 max-lg:[&>span]:text-xs lg:mt-2 lg:gap-x-6 lg:gap-y-3">
-              <span className="flex items-center gap-2 text-sm font-semibold text-[#546B75]">
+            <div className="cc-hero-text mt-3 flex flex-wrap items-center gap-x-5 gap-y-2">
+              <span className="flex items-center gap-2 text-sm font-semibold text-white/90">
                 <CheckCircle2 size={17} className="text-[#238F85]" />
                 Try new activities
               </span>
 
-              <span className="flex items-center gap-2 text-sm font-semibold text-[#546B75]">
+              <span className="flex items-center gap-2 text-sm font-semibold text-white/90">
                 <CheckCircle2 size={17} className="text-[#238F85]" />
                 Learn with others
               </span>
-            </div>
-          </div>
-
-          {/* Right image */}
-
-          <div className="cc-hero-image relative mx-auto w-full max-w-xl">
-            <div className="absolute -right-5 -top-5 h-32 w-32 rounded-full bg-[#F4BC65]/35 blur-2xl" />
-
-            <div className="relative overflow-hidden rounded-[28px] border-[6px] border-white shadow-xl">
-              <img
-                src={import.meta.env.VITE_CO_CURRICULAR_HERO_IMAGE}
-                alt="Students learning together"
-                className="h-20 w-full object-cover lg:h-72"
-                loading="eager"
-              />
-
-              <div className="absolute inset-0 bg-linear-to-t from-[#17354A]/35 via-transparent to-transparent" />
-            </div>
-
-            {/* Small floating card */}
-
-            <div className="absolute -bottom-5 left-3 right-3 flex items-center gap-2 rounded-2xl border border-white/80 bg-white px-3 py-1 shadow-lg sm:-left-6 sm:right-auto sm:max-w-xs lg:gap-3 lg:px-5 lg:py-2">
-              <div className="flex size-8 shrink-0 items-center justify-center rounded-xl bg-[#E3F3EE] text-[#238F85] lg:size-10">
-                <Heart size={22} className="max-lg:size-4" />
-              </div>
-
-              <div>
-                <p className="leading-[1.35] text-sm font-extrabold text-[#17354A]">
-                  Room to explore
-                </p>
-                <p className="text-xs leading-[1.2] text-[#697D85] lg:leading-4">
-                  Children can try something new.
-                </p>
-              </div>
             </div>
           </div>
         </div>
@@ -440,24 +405,24 @@ export default function CoCurricular() {
           5. ADMISSION CTA
       ====================================== */}
 
-      <section className="bg-[#E7F3EF] px-5 py-6 text-center sm:px-8 lg:py-10">
+      <section className="bg-[#E7F3EF] px-5 py-3 text-center sm:px-8 lg:py-5">
         <div className="cc-reveal mx-auto max-w-2xl">
           <span className="inline-flex items-center gap-2 text-sm font-bold text-[#F2A900]">
             <Heart size={17} />
             Radiance Rahil International School
           </span>
 
-          <h2 className="mt-5 text-3xl font-extrabold leading-[1.08] text-[#17354A] sm:text-4xl">
+          <h2 className="mt-3 text-3xl font-extrabold leading-[1.08] text-[#17354A] sm:text-4xl">
             Find out more about our school.
           </h2>
 
-          <p className="mx-auto mt-5 max-w-lg text-sm leading-[1.35] text-[#5F7380] sm:text-base">
+          <p className="mx-auto mt-3 max-w-lg text-sm leading-[1.25] text-[#5F7380] sm:text-base">
             Contact us to ask about classes, activities or admission.
           </p>
 
           <Link
             to="/admissions"
-            className="btn-link mt-8 inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#F2A900] px-5 py-3 text-[13px] font-bold text-black transition-all duration-300 hover:-translate-y-1 hover:bg-[#e8f3f2] hover:shadow-lg"
+            className="btn-link mt-5 inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#F2A900] px-5 py-3 text-[13px] font-bold text-black transition-all duration-300 hover:-translate-y-1 hover:bg-[#e8f3f2] hover:shadow-lg"
           >
             Ask about admission
             <ArrowRight size={18} />

@@ -794,6 +794,18 @@ const formatDate = (date, options) => {
   });
 };
 
+const getShortDescription = (description) => {
+  const cleaned = String(description || "")
+    .replace(/\s*Information provided by\s+www\.officeholidays\.com\.?/gi, "")
+    .replace(/\s+/g, " ")
+    .trim();
+
+  if (cleaned.length <= 100) return cleaned;
+
+  const cutoff = cleaned.lastIndexOf(" ", 97);
+  return `${cleaned.slice(0, cutoff > 70 ? cutoff : 97).trimEnd()}…`;
+};
+
 // ========================================
 // MAIN COMPONENT
 // ========================================
@@ -853,7 +865,7 @@ const NoticesEvents = () => {
     return () => controller.abort();
   }, []);
 
-  // Show only three events and three notices
+  // Show the three upcoming events and latest notices
 
   const upcomingEvents = events.slice(0, 3);
   const latestNotices = notices.slice(0, 3);
@@ -1095,11 +1107,11 @@ const NoticesEvents = () => {
                   </p>
                 )}
 
-              {/* Only Three Events */}
+              {/* Upcoming Events */}
 
               {upcomingEvents.map((event) => (
                 <article
-                  key={event._id}
+                  key={event._id || event.sourceId || `${event.date}-${event.title}`}
                   className="flex items-start gap-4
                   rounded-xl border border-[#D5DFEC]
                   p-4 transition-all duration-300
@@ -1144,7 +1156,9 @@ const NoticesEvents = () => {
                       px-2.5 py-1 text-[11px]
                       font-medium text-amber-800"
                     >
-                      {event.category}
+                      {event.source === "bihar-calendar"
+                        ? "Bihar Calendar"
+                        : event.category}
                     </span>
 
                     <h4
@@ -1154,13 +1168,11 @@ const NoticesEvents = () => {
                       {event.title}
                     </h4>
 
-                    <p
-                      className="mt-2 whitespace-pre-wrap
-                      wrap-break-word text-sm
-                      leading-relaxed text-slate-500"
-                    >
-                      {event.description}
-                    </p>
+                    <div className="mt-2 w-full min-w-0 max-w-full rounded-lg bg-slate-50 px-3 py-2">
+                      <p className="whitespace-normal break-words text-sm leading-relaxed text-slate-500">
+                        {getShortDescription(event.description)}
+                      </p>
+                    </div>
 
                     {event.location && (
                       <div
@@ -1244,7 +1256,7 @@ const NoticesEvents = () => {
                   </p>
                 )}
 
-              {/* Only Three Notices */}
+              {/* Latest Notices */}
 
               {latestNotices.map((notice) => (
                 <article
@@ -1296,13 +1308,11 @@ const NoticesEvents = () => {
                       {notice.title}
                     </h4>
 
-                    <p
-                      className="mt-2 whitespace-pre-wrap
-                      wrap-break-word text-sm
-                      leading-relaxed text-slate-500"
-                    >
-                      {notice.description}
-                    </p>
+                    <div className="mt-2 w-full min-w-0 max-w-full rounded-lg bg-slate-50 px-3 py-2">
+                      <p className="whitespace-normal break-words text-sm leading-relaxed text-slate-500">
+                        {getShortDescription(notice.description)}
+                      </p>
+                    </div>
                   </div>
                 </article>
               ))}

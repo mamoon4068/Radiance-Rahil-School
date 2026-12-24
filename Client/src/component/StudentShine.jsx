@@ -122,15 +122,15 @@ const StudentShine = () => {
     <section className="overflow-hidden bg-white py-5 sm:py-7">
 
       {/* Section Heading */}
-      <div className="mx-auto mb-14 max-w-5xl px-5 text-center">
+      <div className="mx-auto mb-8 max-w-5xl px-5 text-center">
 
         {/* Upper Pill */}
-        <span className="inline-block rounded-full bg-[#FFF2E1] px-7 py-3 text-xs font-bold tracking-[3px] text-[#402344] sm:text-sm">
+        <span className="inline-block rounded-full bg-[#FFF2E1] px-7 py-2 text-xs font-bold tracking-[3px] text-[#402344] sm:text-sm">
           BEYOND THE CLASSROOM
         </span>
 
         {/* Main Heading */}
-        <h2 className="mt-7 font-serif text-4xl font-bold leading-[1.08] text-[#211D24] sm:text-5xl lg:text-6xl">
+        <h2 className="mt-4 font-serif text-4xl font-bold leading-[0.92] text-[#211D24] sm:text-5xl lg:text-6xl">
           Our Students Shine
           <br />
           <span className="text-[#F2A900]">
@@ -139,7 +139,7 @@ const StudentShine = () => {
         </h2>
 
         {/* Description */}
-        <p className="mx-auto mt-6 max-w-3xl text-base leading-[1.35] text-[#777280] sm:text-lg">
+        <p className="mx-auto mt-3 max-w-3xl text-base leading-[1.25] text-[#777280] sm:text-lg">
           We believe learning goes beyond textbooks.
           Our students grow through creativity,
           communication, leadership, sports and

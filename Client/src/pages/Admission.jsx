@@ -33,7 +33,7 @@ const learningStages = [
     name: "Pre-primary",
     grades: ["Nursery", "LKG", "UKG"],
     heading: "A gentle start to school",
-    description: "For our youngest children, school begins with stories, games, conversation and play. These everyday activities help them make friends, express themselves and grow comfortable in the classroom.",
+    description: "Stories, play, and conversation help young children settle in, make friends, and express themselves.",
     focus: ["Listening and speaking", "Making friends", "Learning through play"],
   },
   {
@@ -216,48 +216,40 @@ export default function Admissions() {
   return (
     <main ref={pageRef} className="w-full overflow-x-clip bg-white font-sans text-[#102C50]">
       {/* HERO — clean layout, one real school photograph */}
-      <section className="shadow-[inset_0_-1px_#E6ECEF] bg-[#FAFBFC]">
-        <div className="page-hero mx-auto grid max-w-7xl items-center gap-2 px-5 py-2 sm:px-8 lg:grid-cols-2 lg:gap-16 lg:px-10 lg:py-3">
-          <div>
-            <h1 className="ad-hero max-w-xl text-[26px] font-bold leading-[1.12] tracking-tight sm:text-[32px] lg:mt-2 lg:text-[clamp(40px,4vw,46px)]">
-              A welcoming start for <span className="text-[#08768A]">every child.</span>
+      <section
+        className="relative flex min-h-64 items-center overflow-hidden bg-[#102C50] bg-cover sm:min-h-68 lg:min-h-86"
+        style={{
+          backgroundImage: SCHOOL.heroImage
+            ? `url("${SCHOOL.heroImage}")`
+            : undefined,
+          backgroundPosition: "center 35%",
+        }}
+      >
+        <div className="absolute inset-0 bg-linear-to-r from-[#102C50]/95 via-[#102C50]/80 to-[#102C50]/40" />
+
+        <div className="relative z-10 mx-auto w-full max-w-7xl px-5 py-4 sm:px-8 md:py-5 lg:px-10 lg:py-7">
+          <div className="max-w-xl">
+            <h1 className="ad-hero max-w-xl text-4xl font-bold leading-[1.08] text-white sm:text-5xl sm:leading-none lg:mt-2 lg:text-6xl">
+              A welcoming start for <span className="text-[#E9AA53]">every child.</span>
             </h1>
-            <p className="ad-hero mt-2 max-w-lg text-sm leading-[1.35] text-slate-600 lg:mt-2 lg:text-base">
+            <p className="ad-hero mt-3 max-w-lg text-sm leading-relaxed text-white/85 md:text-base">
               Looking for a school for your child? Enquire about Nursery to Class 8, our CBSE-based learning and school transport.
             </p>
-            <div className="ad-hero mt-3 grid max-w-90 grid-cols-2 gap-2 text-center text-xs font-semibold sm:text-[13px] lg:mt-3">
+            <div className="ad-hero mt-4 grid max-w-90 grid-cols-2 gap-2 text-center text-xs font-semibold sm:text-[13px]">
               <button
                 type="button"
                 onClick={scrollToForm}
-                className="text-sm inline-flex min-h-10 items-center justify-center gap-1 rounded-md bg-[#E9AA53] px-2 py-1 text-black transition-colors hover:bg-[#e5f4f7] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d6e6e9]"
+                className="text-sm inline-flex min-h-10 items-center justify-center gap-1 rounded-md bg-[#E9AA53] px-3 py-2 text-black transition-colors hover:bg-[#e5f4f7] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d6e6e9]"
               >
                 Enquire Now <ArrowRight size={14} className="hidden shrink-0 sm:block" />
               </button>
-              <a href="#admission-classes" className="btn-link inline-flex min-h-10 items-center justify-center rounded-md border border-[#102C50] px-2 py-1 transition-colors hover:border-[#08768A] hover:text-[#08768A]">
+              <a href="#admission-classes" className="btn-link inline-flex min-h-10 items-center justify-center rounded-md border border-white/50 bg-white px-3 py-2 transition-colors hover:border-[#08768A] hover:text-[#08768A]">
                 Explore classes
               </a>
             </div>
-            <div className="ad-hero mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-[#E3E9ED] pt-2 text-xs text-slate-600 lg:mt-3 lg:gap-x-5 lg:gap-y-2 lg:pt-3 lg:text-sm">
-              <span className="inline-flex items-center gap-2"><School size={16} className="text-[#08768A]" /> Nursery – Class 8</span>
-              <span className="inline-flex items-center gap-2"><BusFront size={16} className="text-[#08768A]" /> School transport</span>
-            </div>
-          </div>
-          <div className="ad-hero relative mx-auto w-full max-w-lg lg:max-w-none overflow-hidden rounded-md bg-[#DDE9EB] lg:min-h-0 lg:self-center lg:h-76">
-            {SCHOOL.heroImage ? (
-              <img
-                src={SCHOOL.heroImage}
-                alt="Learning activities at Radiance Rahil International School"
-                className="block h-auto w-full lg:absolute lg:inset-0 lg:h-full lg:object-cover"
-                fetchPriority="high"
-              />
-            ) : (
-              <div className="flex min-h-40 flex-col lg:absolute lg:inset-0 items-center justify-center bg-[#E8EFF1] px-8 text-center">
-                <School size={76} strokeWidth={1.1} className="text-[#08768A]" />
-                <p className="leading-[1.35] mt-5 max-w-xs text-lg font-semibold text-[#102C50]">A place to feel at home and learn</p>
-              </div>
-            )}
-            <div className="bg-[#102C50]/95 px-3 py-2 text-xs font-medium text-white sm:px-7 sm:text-sm lg:absolute lg:inset-x-0 lg:bottom-0 lg:py-4">
-              Nursery, LKG, UKG &amp; Classes 1 to 8
+            <div className="ad-hero mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-white/25 pt-3 text-sm text-white/90">
+              <span className="inline-flex items-center gap-2"><School size={16} className="text-[#E9AA53]" /> Nursery – Class 8</span>
+              <span className="inline-flex items-center gap-2"><BusFront size={16} className="text-[#E9AA53]" /> School transport</span>
             </div>
           </div>
         </div>
@@ -382,7 +374,7 @@ export default function Admissions() {
                     onChange={(event) => setCheckedDocs((prev) => ({ ...prev, [item.id]: event.target.checked }))}
                     className="h-4 w-4 shrink-0 accent-[#08768A]"
                   />
-                  <span className={checkedDocs[item.id] ? "text-slate-500 line-through" : ""}>{item.name}</span>
+                  <span>{item.name}</span>
                 </label>
               ))}
             </div>
