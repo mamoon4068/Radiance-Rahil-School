@@ -7,28 +7,24 @@ import {
 } from "react";
 
 import {
-  Link,
   useNavigate,
+  useLocation,
 } from "react-router-dom";
 
 import {
   CalendarDays,
   BellRing,
-  ShieldCheck,
-  LogOut,
   Pencil,
   Trash2,
   Plus,
   LayoutDashboard,
-  Globe,
-  ClipboardList,
-  Megaphone,
   RefreshCw,
 } from "lucide-react";
 
 import schoolApi, {
   adminHeaders,
 } from "../services/schoolApi";
+import AdminSidebar from "./AdminSidebar";
 
 // ============================================
 // INITIAL FORM DATA
@@ -52,33 +48,12 @@ const inputStyle =
   "mt-2 w-full rounded-lg border border-slate-300 bg-white p-3 text-sm outline-none focus:border-[#F4BD50]";
 
 // ============================================
-// SIDEBAR NAVIGATION
-// ============================================
-
-const sidebarLinks = [
-  {
-    value: "all",
-    label: "All Updates",
-    icon: LayoutDashboard,
-  },
-  {
-    value: "event",
-    label: "Events",
-    icon: CalendarDays,
-  },
-  {
-    value: "notice",
-    label: "Notices",
-    icon: BellRing,
-  },
-];
-
-// ============================================
 // MAIN COMPONENT
 // ============================================
 
 const ManageNoticesEvents = () => {
   const navigate = useNavigate();
+  const { state: navigationState } = useLocation();
   const formRef = useRef(null);
 
   // ==========================================
@@ -92,7 +67,11 @@ const ManageNoticesEvents = () => {
   });
 
   const [editId, setEditId] = useState(null);
-  const [filter, setFilter] = useState("all");
+  const [filter, setFilter] = useState(() =>
+    ["all", "event", "notice"].includes(navigationState?.filter)
+      ? navigationState.filter
+      : "all"
+  );
 
   const [loading, setLoading] = useState(true);
   const [busy, setBusy] = useState(false);
@@ -471,109 +450,13 @@ const ManageNoticesEvents = () => {
 
   return (
     <main className="min-h-screen bg-slate-100 text-[#0B2340] lg:flex">
-
-      {/* ======================================
-          ADMIN SIDEBAR
-      ====================================== */}
-
-      <aside className="bg-[#0B2340] p-5 text-white lg:sticky lg:top-0 lg:h-screen lg:w-64 lg:shrink-0">
-
-        {/* Admin Logo & School Name */}
-
-        <div className="flex items-center gap-3">
-
-          <ShieldCheck
-            className="text-[#F4BD50]"
-            size={30}
-          />
-
-          <div>
-            <h1 className="font-bold">
-              School Admin
-            </h1>
-
-            <p className="text-xs text-slate-300">
-              Radiance Rahil
-            </p>
-          </div>
-
-        </div>
-
-        {/* Sidebar Navigation */}
-
-        <nav className="mt-7 flex flex-wrap gap-2 lg:flex-col">
-
-          {sidebarLinks.map((link) => {
-            const Icon = link.icon;
-
-            return (
-              <button
-                key={link.value}
-                type="button"
-
-                onClick={() =>
-                  setFilter(link.value)
-                }
-
-                className={`flex items-center gap-1.5 rounded-lg px-3 py-2 text-left text-[13px] ${
-                  filter === link.value
-                    ? "bg-[#F4BD50] text-[#0B2340]"
-                    : "hover:bg-white/10"
-                }`}
-              >
-                <Icon size={18} />
-
-                {link.label}
-              </button>
-            );
-          })}
-
-          <Link
-            to="/admin/admissionenquiries"
-            className="btn-link flex items-center gap-1.5 rounded-lg px-3 py-2 text-[13px] hover:bg-white/10"
-          >
-            <ClipboardList size={18} />
-            Admission Enquiries
-          </Link>
-
-          <Link
-            to="/admin/ticker"
-            className="btn-link flex items-center gap-1.5 rounded-lg px-3 py-2 text-[13px] hover:bg-white/10"
-          >
-            <Megaphone size={18} />
-            Ticker Bar
-          </Link>
-
-          {/* View Website */}
-
-          <Link
-            to="/notices&Event"
-            className="btn-link flex items-center gap-1.5 rounded-lg px-3 py-2 text-[13px] hover:bg-white/10"
-          >
-            <Globe size={18} />
-
-            View website
-          </Link>
-
-          {/* Logout Button */}
-
-          <button
-            onClick={handleLogout}
-            className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-[13px] hover:bg-white/10"
-          >
-            <LogOut size={18} />
-
-            Logout
-          </button>
-
-        </nav>
-      </aside>
+      <AdminSidebar activeFilter={filter} onFilterChange={setFilter} />
 
       {/* ======================================
           MAIN DASHBOARD CONTENT
       ====================================== */}
 
-      <div className="min-w-0 flex-1 p-5 md:p-8">
+      <div className="min-w-0 flex-1 p-4 sm:p-6 lg:p-8">
 
         {/* Dashboard Heading */}
 

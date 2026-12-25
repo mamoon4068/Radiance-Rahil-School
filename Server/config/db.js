@@ -10,7 +10,9 @@ export default async function connectDB() {
   try {
     await mongoose.connect(mongoUri, { serverSelectionTimeoutMS: 5000 });
   } catch (error) {
-    throw new Error(`MongoDB connection failed (${error.name})`);
+    throw new Error(`MongoDB connection failed (${error.name})`, {
+      cause: error,
+    });
   }
 
   console.log("MongoDB Atlas connected successfully");

@@ -24,7 +24,7 @@ const WhatsAppButton = () => {
       </span>
 
       {/* Pulse Animation */}
-      <span className="absolute h-full w-full rounded-full bg-[#25D366] animate-ping opacity-30"></span>
+      {/* <span className="absolute h-full w-full rounded-full bg-[#25D366] animate-ping opacity-30"></span> */}
 
       {/* WhatsApp Icon */}
       <div className="relative flex h-14 w-14 sm:h-16 sm:w-16 items-center justify-center rounded-full bg-[#25D366] text-white shadow-xl transition-all duration-300 hover:scale-110 hover:bg-[#128C7E]">

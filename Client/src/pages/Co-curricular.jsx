@@ -208,7 +208,7 @@ export default function CoCurricular() {
                 href="#activities"
                 className="btn-link inline-flex min-h-10 items-center gap-1.5 rounded-xl bg-[#F2A900] px-4 py-2 text-sm font-bold text-black shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-[#ecf0ef] hover:shadow-lg"
               >
-                See school activities
+                Explore Activities
                 <ArrowRight size={18} />
               </a>
 

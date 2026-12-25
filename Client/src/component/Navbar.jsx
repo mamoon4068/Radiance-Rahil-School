@@ -29,7 +29,7 @@ const Navbar = () => {
           MAIN NAVBAR
       ==================================== */}
 
-      <nav className="flex h-17 w-full items-center justify-between gap-2 px-4 sm:px-6 lg:px-5 xl:h-19 xl:gap-4 xl:px-8 2xl:px-12">
+      <nav className="flex h-12 w-full items-center justify-between gap-2 px-4 sm:px-6 lg:px-5 xl:h-16 xl:gap-4 xl:px-8 2xl:px-12">
 
         {/* ====================================
             SCHOOL LOGO + SCHOOL NAME
@@ -43,7 +43,7 @@ const Navbar = () => {
           <img
             src={import.meta.env.VITE_SCHOOL_LOGO_URL}
             alt="Radiance Rahil International School"
-            className="h-14.5 w-14.5 shrink-0 object-contain"
+            className="h-11 w-11 shrink-0 object-contain xl:h-13 xl:w-13"
           />
 
           <div className="min-w-0">

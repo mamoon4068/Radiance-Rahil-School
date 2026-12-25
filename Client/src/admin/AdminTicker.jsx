@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import { Megaphone, Pencil, Trash2 } from "lucide-react";
 import schoolApi, { adminHeaders } from "../services/schoolApi";
+import AdminSidebar from "./AdminSidebar";
 
 const blank = { text: "", icon: "📢", link: "", sortOrder: 0, isActive: true };
 const field = "mt-1 block w-full rounded-lg border border-slate-300 p-3 font-normal focus:border-amber-500";
@@ -85,14 +86,10 @@ export default function AdminTicker() {
   }
 
   return (
-    <main className="min-h-screen bg-slate-50 text-[#0B2340]">
-      <nav className="flex flex-wrap items-center gap-4 bg-[#0B2340] px-5 py-4 text-sm text-white">
-        <Link to="/admin/notices-events">Notices &amp; Events</Link>
-        <Link to="/admin/admissionenquiries">Admission Enquiries</Link>
-        <Link to="/">View website</Link>
-        <button className="text-sm ml-auto text-[#F4BD50]" onClick={logout}>Logout</button>
-      </nav>
-      <div className="mx-auto max-w-6xl px-4 py-7">
+    <main className="min-h-screen bg-slate-100 text-[#0B2340] lg:flex">
+      <AdminSidebar />
+      <section className="min-w-0 flex-1 px-4 py-6 sm:px-6 lg:py-7">
+      <div className="mx-auto max-w-6xl">
         <h1 className="flex items-center gap-3 text-2xl font-bold"><Megaphone /> Ticker Bar</h1>
         <p className="mt-2 text-sm text-slate-600">The first 50 active messages appear on the website, lowest order first. Open pages refresh every 30 seconds.</p>
         {status && <p role="status" className="mt-3 text-green-800">{status}</p>}
@@ -148,6 +145,7 @@ export default function AdminTicker() {
           </section>
         </div>
       </div>
+      </section>
     </main>
   );
 }

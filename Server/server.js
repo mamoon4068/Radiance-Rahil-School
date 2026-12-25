@@ -2,6 +2,7 @@ import "dotenv/config";
 import express from "express";
 import cors from "cors";
 import helmet from "helmet";
+import mongoose from "mongoose";
 
 import connectDB from "./config/db.js";
 import announcementRoutes from "./routes/announcementRoutes.js";
@@ -12,6 +13,17 @@ import admissionEnquiryRoutes from "./routes/admissionEnquiryRoutes.js";
 
 const app = express();
 const port = Number(process.env.PORT || 5000);
+
+const databaseRequired = (_req, res, next) => {
+  if (mongoose.connection.readyState !== 1) {
+    return res.status(503).json({
+      success: false,
+      message: "Database is temporarily unavailable. Please try again shortly.",
+    });
+  }
+
+  next();
+};
 
 const required = [
   "MONGODB_URI",
@@ -45,14 +57,15 @@ app.get("/api/health", (_req, res) => {
   res.status(200).json({
     success: true,
     message: "School server is running",
+    database: mongoose.connection.readyState === 1 ? "connected" : "unavailable",
   });
 });
 
-app.use("/api/announcements", announcementRoutes);
+app.use("/api/announcements", databaseRequired, announcementRoutes);
 app.use("/api/admin", adminRoutes);
-app.use("/api/ticker", tickerRoutes);
-app.use("/api/media", mediaRoutes);
-app.use("/api/admission-enquiries", admissionEnquiryRoutes);
+app.use("/api/ticker", databaseRequired, tickerRoutes);
+app.use("/api/media", databaseRequired, mediaRoutes);
+app.use("/api/admission-enquiries", databaseRequired, admissionEnquiryRoutes);
 
 app.use((error, _req, res, next) => {
   if (res.headersSent) return next(error);
@@ -78,7 +91,28 @@ app.use((error, _req, res, next) => {
   });
 });
 
-await connectDB();
 app.listen(port, () => {
   console.log("Server running on port " + port);
 });
+
+const connectDatabaseWithRetry = async () => {
+  let retryDelay = 2000;
+
+  while (mongoose.connection.readyState !== 1) {
+    try {
+      await connectDB();
+    } catch (error) {
+      const cause = error.cause || error;
+      const errorCode = cause.code ? `, code ${cause.code}` : "";
+
+      console.error(
+        `MongoDB connection failed (${cause.name || "unknown"}${errorCode}). Retrying in ${retryDelay / 1000}s.`
+      );
+
+      await new Promise((resolve) => setTimeout(resolve, retryDelay));
+      retryDelay = Math.min(retryDelay * 2, 30000);
+    }
+  }
+};
+
+void connectDatabaseWithRetry();

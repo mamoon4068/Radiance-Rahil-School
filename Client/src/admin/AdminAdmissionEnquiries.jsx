@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 
 import schoolApi from "../services/schoolApi";
+import AdminSidebar from "./AdminSidebar";
 
 export default function AdminAdmissionEnquiries() {
   const navigate = useNavigate();
@@ -181,7 +182,9 @@ export default function AdminAdmissionEnquiries() {
   // ========================================
 
   return (
-    <section className="min-h-screen w-full bg-slate-50 p-4 sm:p-6">
+    <main className="min-h-screen bg-slate-100 text-[#0B2340] lg:flex">
+      <AdminSidebar />
+      <section className="min-h-screen min-w-0 flex-1 bg-slate-50 p-4 sm:p-6">
 
       {/* Page Heading */}
 
@@ -471,6 +474,7 @@ export default function AdminAdmissionEnquiries() {
 
       </div>
 
-    </section>
+      </section>
+    </main>
   );
 }
