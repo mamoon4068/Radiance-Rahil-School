@@ -5,6 +5,7 @@ import { rateLimit } from "express-rate-limit";
 import {
   createAdmissionEnquiry,
   getAdmissionEnquiries,
+  deleteAdmissionEnquiry,
 } from "../controllers/admissionEnquiryController.js";
 
 import adminAuth from "../middleware/adminAuth.js";
@@ -39,6 +40,12 @@ router.get(
   "/",
   adminAuth,
   getAdmissionEnquiries
+);
+
+router.delete(
+  "/:id",
+  adminAuth,
+  deleteAdmissionEnquiry
 );
 
 export default router;

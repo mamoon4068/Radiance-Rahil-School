@@ -558,7 +558,7 @@ export default function Curriculum() {
             <img
               src="https://res.cloudinary.com/dbmivpy1j/image/upload/a_270/v1797753865/WhatsApp_Image_2026-12-18_at_3.51.41_PM.jpg"
               alt=""
-              className="pointer-events-none sticky top-17 w-full opacity-60 max-lg:[mask-image:linear-gradient(black_30%,transparent_98%)] lg:fixed lg:inset-x-0 lg:top-12 lg:-z-10 lg:h-full lg:object-cover lg:object-top lg:opacity-30"
+              className="pointer-events-none sticky top-17 w-full opacity-60 max-lg:mask-[linear-gradient(black_30%,transparent_98%)] lg:fixed lg:inset-x-0 lg:top-12 lg:-z-10 lg:h-full lg:object-cover lg:object-top lg:opacity-30"
             />
           </div>
           <div>
@@ -609,9 +609,9 @@ export default function Curriculum() {
 
       <section className="bg-[#E7F3EE] px-5 py-4 text-center sm:px-8 lg:py-5">
         <div className="curr-reveal mx-auto max-w-2xl">
-          <div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-[#F2A900]">
+          {/* <div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-[#F2A900]">
             <Heart size={25} />
-          </div>
+          </div> */}
 
           <span className="text-xs font-extrabold uppercase tracking-[0.16em] text-[#F2A900]">
             Radiance Rahil International School

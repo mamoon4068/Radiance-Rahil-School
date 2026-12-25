@@ -221,7 +221,7 @@ export default function CoCurricular() {
               </Link>
             </div>
 
-            <div className="cc-hero-text mt-3 flex flex-wrap items-center gap-x-5 gap-y-2">
+            {/* <div className="cc-hero-text mt-3 flex flex-wrap items-center gap-x-5 gap-y-2">
               <span className="flex items-center gap-2 text-sm font-semibold text-white/90">
                 <CheckCircle2 size={17} className="text-[#238F85]" />
                 Try new activities
@@ -231,7 +231,7 @@ export default function CoCurricular() {
                 <CheckCircle2 size={17} className="text-[#238F85]" />
                 Learn with others
               </span>
-            </div>
+            </div> */}
           </div>
         </div>
       </section>

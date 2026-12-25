@@ -11,6 +11,7 @@ import {
   LoaderCircle,
   ChevronLeft,
   ChevronRight,
+  Trash2,
 } from "lucide-react";
 
 import schoolApi from "../services/schoolApi";
@@ -25,6 +26,8 @@ export default function AdminAdmissionEnquiries() {
   const [refresh, setRefresh] = useState(0);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
+  const [deletingId, setDeletingId] = useState("");
+  const [actionError, setActionError] = useState("");
 
   // ========================================
   // FETCH ADMISSION ENQUIRIES
@@ -106,6 +109,56 @@ export default function AdminAdmissionEnquiries() {
 
   }, [navigate, page, refresh]);
 
+  const handleDelete = async (item) => {
+    const confirmed = window.confirm(
+      `Delete the admission enquiry for ${item.studentName}?`
+    );
+
+    if (!confirmed) return;
+
+    const token = sessionStorage.getItem("adminToken");
+    if (!token) {
+      navigate("/admin/login", {
+        replace: true,
+        state: { from: "/admin/admissionenquiries" },
+      });
+      return;
+    }
+
+    try {
+      setDeletingId(item._id);
+      setActionError("");
+
+      await schoolApi.delete(`/admission-enquiries/${item._id}`, {
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      });
+
+      if (enquiries.length === 1 && page > 1) {
+        setPage((currentPage) => currentPage - 1);
+      } else {
+        setRefresh((current) => current + 1);
+      }
+    } catch (deleteError) {
+      if (deleteError.response?.status === 401) {
+        sessionStorage.removeItem("adminToken");
+        navigate("/admin/login", {
+          replace: true,
+          state: { from: "/admin/admissionenquiries" },
+        });
+        return;
+      }
+
+      setActionError(
+        deleteError.response?.data?.message ||
+          "Unable to delete this admission enquiry. Please try again."
+      );
+    } finally {
+      setDeletingId("");
+    }
+  };
+
   // ========================================
   // FORMAT DATE
   // ========================================
@@ -159,6 +212,12 @@ export default function AdminAdmissionEnquiries() {
         </button>
 
       </div>
+
+      {actionError && (
+        <p role="alert" className="mb-4 rounded-lg bg-red-50 px-4 py-3 text-sm text-red-700">
+          {actionError}
+        </p>
+      )}
 
       {/* Total Enquiries Card */}
 
@@ -339,15 +398,29 @@ export default function AdminAdmissionEnquiries() {
                     </td>
 
                     <td className="px-5 py-4">
-
-                      <a
-                        href={`tel:${item.phoneNumber}`}
-                        className="btn-link inline-flex items-center gap-1.5 rounded-lg bg-green-50 px-2.5 py-1.5 text-[13px] font-medium text-green-700 hover:bg-green-100"
-                      >
-                        <Phone size={16} />
-                        Call
-                      </a>
-
+                      <div className="flex items-center gap-2">
+                        <a
+                          href={`tel:${item.phoneNumber}`}
+                          className="btn-link inline-flex items-center gap-1.5 rounded-lg bg-green-50 px-2.5 py-1.5 text-[13px] font-medium text-green-700 hover:bg-green-100"
+                        >
+                          <Phone size={16} />
+                          Call
+                        </a>
+                        <button
+                          type="button"
+                          onClick={() => handleDelete(item)}
+                          disabled={Boolean(deletingId)}
+                          aria-label={`Delete enquiry for ${item.studentName}`}
+                          className="inline-flex items-center gap-1.5 rounded-lg bg-red-50 px-2.5 py-1.5 text-[13px] font-medium text-red-700 transition hover:bg-red-100 disabled:cursor-wait disabled:opacity-60"
+                        >
+                          {deletingId === item._id ? (
+                            <LoaderCircle size={16} className="animate-spin" />
+                          ) : (
+                            <Trash2 size={16} />
+                          )}
+                          Delete
+                        </button>
+                      </div>
                     </td>
 
                   </tr>

@@ -179,3 +179,36 @@ export const getAdmissionEnquiries = async (req, res) => {
     });
   }
 };
+
+// DELETE /api/admission-enquiries/:id
+// ADMIN ONLY
+export const deleteAdmissionEnquiry = async (req, res) => {
+  try {
+    const enquiry = await AdmissionEnquiry.findByIdAndDelete(req.params.id);
+
+    if (!enquiry) {
+      return res.status(404).json({
+        success: false,
+        message: "Admission enquiry not found",
+      });
+    }
+
+    return res.status(200).json({
+      success: true,
+      message: "Admission enquiry deleted successfully",
+    });
+  } catch (error) {
+    if (error.name === "CastError") {
+      return res.status(400).json({
+        success: false,
+        message: "Invalid admission enquiry ID",
+      });
+    }
+
+    console.error("Delete enquiry error:", error.name);
+    return res.status(500).json({
+      success: false,
+      message: "Unable to delete admission enquiry",
+    });
+  }
+};

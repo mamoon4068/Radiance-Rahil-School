@@ -229,7 +229,7 @@ export default function Admissions() {
 
         <div className="relative z-10 mx-auto w-full max-w-7xl px-5 py-4 sm:px-8 md:py-5 lg:px-10 lg:py-7">
           <div className="max-w-xl">
-            <h1 className="ad-hero max-w-xl text-4xl font-bold leading-[1.08] text-white sm:text-5xl sm:leading-none lg:mt-2 lg:text-6xl">
+            <h1 className="ad-hero max-w-xl text-4xl font-bold leading-[1.1] text-white sm:text-5xl sm:leading-[1.08] lg:mt-2 lg:text-6xl">
               A welcoming start for <span className="text-[#E9AA53]">every child.</span>
             </h1>
             <p className="ad-hero mt-3 max-w-lg text-sm leading-relaxed text-white/85 md:text-base">

@@ -1,5 +1,4 @@
-﻿
-import { useEffect, useRef } from "react";
+﻿import { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -17,15 +16,12 @@ import {
   Target,
   Users,
 } from "lucide-react";
-
 gsap.registerPlugin(ScrollTrigger);
-
 // Use the school's Cloudinary video and photo URLs from .env.
 const images = {
   hero: import.meta.env.VITE_ABOUT_HERO_VIDEO,
   about: import.meta.env.VITE_ABOUT_IMAGE,
 };
-
 const principles = [
   {
     icon: BookOpen,
@@ -48,24 +44,19 @@ const principles = [
     description: "Children explore ideas, think independently and try new ways to solve problems.",
   },
 ];
-
 const commitments = [
   "Every Child Learns Differently",
   "Growth Beyond the Classroom",
   "Creative Speaking Opportunities",
   "Respect, Responsibility, Discipline",
 ];
-
 export default function About() {
   const pageRef = useRef(null);
-
   useEffect(() => {
     const reduceMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
     ).matches;
-
     if (reduceMotion) return;
-
     const ctx = gsap.context(() => {
       gsap.from(".about-hero-item", {
         opacity: 0,
@@ -284,7 +275,6 @@ export default function About() {
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {principles.map((item, index) => {
               const Icon = item.icon;
-
               return (
                 <div
                   key={item.title}
@@ -294,7 +284,6 @@ export default function About() {
                     <div className="flex size-13 shrink-0 items-center justify-center rounded-xl bg-[#EEF3FA] text-[#102C50] transition-colors group-hover:bg-[#FFF4D8]">
                       <Icon size={25} />
                     </div>
-
                     <h3 className="leading-[1.15] text-base font-bold xl:text-lg">
                       {item.title}
                     </h3>
@@ -302,7 +291,6 @@ export default function About() {
                       0{index + 1}
                     </span>
                   </div>
-
                   <p className="mt-3 line-clamp-3 text-sm leading-[1.3] text-slate-600">
                     {item.description}
                   </p>
@@ -312,7 +300,6 @@ export default function About() {
           </div>
         </div>
       </section>
-
       {/* ================= ADMISSIONS CTA ================= */}
       <section className="px-5 pb-6 sm:px-8 sm:pb-8 lg:px-12">
         <div className="about-reveal relative mx-auto max-w-7xl overflow-hidden rounded-3xl bg-[#102C50] px-6 py-9 text-center sm:px-10 sm:py-12">
@@ -320,7 +307,6 @@ export default function About() {
             aria-hidden="true"
             className="absolute -right-20 -top-24 h-64 w-64 rounded-full border-35 border-white/5"
           />
-
           <div
             aria-hidden="true"
             className="absolute -bottom-32 -left-20 h-64 w-64 rounded-full bg-[#F2A900]/10 blur-3xl"
@@ -333,14 +319,12 @@ export default function About() {
                 className="text-[#F2A900]"
               />
             </div> */}
-
             <h2 className="leading-[1.08] mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl">
               Have questions about admission?
               <span className="mt-1 block text-[#F2A900]">
                 Talk with our school team
               </span>
             </h2>
-
             <p className="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-slate-200 sm:text-base">
               Ask us about classes, the admission process or arranging a school visit. Weâ€™ll be happy to help.
             </p>
@@ -348,15 +332,15 @@ export default function About() {
             <div className="mt-5 flex flex-col items-center justify-center gap-2 sm:flex-row">
               <Link
                 to="/admissions"
-                className="btn-link inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#F2A900] px-5 py-2.5 text-[13px] font-bold text-[#102C50] transition-all duration-300 hover:bg-[#FFD05B] sm:w-auto"
+                className="btn-link inline-flex w-full max-w-72 items-center justify-center gap-1.5 rounded-xl bg-[#F2A900] px-4 py-2 text-xs font-bold text-[#102C50] transition-all duration-300 hover:bg-[#FFD05B] sm:w-auto sm:px-4 sm:py-2 sm:text-xs lg:px-5 lg:py-2.5 lg:text-[13px]"
               >
                 Admission information
-                <ArrowRight size={18} />
+                <ArrowRight size={16} className="lg:size-[18px]" />
               </Link>
 
               <Link
                 to="/contact"
-                className="btn-link inline-flex w-full items-center justify-center rounded-xl border border-white/35 px-5 py-2.5 text-[13px] font-semibold text-white transition-all duration-300 hover:bg-white/10 sm:w-auto"
+                className="btn-link inline-flex w-full max-w-72 items-center justify-center rounded-xl border border-white/35 px-4 py-2 text-xs font-semibold text-white transition-all duration-300 hover:bg-white/10 sm:w-auto sm:px-4 sm:py-2 sm:text-xs lg:px-5 lg:py-2.5 lg:text-[13px]"
               >
                 Contact the School
               </Link>
