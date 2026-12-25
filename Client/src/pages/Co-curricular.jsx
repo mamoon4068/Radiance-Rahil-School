@@ -416,7 +416,7 @@ export default function CoCurricular() {
             Find out more about our school.
           </h2>
 
-          <p className="mx-auto mt-3 max-w-lg text-sm leading-[1.25] text-[#5F7380] sm:text-base">
+          <p className="mx-auto mt-3 max-w-lg text-sm leading-tight text-[#5F7380] sm:text-base">
             Contact us to ask about classes, activities or admission.
           </p>
 
